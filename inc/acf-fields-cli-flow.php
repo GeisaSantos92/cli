@@ -93,6 +93,7 @@ function cliconnect_acf_fields_cli_flow() {
 
 	/* --- 2. MOCKUP ---------------------------------------------------------- */
 	$fields[] = $cf_tab( 'mockup', '2 · Mockup' );
+	$fields[] = $cf_text( 'mockup_ampliar', 'Rótulo da lupa no celular (leitores de tela)', 'cf_mockup_ampliar' );
 	$fields[] = $cf_text( 'mockup_legenda', 'Legenda (ex: Exemplos mais solicitados)', 'cf_mockup_legenda' );
 	for ( $i = 1; $i <= 3; $i++ ) {
 		$labels = array( 'Portal do Cliente', 'Portal do Fornecedor', 'Cadastro de Produto' );

@@ -5,7 +5,9 @@
  * Cabeçalho centralizado (eyebrow + título em duas cores + texto) e um painel
  * azul-claro com a demonstração: vídeo (.mp4) ou imagem, quando houver; sem
  * mídia, um cartão de tela com o cursor, como no quadro do Figma. Na borda de
- * baixo do painel, três pílulas conectadas mostram o caminho do dado.
+ * baixo do painel, três pílulas conectadas mostram o caminho do dado: arte
+ * pronta (assets/img/cf-como-funciona-etapas.png) no desktop; em HTML no
+ * celular e nos idiomas que ainda não têm a arte (arquivo com -en / -es).
  *
  * Campos ACF (group_cli_cli_flow, aba "12 · Como funciona"):
  *   cf_dash_eyebrow, cf_dash_titulo, cf_dash_titulo_destaque, cf_dash_texto
@@ -48,6 +50,21 @@ for ( $i = 1; $i <= 3; $i++ ) {
 		);
 	}
 }
+
+// Arte das etapas: só no idioma em que o texto dela está.
+$arte_base       = '/assets/img/cf-como-funciona-etapas.png';
+$arte_etapas     = cliconnect_asset_do_idioma( $arte_base );
+$idioma          = function_exists( 'pll_current_language' ) ? pll_current_language() : 'pt';
+$tem_arte        = $etapas && ( 'pt' === $idioma || $arte_base !== $arte_etapas );
+$arte_etapas_alt = implode(
+	' → ',
+	array_map(
+		static function ( $etapa ) {
+			return implode( ': ', array_filter( array( $etapa['destaque'], $etapa['texto'] ) ) );
+		},
+		$etapas
+	)
+);
 ?>
 <section class="cf-dashboard">
 	<div class="container">
@@ -104,8 +121,12 @@ for ( $i = 1; $i <= 3; $i++ ) {
 				</span>
 			<?php endif; ?>
 
+			<?php if ( $tem_arte ) : ?>
+				<?php echo cliconnect_imagem_tema( 'cf-como-funciona-etapas.png', array( 'class' => 'cf-dashboard__etapas-arte', 'alt' => $arte_etapas_alt, 'width' => 1976, 'height' => 105 ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- helper escapa os atributos. ?>
+			<?php endif; ?>
+
 			<?php if ( $etapas ) : ?>
-				<ol class="cf-dashboard__etapas" role="list">
+				<ol class="cf-dashboard__etapas<?php echo $tem_arte ? ' cf-dashboard__etapas--celular' : ''; ?>" role="list">
 					<?php foreach ( $etapas as $etapa ) : ?>
 						<li class="cf-dashboard__etapa">
 							<?php if ( $etapa['destaque'] ) : ?>

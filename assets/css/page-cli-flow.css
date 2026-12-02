@@ -27,6 +27,15 @@
    0. COMPONENTES COMPARTILHADOS
    ========================================================================== */
 
+/* Sem palavra sozinha na última linha. */
+[class*="cf-"] :is(h1, h2, h3) {
+	text-wrap: balance;
+}
+
+[class*="cf-"] :is(p, li) {
+	text-wrap: pretty;
+}
+
 /* Ícone em quadrado azul degradê (Dores, Cards). */
 .cf-icone {
 	align-items: center;
@@ -234,15 +243,15 @@
 }
 
 /*
- * Continuação do fundo do hero, em largura total: degradê azul com corte
- * seco para o branco a 62% da altura da moldura (no Figma, 428 de 691px).
+ * Continuação do fundo do hero, em largura total: degradê azul que
+ * vira branco em poucos pixels a 62% da altura da moldura (no Figma, 428 de 691px).
  * O elemento vai 400px além da moldura, por isso o corte é
  * calc(62% - 248px) = (100% - 400px) × 0,62.
  */
 .cf-mockup__viewport::before {
 	--cf-corte: calc(62% - 248px);
 	background:
-		linear-gradient(180deg, transparent var(--cf-corte), #fff var(--cf-corte)),
+		linear-gradient(180deg, transparent calc(var(--cf-corte) - 14px), #fff var(--cf-corte)),
 		linear-gradient(180deg, #e3eeff 0, #d1e3ff var(--cf-corte));
 	bottom: -400px;
 	content: "";
@@ -268,12 +277,76 @@
 	z-index: -1;
 }
 
-/* Recorte da tela na proporção do Figma + desbotado da base para o branco. */
+/*
+ * Moldura translúcida em volta da tela, na proporção do Figma, com a base
+ * desbotando para o branco.
+ */
 .cf-mockup__moldura {
+	--cf-borda: clamp(6px, 1.25vw, 18px);
+	-webkit-backdrop-filter: blur(8px);
 	aspect-ratio: 1316 / 691;
+	backdrop-filter: blur(8px);
+	background: rgba(255, 255, 255, 0.3);
+	border-radius: clamp(14px, 2.4vw, 34px) clamp(14px, 2.4vw, 34px) 0 0;
 	min-height: 0; /* Sem isto o aspect-ratio cede à altura da tela. */
-	overflow: hidden; /* Recorte seco: a tela vizinha do slider não pode vazar. */
+	overflow: hidden;
+	padding: var(--cf-borda) var(--cf-borda) 0;
 	position: relative;
+}
+
+/* Recorta o slider: a tela vizinha não pode vazar para a moldura. */
+.cf-mockup__janela {
+	border-radius: clamp(8px, 1.25vw, 18px) clamp(8px, 1.25vw, 18px) 0 0;
+	box-shadow: 0 4px 16px rgba(32, 66, 135, 0.16);
+	overflow: hidden;
+}
+
+/* Lupa: só no celular, onde a tela fica pequena demais para ler. */
+.cf-mockup__lupa {
+	display: none;
+}
+
+.cf-ampliada {
+	background: transparent;
+	border: 0;
+	margin: auto;
+	max-height: 100dvh;
+	max-width: 100vw;
+	padding: 16px;
+	width: 100vw;
+}
+
+.cf-ampliada::backdrop {
+	background: rgba(0, 32, 87, 0.8);
+}
+
+.cf-ampliada__fechar {
+	align-items: center;
+	background: var(--cor-fundo);
+	border: 0;
+	border-radius: var(--raio);
+	color: var(--cor-texto);
+	cursor: pointer;
+	display: flex;
+	height: 44px;
+	justify-content: center;
+	margin: 0 0 12px auto;
+	width: 44px;
+}
+
+.cf-ampliada__rolagem {
+	border-radius: var(--raio-card);
+	max-height: calc(100dvh - 88px);
+	overflow: auto;
+	overscroll-behavior: contain;
+}
+
+/* Largura em que o texto da tela fica legível; o resto se vê arrastando. */
+.cf-ampliada__img {
+	display: block;
+	height: auto;
+	max-width: none;
+	width: 900px;
 }
 
 .cf-mockup__moldura::after {
@@ -299,7 +372,6 @@
 	min-width: 0;
 }
 
-/* As telas já vêm com a moldura translúcida e a sombra na própria arte. */
 .cf-mockup__img {
 	display: block;
 	height: auto;
@@ -381,8 +453,26 @@
 		transform: none;
 	}
 
+	.cf-mockup__lupa {
+		align-items: center;
+		background: var(--cor-primaria);
+		border: 0;
+		border-radius: var(--raio);
+		bottom: 12px;
+		box-shadow: var(--sombra-flutuante);
+		color: var(--cor-texto-clara);
+		cursor: pointer;
+		display: flex;
+		height: 44px;
+		justify-content: center;
+		position: absolute;
+		right: 12px;
+		width: 44px;
+		z-index: 1;
+	}
+
 	.cf-mockup__seletor-bar {
-		border-radius: 20px;
+		border-radius: 12px;
 		display: grid;
 		gap: 4px;
 		grid-template-columns: repeat(3, 1fr);
@@ -391,7 +481,7 @@
 	}
 
 	.cf-mockup__tab {
-		border-radius: 16px;
+		border-radius: 8px;
 		font-size: 12px;
 		line-height: 1.25;
 		min-width: 0;
@@ -421,7 +511,7 @@
 }
 
 .cf-logos__trilha {
-	animation: cf-logos-scroll 40s linear infinite;
+	animation: cf-logos-scroll 180s linear infinite;
 	display: flex;
 	gap: 25px;
 	width: max-content;
@@ -631,6 +721,7 @@
 	display: block;
 	height: 100%;
 	object-fit: cover;
+	transform: scale(1.01); /* Esconde a sobra preta na borda de vídeo exportado em 16:9. */
 	width: 100%;
 }
 
@@ -774,8 +865,29 @@
 		margin-bottom: 32px;
 	}
 
+	/* Vídeo logo abaixo do título; abas e lista vêm depois dele. */
+	.cf-casos > .container {
+		display: flex;
+		flex-direction: column;
+	}
+
 	.cf-casos__corpo {
-		grid-template-columns: 1fr;
+		display: contents;
+	}
+
+	.cf-casos__player {
+		margin-bottom: 24px;
+		order: 1;
+		scroll-margin-top: 110px; /* Cabeçalho fixo. */
+	}
+
+	.cf-casos__nav {
+		margin-bottom: 24px;
+		order: 2;
+	}
+
+	.cf-casos__listas {
+		order: 3;
 	}
 
 	.cf-casos__lista {
@@ -1285,7 +1397,8 @@
 	min-height: 186px;
 	padding: 24px 46px;
 	position: relative;
-	width: 265px;
+	min-width: 265px;
+	width: fit-content; /* Largura fixa deixava o "80%" vazar para a direita. */
 }
 
 .cf-int__selo::before,
@@ -1965,6 +2078,22 @@
 	font-weight: 700;
 }
 
+/* Arte pronta das etapas, na mesma posição das pílulas. */
+.cf-dashboard__etapas-arte {
+	bottom: -26px;
+	height: 53px;
+	left: 50%;
+	max-width: none;
+	position: absolute;
+	transform: translateX(-50%);
+	width: auto;
+	z-index: 1;
+}
+
+.cf-dashboard__etapas--celular {
+	display: none;
+}
+
 /* Elo entre uma pílula e a seguinte. */
 .cf-dashboard__etapa + .cf-dashboard__etapa::before {
 	background: var(--cor-primaria);
@@ -2024,9 +2153,14 @@
 		display: none;
 	}
 
+	.cf-dashboard__etapas-arte {
+		display: none;
+	}
+
 	.cf-dashboard__etapas {
 		align-items: stretch;
 		bottom: auto;
+		display: flex;
 		flex-direction: column;
 		gap: 12px;
 		left: auto;
@@ -2375,34 +2509,8 @@
 }
 
 /* ==========================================================================
-   15c. FAQ (acordeão global .faq, com os ajustes do Figma do CLI Flow)
+   15c. FAQ: só o acordeão global .faq (theme.css), igual ao da home.
    ========================================================================== */
-
-.cf-faq .faq__lista {
-	max-width: 1024px;
-}
-
-.cf-faq .faq__gatilho {
-	color: var(--cor-texto-marca);
-	padding: 32px 0 14px;
-}
-
-.cf-faq .faq__gatilho:hover,
-.cf-faq .faq__gatilho[aria-expanded="true"] {
-	color: var(--cor-texto-marca);
-}
-
-.cf-faq .faq__resposta {
-	color: var(--cor-texto-alt);
-	font-size: 1rem;
-	line-height: 1.85;
-	max-width: none;
-	padding: 0 40px 32px 0;
-}
-
-.cf-faq .faq__item:first-child .faq__gatilho {
-	padding-top: 0;
-}
 
 /* ==========================================================================
    17. CTA FINAL ("Próximo passo")

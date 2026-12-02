@@ -836,6 +836,7 @@ trait Cliconnect_Seed_Es_Paginas {
 			'cf_hero_logos_label'       => 'Integrado con sus sistemas',
 
 			// 2. Mockup.
+			'cf_mockup_ampliar'         => 'Ampliar pantalla',
 			'cf_mockup_legenda'         => 'Ejemplos más solicitados',
 			'cf_mockup_1_label'         => 'Portal del Cliente',
 			'cf_mockup_2_label'         => 'Portal del Proveedor',
@@ -864,7 +865,7 @@ trait Cliconnect_Seed_Es_Paginas {
 			'cf_casos_1_1_nome'         => 'Solicitud de compra',
 			'cf_casos_1_2_nome'         => 'Cuentas por pagar',
 			'cf_casos_1_3_nome'         => 'Cuentas por cobrar y cobranza',
-			'cf_casos_1_4_nome'         => 'Aviso de pago',
+			'cf_casos_1_4_nome'         => '',
 			'cf_casos_1_5_nome'         => 'Reembolso de gastos',
 			'cf_casos_1_6_nome'         => 'Viajes corporativos',
 			'cf_casos_2_departamento'   => 'Comercial',

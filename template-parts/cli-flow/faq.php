@@ -4,8 +4,8 @@
  *
  * Mesmo CSS e JS do FAQ da home (.faq + data-faq-gatilho), com as perguntas
  * próprias da página: CPT `cli_faq` escolhido no relationship `cf_faq_itens`
- * (título = pergunta, conteúdo = resposta). Como no Figma, todas começam
- * abertas; o acordeão continua funcionando ao clicar.
+ * (título = pergunta, conteúdo = resposta). Como na home, todas começam
+ * fechadas e só uma fica aberta por vez.
  *
  * Campos ACF (group_cli_cli_flow, aba "16 · FAQ"):
  *   cf_faq_eyebrow / cf_faq_titulo / cf_faq_itens
@@ -50,7 +50,7 @@ if ( ! $itens ) {
 						<button
 							class="faq__gatilho"
 							type="button"
-							aria-expanded="true"
+							aria-expanded="false"
 							aria-controls="<?php echo esc_attr( $id_resposta ); ?>"
 							data-faq-gatilho
 						>
@@ -59,7 +59,7 @@ if ( ! $itens ) {
 						</button>
 					</h3>
 
-					<div class="faq__resposta is-open" id="<?php echo esc_attr( $id_resposta ); ?>">
+					<div class="faq__resposta" id="<?php echo esc_attr( $id_resposta ); ?>" hidden>
 						<?php echo wp_kses_post( wpautop( $item->post_content ) ); ?>
 					</div>
 				</div>

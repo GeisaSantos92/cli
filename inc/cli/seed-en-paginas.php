@@ -841,6 +841,7 @@ trait Cliconnect_Seed_En_Paginas {
 			'cf_hero_logos_label'       => 'Integrated with your systems',
 
 			// 2. Mockup.
+			'cf_mockup_ampliar'         => 'Enlarge screen',
 			'cf_mockup_legenda'         => 'Most requested examples',
 			'cf_mockup_1_label'         => 'Customer Portal',
 			'cf_mockup_2_label'         => 'Supplier Portal',
@@ -869,7 +870,7 @@ trait Cliconnect_Seed_En_Paginas {
 			'cf_casos_1_1_nome'         => 'Purchase requisition',
 			'cf_casos_1_2_nome'         => 'Accounts payable',
 			'cf_casos_1_3_nome'         => 'Accounts receivable and collections',
-			'cf_casos_1_4_nome'         => 'Payment notification',
+			'cf_casos_1_4_nome'         => '',
 			'cf_casos_1_5_nome'         => 'Expense reimbursement',
 			'cf_casos_1_6_nome'         => 'Corporate travel',
 			'cf_casos_2_departamento'   => 'Sales',

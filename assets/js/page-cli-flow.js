@@ -2,6 +2,7 @@
  * CLI Flow — interatividade da página.
  *
  * - Hero: slider de telas com troca lateral suave (as abas deslocam o trilho).
+ * - Hero no celular: a lupa abre a tela ativa ampliada num <dialog>.
  * - Casos de uso: abas de área, lista de processos e um único player de
  *   vídeo que troca de fonte por processo (estratégia da issue #231).
  * - Como funciona: vídeo que só carrega perto da tela, toca visível e pausa
@@ -54,6 +55,50 @@
 					}
 				} );
 			} );
+		} );
+	} )();
+
+	/* =====================================================================
+	   HERO — tela ampliada (lupa do celular)
+	   ===================================================================== */
+	( function () {
+		var lupa    = document.querySelector( '[data-cf-ampliar]' );
+		var dialogo = document.querySelector( '[data-cf-ampliada]' );
+
+		if ( ! lupa || ! dialogo ) {
+			return;
+		}
+
+		if ( typeof dialogo.showModal !== 'function' ) {
+			lupa.hidden = true;
+			return;
+		}
+
+		var rolagem = dialogo.querySelector( '[data-cf-ampliada-rolagem]' );
+
+		lupa.addEventListener( 'click', function () {
+			var tela = document.querySelector( '.cf-mockup__painel.ativo .cf-mockup__img' );
+
+			if ( ! tela ) {
+				return;
+			}
+
+			var copia = document.createElement( 'img' );
+			copia.className = 'cf-ampliada__img';
+			copia.alt       = tela.alt;
+			copia.width     = 1280;
+			copia.height    = 660;
+			copia.src       = tela.getAttribute( 'src' );
+			rolagem.replaceChildren( copia );
+			dialogo.showModal();
+			rolagem.scrollTo( 0, 0 );
+		} );
+
+		// Fecha no botão ou no fundo escuro em volta da tela.
+		dialogo.addEventListener( 'click', function ( ev ) {
+			if ( ev.target === dialogo || ev.target.closest( '[data-cf-ampliada-fechar]' ) ) {
+				dialogo.close();
+			}
 		} );
 	} )();
 
@@ -175,6 +220,10 @@
 		secao.querySelectorAll( '[data-cf-caso-item]' ).forEach( function ( item ) {
 			item.addEventListener( 'click', function () {
 				selecionar( item );
+				// No celular o player fica acima da lista e pode ter saído da tela.
+				if ( window.matchMedia( '(max-width: 768px)' ).matches ) {
+					player.scrollIntoView( { block: 'nearest', behavior: 'smooth' } );
+				}
 			} );
 		} );
 
