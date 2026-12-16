@@ -952,16 +952,16 @@ trait Cliconnect_Seed_Es_Faq {
 
 			// Compras ao Pagamento (S2P).
 			's2p-matching-3-vias' => array(
-				'¿Cómo automatizar la conciliación de tres vías entre la orden de compra, la recepción y la factura?',
-				'<p>La integración lee los tres documentos donde se originan — la orden de compra en el ERP, el registro de recepción en el almacén o en el WMS y la factura enviada por el proveedor — y compara partida por partida la cantidad, el precio y las condiciones comerciales. Cuando los tres coinciden dentro de las tolerancias definidas por la empresa, la factura pasa directamente al pago; cuando hay una discrepancia, el flujo se detiene y se notifica al responsable con el motivo exacto de la diferencia. El equipo financiero deja de revisar hoja por hoja y pasa a ocuparse solo de las excepciones.</p>',
+				'¿Cómo automatizar el matching de 3 vías entre pedido, recepción y factura?',
+				'<p>La integración lee los tres documentos donde nacen — el pedido de compra en el ERP, el registro de recepción en el almacén o en el WMS y la factura enviada por el proveedor — y compara ítem por ítem cantidad, precio y condición comercial. Cuando los tres coinciden dentro de las tolerancias definidas por la empresa, la factura sigue directo a pago; cuando hay divergencia, el flujo se detiene y avisa al responsable con el motivo exacto de la diferencia. El equipo financiero deja de revisar hoja por hoja y pasa a tratar solo las excepciones.</p>',
 			),
 			's2p-visibilidade-gastos' => array(
-				'¿Es posible ofrecer al área financiera visibilidad de los gastos en tiempo real?',
-				'<p>Sí. Como cada etapa del ciclo pasa por la integración, el compromiso financiero se registra en el momento en que ocurre: la solicitud aprobada, la orden emitida, la recepción confirmada y la factura autorizada. Estos datos se consolidan por categoría, centro de costo y proveedor, y se envían al ERP o a la herramienta de BI de la empresa, lo que permite dar seguimiento al gasto comprometido antes de que se convierta en gasto contabilizado, y negociar con base en el volumen real por proveedor.</p>',
+				'¿Es posible dar visibilidad del gasto en tiempo real al área financiera?',
+				'<p>Sí. Como cada etapa del ciclo pasa por la integración, el compromiso financiero se registra en el momento en que ocurre: la requisición aprobada, el pedido emitido, la recepción confirmada y la factura liberada. Esos datos se consolidan por categoría, centro de costo y proveedor y se envían al ERP o a la herramienta de BI de la empresa, lo que permite acompañar el gasto comprometido antes de que se convierta en gasto contabilizado, y negociar con base en el volumen real por proveedor.</p>',
 			),
 			's2p-segregacao-funcoes' => array(
-				'¿Cómo funciona la segregación de funciones entre la aprobación y el pago?',
-				'<p>Aprobar y pagar son etapas distintas del flujo, con permisos distintos: quien autoriza la compra no es quien ejecuta la liberación financiera, y la integración respeta los roles ya definidos en el ERP y en el sistema de aprobación. Cada transición registra quién actuó, cuándo y sobre qué documento, formando un historial completo de aprobaciones disponible para auditoría. Ningún pago se ejecuta sin que la etapa anterior haya sido concluida por el perfil autorizado.</p>',
+				'¿Cómo funciona la segregación de funciones entre aprobación y pago?',
+				'<p>Aprobar y pagar son etapas distintas del flujo, con permisos distintos: quien autoriza la compra no es quien ejecuta la liberación financiera, y la integración respeta los roles ya definidos en el ERP y en el sistema de aprobación. Cada transición registra quién actuó, cuándo y sobre qué documento, formando un historial completo de aprobaciones disponible para auditoría. Ningún pago se dispara sin que la etapa anterior haya sido completada por el perfil autorizado.</p>',
 			),
 
 			// Visão 360° do Cliente.
@@ -1317,12 +1317,12 @@ trait Cliconnect_Seed_Es_Faq {
 				'La plataforma ofrece conectores nativos para BigQuery y Vertex AI, lo que permite enviar datos de ERP, CRM y sistemas operativos directamente a análisis y modelos de IA. Esto elimina las integraciones personalizadas y reduce el tiempo de entrega de las iniciativas de datos e inteligencia artificial.',
 			),
 			'google-cloud:2' => array(
-				'¿Es posible realizar ETL inverso desde BigQuery hacia sistemas operativos?',
-				'Sí. CLI Connect powered by Boomi admite flujos bidireccionales, lo que permite enviar los resultados analíticos de BigQuery de vuelta a sistemas operativos como ERP y CRM. Esto garantiza que las decisiones basadas en datos se reflejen automáticamente en los procesos de negocio.',
+				'¿Es posible hacer reverse ETL desde BigQuery hacia los sistemas operativos?',
+				'Sí. CLI Connect powered by Boomi admite flujos bidireccionales, lo que permite enviar los resultados analíticos de BigQuery de vuelta a sistemas operativos como el ERP y el CRM. Así, las decisiones basadas en datos se reflejan automáticamente en los procesos de negocio.',
 			),
 			'google-cloud:3' => array(
-				'¿Cómo funciona la arquitectura orientada a eventos mediante Pub/Sub?',
-				'La plataforma se integra de forma nativa con Google Cloud Pub/Sub para distribuir eventos entre aplicaciones de forma asíncrona y desacoplada. Usted puede configurar triggers que publiquen o consuman mensajes de Pub/Sub dentro de flujos de integración completos, sin código personalizado.',
+				'¿Cómo funciona la arquitectura orientada a eventos vía Pub/Sub?',
+				'La plataforma se integra de forma nativa con Google Cloud Pub/Sub para distribuir eventos entre aplicaciones de manera asíncrona y desacoplada. Usted puede configurar triggers que publican o consumen mensajes de Pub/Sub dentro de flujos de integración completos, sin código personalizado.',
 			),
 
 			// Gemini.

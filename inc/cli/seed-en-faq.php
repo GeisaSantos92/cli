@@ -93,11 +93,11 @@ trait Cliconnect_Seed_En_Faq {
 				'<p>Yes. CLI Connect uses the Boomi Atom installed inside the on-premises ECC network, which establishes secure outbound connections with no inbound firewall ports. The local Runtime talks to the cloud platform over an encrypted channel, so SAP ECC stays completely isolated from the internet while still exchanging data with external systems.</p>',
 			),
 			'sap-ecc-cutover-s4hana'                   => array(
-				'How does parallel cutover with S/4HANA work?',
+				'How does the parallel cutover with S/4HANA work?',
 				'<p>During the migration to S/4HANA, CLI Connect runs both systems at once on the same integration platform. Data flows can be routed to ECC, to S/4HANA or to both, depending on the phase of the project, so there is no need to rebuild integrations after the cutover. Transaction history and mapping rules are preserved throughout the transition.</p>',
 			),
 			'sap-ecc-pos-migracao'                     => array(
-				'What changes in the integration after migrating to S/4HANA?',
+				'What changes in the integration after the move to S/4HANA?',
 				'<p>With CLI Connect, almost nothing has to be rebuilt. The platform abstracts the differences between the ECC RFC/BAPI and the S/4HANA OData/BAPIs, adapting the connectors automatically. Integrations with external systems such as Salesforce, e-commerce and tax platforms keep working with no change to the business flows already configured.</p>',
 			),
 
@@ -805,16 +805,16 @@ trait Cliconnect_Seed_En_Faq {
 
 			// Google Cloud.
 			'google-cloud:1'                                 => array(
-				'How Does CLI Connect Powered by Boomi Accelerate BigQuery and Vertex AI Adoption?',
-				'The platform offers native connectors for BigQuery and Vertex AI, making it possible to send data from ERP, CRM, and operational systems directly to analytics and AI models. This eliminates custom integrations and reduces delivery time for data and artificial intelligence initiatives.',
+				'How does CLI Connect powered by Boomi speed up the adoption of BigQuery and Vertex AI?',
+				'The platform offers native connectors for BigQuery and Vertex AI, so data from ERP, CRM and operational systems can be sent straight to analytics and AI models. That removes custom integrations and shortens the delivery time of data and artificial intelligence initiatives.',
 			),
 			'google-cloud:2'                                 => array(
-				'Can You Run Reverse ETL from BigQuery to Operational Systems?',
-				'Yes. CLI Connect powered by Boomi supports bidirectional flows, making it possible to send BigQuery analytical results back to operational systems such as ERP and CRM. This ensures that data-driven decisions are automatically reflected in business processes.',
+				'Can you run reverse ETL from BigQuery to operational systems?',
+				'Yes. CLI Connect powered by Boomi supports bidirectional flows, so analytical results from BigQuery can be sent back to operational systems such as the ERP and the CRM. That makes sure data-driven decisions are automatically reflected in the business processes.',
 			),
 			'google-cloud:3'                                 => array(
-				'How Does Event-Driven Architecture Work with Pub/Sub?',
-				'The platform integrates natively with Google Cloud Pub/Sub to distribute events across applications asynchronously and in a decoupled way. You can configure triggers that publish or consume Pub/Sub messages within complete integration flows, with no custom code.',
+				'How does the event-driven architecture through Pub/Sub work?',
+				'The platform integrates natively with Google Cloud Pub/Sub to distribute events between applications asynchronously and decoupled. You can configure triggers that publish or consume Pub/Sub messages inside complete integration flows, with no custom code.',
 			),
 
 			// Gemini.
@@ -958,16 +958,16 @@ trait Cliconnect_Seed_En_Faq {
 
 			// Compras ao Pagamento (S2P).
 			's2p-matching-3-vias'        => array(
-				'How can three-way matching between purchase orders, receipts, and invoices be automated?',
-				'<p>The integration reads all three documents where they originate — the purchase order in the ERP, the receiving record in the warehouse or WMS, and the invoice sent by the supplier — and compares quantity, price, and commercial terms line by line. When all three match within the company\'s defined tolerances, the invoice goes straight to payment; when there is a discrepancy, the flow stops and alerts the responsible person with the exact reason for the difference. The finance team stops checking spreadsheet after spreadsheet and deals only with exceptions.</p>',
+				'How do you automate three-way matching between order, receipt and invoice?',
+				'<p>The integration reads the three documents where they originate — the purchase order in the ERP, the goods receipt in the warehouse or WMS and the invoice sent by the supplier — and compares quantity, price and commercial terms line by line. When all three match within the tolerances the company has set, the invoice goes straight to payment; when there is a discrepancy the flow stops and notifies the owner with the exact reason. The finance team stops checking spreadsheet by spreadsheet and handles only the exceptions.</p>',
 			),
 			's2p-visibilidade-gastos'    => array(
-				'Can the finance team gain real-time spend visibility?',
-				'<p>Yes. Because every stage of the cycle runs through the integration, the financial commitment is recorded the moment it happens: the approved requisition, the issued order, the confirmed receipt, and the released invoice. This data is consolidated by category, cost center, and supplier and sent to the company\'s ERP or BI tool, so you can track committed spend before it becomes a booked expense — and negotiate based on real volume per supplier.</p>',
+				'Can finance get real-time visibility of spend?',
+				'<p>Yes. Because every step of the cycle passes through the integration, the financial commitment is recorded the moment it happens: the requisition approved, the order issued, the receipt confirmed and the invoice released. That data is consolidated by category, cost centre and supplier and sent to the ERP or the company BI tool, which means committed spend can be followed before it becomes booked expense — and negotiations can be based on real volume per supplier.</p>',
 			),
 			's2p-segregacao-funcoes'     => array(
-				'How does segregation of duties work between approval and payment?',
-				'<p>Approving and paying are separate steps in the flow, with separate permissions: whoever authorizes the purchase is not the one who releases the payment, and the integration respects the roles already defined in the ERP and approval system. Every transition records who acted, when, and on which document, creating a complete approval history available for audit. No payment is triggered until the previous step has been completed by the authorized role.</p>',
+				'How does segregation of duties between approval and payment work?',
+				'<p>Approving and paying are separate steps of the flow, with separate permissions: whoever authorises the purchase is not the one who releases the payment, and the integration respects the roles already defined in the ERP and the approval system. Every transition records who acted, when and on which document, building a complete approval history available for audit. No payment is triggered before the previous step has been completed by an authorised role.</p>',
 			),
 
 			// Jornada do Colaborador (H2R).

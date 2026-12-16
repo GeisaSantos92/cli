@@ -101,7 +101,7 @@ trait Cliconnect_Seed_En_Cpts {
 	 * @return array<string,array<string,mixed>>
 	 */
 	protected function cases_en() {
-		$resumo_padrao = 'Implementing CLI Connect made it possible to integrate systems, automate events, and increase visibility across the entire operation.';
+		$resumo_padrao = 'Rolling out CLI Connect made it possible to integrate systems, automate events and gain visibility over the whole operation.';
 
 		return array(
 			'panasonic'           => array(

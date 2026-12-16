@@ -54,11 +54,11 @@ msgstr "Volver al inicio"
 
 #: archive-cli_case.php:48
 msgid "Conheça os resultados alcançados por nossos clientes"
-msgstr "Conozca los resultados alcanzados por nuestros clientes"
+msgstr "Conozca los resultados que lograron nuestros clientes"
 
 #: archive-cli_case.php:51
 msgid "Explore projetos que ajudaram empresas a ganhar eficiência, previsibilidade e capacidade de evolução."
-msgstr "Explore proyectos que ayudaron a empresas a ganar eficiencia, previsibilidad y capacidad de evolución."
+msgstr "Explore proyectos que ayudaron a las empresas a ganar eficiencia, previsibilidad y capacidad de evolución."
 
 #: archive-cli_case.php:173
 msgid "Case em andamento"
