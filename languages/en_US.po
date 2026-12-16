@@ -54,15 +54,15 @@ msgstr "Back to home"
 
 #: archive-cli_case.php:48
 msgid "Conheça os resultados alcançados por nossos clientes"
-msgstr "See the results our clients have achieved"
+msgstr "Discover the results our clients have achieved"
 
 #: archive-cli_case.php:51
 msgid "Explore projetos que ajudaram empresas a ganhar eficiência, previsibilidade e capacidade de evolução."
-msgstr "Explore projects that helped companies gain efficiency, predictability and room to evolve."
+msgstr "Explore projects that helped companies gain efficiency, predictability, and the ability to evolve."
 
 #: archive-cli_case.php:173
 msgid "Case em andamento"
-msgstr "Case study in progress"
+msgstr "Case in progress"
 
 #: archive-cli_solucao.php:24
 #: taxonomy-cli_categoria_solucao.php:28
@@ -223,11 +223,11 @@ msgstr "Paste the full Google Analytics or Google Tag Manager snippet here. It i
 #: inc/menu-walker.php:148
 #, php-format
 msgid "Abrir submenu de %s"
-msgstr "Open the %s submenu"
+msgstr "Open %s submenu"
 
 #: inc/pagination.php:75
 msgid "Navegação de páginas"
-msgstr "Pagination"
+msgstr "Page navigation"
 
 #: inc/pagination.php:81
 msgid "Página anterior"
@@ -255,7 +255,7 @@ msgstr "Solutions"
 
 #: inc/polylang.php:201
 msgid "Cases"
-msgstr "Case studies"
+msgstr "Case Studies"
 
 #: inc/template-tags.php:176
 msgid "Mudar o idioma"
@@ -293,7 +293,7 @@ msgstr "Technologies Used"
 
 #: single-cli_case.php:150
 msgid "Tópicos do case"
-msgstr "In this case study"
+msgstr "Case topics"
 
 #: single-cli_case.php:153
 #: single-cli_case.php:205
@@ -322,15 +322,15 @@ msgstr "The impact"
 
 #: single-cli_case.php:310
 msgid "Confira outros cases de sucesso"
-msgstr "See other success stories"
+msgstr "Explore More Success Stories"
 
 #: single-cli_case.php:336
 msgid "Ver case"
-msgstr "View case study"
+msgstr "View case"
 
 #: single-cli_case.php:345
 msgid "Confira nossos cases"
-msgstr "See our case studies"
+msgstr "Explore Our Case Studies"
 
 #: taxonomy-cli_categoria_solucao.php:122
 msgid "Nenhuma solução encontrada nesta categoria."
@@ -353,15 +353,15 @@ msgstr ""
 
 #: template-parts/blog/newsletter.php:19
 msgid "Se mantenha atualizado"
-msgstr "Stay up to date"
+msgstr "Stay Up to Date"
 
 #: template-parts/blog/newsletter.php:22
 msgid "Conteúdos, análises e boas práticas para apoiar decisões em tecnologia e operações da sua empresa"
-msgstr "Content, analysis and best practice to support technology and operations decisions at your company"
+msgstr "Insights, analysis, and best practices to support technology and operations decisions at your company"
 
 #: template-parts/blog/newsletter.php:35
 msgid "Digite seu e-mail"
-msgstr "Enter your email"
+msgstr "Enter your email address"
 
 #: template-parts/blog/newsletter.php:37
 msgid "Seu e-mail"
@@ -407,7 +407,7 @@ msgstr "Clients who trust CLI Connect"
 
 #: template-parts/contato/formulario.php:68
 msgid "Entre em contato"
-msgstr "Get in touch"
+msgstr "Get in Touch"
 
 #: template-parts/contato/formulario.php:72
 msgid "E-mail"
@@ -415,7 +415,7 @@ msgstr "Email"
 
 #: template-parts/contato/formulario.php:90
 msgid "Nossas redes"
-msgstr "Our social channels"
+msgstr "Follow Us"
 
 #: template-parts/contato/formulario.php:115
 msgid "WhatsApp"
@@ -672,13 +672,13 @@ msgid "(00) 00000-0000"
 msgstr "+55 (00) 00000-0000"
 
 msgid "Digite sua mensagem"
-msgstr "Type your message"
+msgstr "Enter your message"
 
 msgid "Ao enviar, concordo em receber comunicações da CLI"
 msgstr "By submitting, I agree to receive communications from CLI"
 
 msgid "Enviar"
-msgstr "Send"
+msgstr "Submit"
 
 msgid "Mensagem enviada!"
 msgstr "Message sent!"
@@ -707,3 +707,16 @@ msgstr "We opened the WhatsApp chat in a new tab."
 #: template-parts/form-lead.php:71
 msgid "E-Mail Corporativo"
 msgstr "Corporate Email"
+
+#: taxonomy-cli_categoria_solucao.php:131
+msgid ""
+"Integre todos os sistemas da sua empresa e automatize seus fluxos de trabalho de ponta a ponta.\n"
+"Clique na ferramenta desejada abaixo para ver os detalhes, vantagens e casos de uso de cada integração."
+msgstr ""
+"Connect all your company's systems and automate workflows from end to end.\n"
+"Select a tool below to explore the details, benefits, and use cases for each integration."
+
+#: taxonomy-cli_categoria_solucao.php:143
+#: taxonomy-cli_categoria_solucao.php:158
+msgid "Pesquisar por alguma tecnologia"
+msgstr "Search for a Technology"

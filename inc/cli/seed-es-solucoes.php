@@ -36,7 +36,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 	protected function termos_solucao_es() {
 		return array(
 			// Categorias (nível 1).
-			'tecnologia'                         => array( 'Tecnología', 'tecnologia-es' ),
+			'tecnologia'                         => array( 'Tecnologías', 'tecnologia-es' ),
 			'industria'                          => array( 'Industria', 'industria-es' ),
 			'departamento'                       => array( 'Departamento', 'departamento-es' ),
 			'nuvem'                              => array( 'Nube', 'nube' ),
@@ -165,12 +165,12 @@ trait Cliconnect_Seed_Es_Solucoes {
 				'titulo' => 'Industria',
 				'url'    => $turl( 'industria' ),
 				'filhos' => array(
-					'Servicios Financieros' => $turl( 'servicos-financeiros' ),
+					'Servicios financieros' => $turl( 'servicos-financeiros' ),
 					'Manufactura'           => $turl( 'manufatura' ),
 					'Logística (3PL)'       => $turl( 'logistica-3pl' ),
 					'Software (ISV)'        => $turl( 'software-isv' ),
 					'Retail'                => $turl( 'varejo' ),
-					'Hotelería y Turismo'   => $turl( 'hotelaria-e-turismo' ),
+					'Hotelería y turismo'   => $turl( 'hotelaria-e-turismo' ),
 					'Seguros'               => $turl( 'seguros' ),
 				),
 			),
@@ -179,7 +179,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 				'url'    => $turl( 'departamento' ),
 				'filhos' => array(
 					'Recursos Humanos (RR. HH.)'      => $turl( 'recursos-humanos-rh' ),
-					'Operaciones de Ingresos (RevOps)' => $turl( 'operacoes-de-receita-revops' ),
+					'Operaciones de ingresos (RevOps)' => $turl( 'operacoes-de-receita-revops' ),
 					'Marketing'                       => $turl( 'marketing' ),
 					'Finanzas'                        => $turl( 'financeiro' ),
 				),
@@ -197,25 +197,25 @@ trait Cliconnect_Seed_Es_Solucoes {
 				'titulo' => 'Por Iniciativa',
 				'url'    => $turl( 'por-iniciativa' ),
 				'filhos' => array(
-					'Modernización de Sistemas Heredados' => $turl( 'atualizacao-de-sistemas-legados' ),
-					'Del Pedido al Cobro'                 => $turl( 'pedido-ao-recebimento' ),
-					'IA Corporativa'                      => $turl( 'ia-corporativa' ),
-					'De la Compra al Pago'                => $turl( 'compras-ao-pagamento' ),
-					'Recorrido del Colaborador'           => $turl( 'jornada-do-colaborador' ),
-					'Soberanía de Datos'                  => $turl( 'soberania-de-dados' ),
-					'Visión 360° del Cliente'             => $turl( 'visao-360-do-cliente' ),
+					'Modernización de sistemas heredados' => $turl( 'atualizacao-de-sistemas-legados' ),
+					'Del pedido al cobro (O2C)'                 => $turl( 'pedido-ao-recebimento' ),
+					'IA corporativa'                      => $turl( 'ia-corporativa' ),
+					'De compras a pagos (S2P)'                => $turl( 'compras-ao-pagamento' ),
+					'Ciclo del colaborador (H2R)'           => $turl( 'jornada-do-colaborador' ),
+					'Soberanía de datos'                  => $turl( 'soberania-de-dados' ),
+					'Visión 360° del cliente'             => $turl( 'visao-360-do-cliente' ),
 					'Modernización de ERP'                => $turl( 'modernizacao-de-erp' ),
 				),
 			),
 			array(
-				'titulo' => 'Ver todas',
+				'titulo' => 'Ver todos',
 				'url'    => $solucoes_base,
 			),
 		);
 
-		$descricao_produto    = 'Integre todos sus sistemas y ponga agentes de IA personalizados a trabajar en sus procesos.';
+		$descricao_produto    = 'Integre todos sus sistemas e incorpore agentes de IA personalizados para trabajar en sus procesos.';
 		$descricao_flow       = 'Cree portales, registros y aprobaciones ya integrados a sus sistemas, sin código y sin planillas.';
-		$descricao_signature  = 'Una experiencia dedicada para empresas que conducen proyectos críticos y exigen un nivel superior de acompañamiento, gobernanza y soporte.';
+		$descricao_signature  = 'Una experiencia dedicada para empresas que gestionan proyectos críticos y requieren un nivel superior de acompañamiento, gobernanza y soporte.';
 
 		$this->montar_menu_traduzido(
 			'principal',
@@ -252,7 +252,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 					'url'    => '#', // Sem URL, como no português: só abre o dropdown em lista.
 					'filhos' => array(
 						'Sea Socio'            => $this->url_pagina_traduzida( 'programa-de-parceiros' ),
-						'Trabaja con nosotros' => $this->url_pagina_traduzida( 'trabalhe-conosco' ),
+						'Trabaje con nosotros' => $this->url_pagina_traduzida( 'trabalhe-conosco' ),
 						'Blog'                 => $blog_url,
 						'Contacto'             => $this->url_pagina_traduzida( 'contato' ),
 					),
@@ -286,7 +286,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 								// 'Casos de éxito' => $cases_url, // oculto
 								'Sea Socio'             => $this->url_pagina_traduzida( 'programa-de-parceiros' ),
 								'Blog'                  => $blog_url,
-								'Trabaja con nosotros'  => $this->url_pagina_traduzida( 'trabalhe-conosco' ),
+								'Trabaje con nosotros'  => $this->url_pagina_traduzida( 'trabalhe-conosco' ),
 								'Contacto'              => $this->url_pagina_traduzida( 'contato' ),
 							),
 						),
@@ -297,7 +297,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 					'url'    => '#',
 					'filhos' => array(
 						array(
-							'titulo' => 'Tecnología',
+							'titulo' => 'Sistemas',
 							'url'    => $turl( 'tecnologia' ),
 							'filhos' => array(
 								'Claude'         => $turl( 'claude' ),
@@ -309,7 +309,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 								'Senior'         => $turl( 'senior' ),
 								'Dynamics 365'   => $turl( 'dynamics-365' ),
 								array(
-									'titulo'  => 'Ver todas',
+									'titulo'  => 'Ver todos',
 									'url'     => $turl( 'tecnologia' ),
 									'classes' => 'link-ver-todos',
 								),
@@ -325,12 +325,12 @@ trait Cliconnect_Seed_Es_Solucoes {
 							'titulo' => 'Industria',
 							'url'    => $turl( 'industria' ),
 							'filhos' => array(
-								'Servicios Financieros' => $turl( 'servicos-financeiros' ),
+								'Servicios financieros' => $turl( 'servicos-financeiros' ),
 								'Manufactura'           => $turl( 'manufatura' ),
 								'Logística (3PL)'       => $turl( 'logistica-3pl' ),
 								'Software (ISV)'        => $turl( 'software-isv' ),
 								'Retail'                => $turl( 'varejo' ),
-								'Hotelería y Turismo'   => $turl( 'hotelaria-e-turismo' ),
+								'Hotelería y turismo'   => $turl( 'hotelaria-e-turismo' ),
 								'Seguros'               => $turl( 'seguros' ),
 							),
 						),
@@ -345,7 +345,7 @@ trait Cliconnect_Seed_Es_Solucoes {
 							'url'    => $turl( 'departamento' ),
 							'filhos' => array(
 								'Recursos Humanos (RR. HH.)'       => $turl( 'recursos-humanos-rh' ),
-								'Operaciones de Ingresos (RevOps)' => $turl( 'operacoes-de-receita-revops' ),
+								'Operaciones de ingresos (RevOps)' => $turl( 'operacoes-de-receita-revops' ),
 								'Marketing'                        => $turl( 'marketing' ),
 								'Finanzas'                         => $turl( 'financeiro' ),
 							),
@@ -366,16 +366,16 @@ trait Cliconnect_Seed_Es_Solucoes {
 					'url'    => '#',
 					'filhos' => array(
 						array(
-							'titulo' => 'Por Iniciativa',
+							'titulo' => 'Iniciativas',
 							'url'    => $turl( 'por-iniciativa' ),
 							'filhos' => array(
-								'Modernización de Sistemas Heredados' => $turl( 'atualizacao-de-sistemas-legados' ),
-								'IA Corporativa'                      => $turl( 'ia-corporativa' ),
-								'De la Compra al Pago'                => $turl( 'compras-ao-pagamento' ),
-								'Del Pedido al Cobro'                 => $turl( 'pedido-ao-recebimento' ),
-								'Recorrido del Colaborador'           => $turl( 'jornada-do-colaborador' ),
-								'Soberanía de Datos'                  => $turl( 'soberania-de-dados' ),
-								'Visión 360° del Cliente'             => $turl( 'visao-360-do-cliente' ),
+								'Modernización de sistemas heredados' => $turl( 'atualizacao-de-sistemas-legados' ),
+								'IA corporativa'                      => $turl( 'ia-corporativa' ),
+								'De compras a pagos (S2P)'                => $turl( 'compras-ao-pagamento' ),
+								'Del pedido al cobro (O2C)'                 => $turl( 'pedido-ao-recebimento' ),
+								'Ciclo del colaborador (H2R)'           => $turl( 'jornada-do-colaborador' ),
+								'Soberanía de datos'                  => $turl( 'soberania-de-dados' ),
+								'Visión 360° del cliente'             => $turl( 'visao-360-do-cliente' ),
 								'Modernización de ERP'                => $turl( 'modernizacao-de-erp' ),
 							),
 						),
@@ -408,18 +408,18 @@ trait Cliconnect_Seed_Es_Solucoes {
 	 */
 	protected function base_solucao_es() {
 		return array(
-			'solucao_hero_btn1_texto' => 'Solicite una demostración',
+			'solucao_hero_btn1_texto' => 'Agende una demostración',
 			'solucao_hero_btn1_url'   => '/es/contacto/',
 			'solucao_hero_btn2_texto' => 'Conozca nuestra solución',
 			'solucao_hero_btn2_url'   => '/es/contacto/',
 			'solucao_pilares_eyebrow' => 'Pilares',
 			'solucao_casos_eyebrow'   => 'casos de uso',
-			'solucao_casos_cta_texto' => 'Solicite una demostración',
+			'solucao_casos_cta_texto' => 'Agende una demostración',
 			'solucao_casos_cta_url'   => '/es/contacto/',
 			'solucao_selos_eyebrow'   => 'compliance y seguridad',
-			'solucao_selos_titulo'    => 'Lideramos el mercado cuando se trata de compliance y seguridad',
-			'solucao_selos_corpo'     => 'Sus datos, procesos e integraciones protegidos por los más altos estándares globales.',
-			'solucao_faq_titulo'      => 'Preguntas Frecuentes',
+			'solucao_selos_titulo'    => 'Lideramos el mercado en compliance y seguridad',
+			'solucao_selos_corpo'     => 'Sus datos, procesos e integraciones están protegidos por los más altos estándares globales.',
+			'solucao_faq_titulo'      => 'Preguntas frecuentes',
 			'solucao_dif_eyebrow'     => 'diferencial técnico',
 			'solucao_plat_eyebrow'    => 'plataforma única',
 			'solucao_acel_eyebrow'    => 'Aceleradores de integración',

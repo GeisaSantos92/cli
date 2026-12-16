@@ -54,37 +54,37 @@ trait Cliconnect_Seed_En_Faq {
 			// Salesforce.
 			'sf-apis'       => array(
 				'Which Salesforce APIs are supported?',
-				'<p>CLI Connect supports the main Salesforce REST APIs, including the REST API, Bulk API, Streaming API (Push Topics) and the Subscription API (Platform Events). Which API is used is decided by the data volume and the real-time event requirements of each integration.</p>',
+				'<p>CLI Connect supports the main Salesforce REST APIs, including the REST API, Bulk API, Streaming API (Push Topics), and Subscription API (Platform Events). The API is chosen based on each integration\'s data volume and need for real-time events.</p>',
 			),
 			'sf-firewall'   => array(
 				'Can Salesforce be integrated with an on-premises ERP without opening firewall ports?',
-				'<p>Yes. CLI Connect uses the Boomi Atom, an integration agent installed inside the corporate network that communicates outbound with the cloud platform. No inbound firewall ports are needed, so the security of the internal infrastructure is fully preserved.</p>',
+				'<p>Yes. CLI Connect uses Boomi Atom, an integration agent installed inside the corporate network that handles outbound communication with the cloud platform. There is no need to open inbound firewall ports, fully preserving the security of the internal infrastructure.</p>',
 			),
 			'sf-mulesoft'   => array(
-				'How does CLI Connect compare to MuleSoft?',
-				'<p>CLI Connect uses Boomi as its integration platform, which offers a low-code interface, a more predictable pricing model and a lower cost of operation than MuleSoft. On top of that, the CLI Connect managed model includes running, monitoring and ongoing support, so there is no need for an internal team dedicated to the platform.</p>',
+				'How does CLI Connect compare with MuleSoft?',
+				'<p>CLI Connect uses Boomi as its integration platform, which offers a low-code interface, a more predictable pricing model, and lower operating costs compared to MuleSoft. In addition, CLI Connect\'s managed model includes operation, monitoring, and ongoing support, eliminating the need for a dedicated in-house platform team.</p>',
 			),
 			'sf-atualizacoes' => array(
-				'Do the integrations keep working after Salesforce updates?',
-				'<p>Yes. Salesforce maintains backward compatibility across its versioned APIs, and CLI Connect follows every release to keep the integrations stable. The monitoring team validates the critical flows at each update and raises preventive support when needed.</p>',
+				'Do integrations continue to work after Salesforce updates?',
+				'<p>Yes. Salesforce maintains backward compatibility in its versioned APIs, and CLI Connect follows each release to ensure integrations remain stable. The monitoring team validates critical flows with every update and triggers preventive support when needed.</p>',
 			),
 			'sf-produtos'   => array(
 				'Which Salesforce products can be integrated?',
-				'<p>Sales Cloud, Marketing Cloud, Service Cloud, Revenue Cloud, Data Cloud and the other solutions on the Salesforce platform can all be integrated using the same integration architecture.</p>',
+				'<p>Sales Cloud, Marketing Cloud, Service Cloud, Revenue Cloud, Data Cloud, and other Salesforce solutions can all be integrated using the same integration architecture.</p>',
 			),
 
 			// Oracle NetSuite.
 			'oracle-netsuite-suiteScript'              => array(
-				'How do you cut the dependency on custom SuiteScript?',
-				'<p>CLI Connect uses the native NetSuite APIs — SuiteTalk REST/SOAP and RESTlets — to build reusable integrations without a script written for each project. Instead of developing and maintaining SuiteScript for every integration, the platform concentrates the flows in configurable connectors, which cuts the amount of custom code and the maintenance effort over time.</p>',
+				'How can you reduce reliance on custom SuiteScript?',
+				'<p>CLI Connect uses NetSuite\'s native APIs — SuiteTalk REST/SOAP and RESTlets — to create reusable integrations without project-specific scripts. Instead of developing and maintaining SuiteScript for each integration, the platform centralizes workflows in configurable connectors, reducing the volume of custom code and maintenance effort over time.</p>',
 			),
 			'oracle-netsuite-subsidiarias'             => array(
 				'Can the same integration be replicated for new subsidiaries?',
-				'<p>Yes. With NetSuite OneWorld, CLI Connect replicates integrations across subsidiaries without rebuilding them. The platform handles segmentation by subsidiary, applies the business rules specific to each entity and standardises financial and operational data flows globally, so consistency does not depend on extra development for every subsidiary that joins.</p>',
+				'<p>Yes. With NetSuite OneWorld, CLI Connect makes it possible to replicate integrations across subsidiaries without rebuilding them. The platform manages segmentation by subsidiary, applies each entity\'s specific business rules, and standardizes financial and operational data flows globally, ensuring consistency with no additional development for each new subsidiary added.</p>',
 			),
 			'oracle-netsuite-tba-oauth2'               => array(
-				'How does TBA/OAuth2 authentication work?',
-				'<p>NetSuite supports Token-Based Authentication (TBA) and OAuth 2.0 as authentication mechanisms for API integrations. CLI Connect uses those credentials to establish secure connections without storing user passwords, following enterprise security best practice. Access is governed by NetSuite roles and permissions, so each integration operates only within the scope it was authorised for.</p>',
+				'How does TBA/OAuth 2.0 authentication work?',
+				'<p>NetSuite supports Token-Based Authentication (TBA) and OAuth 2.0 as authentication mechanisms for API integrations. CLI Connect uses these credentials to establish secure connections without storing user passwords, following corporate security best practices. Access is controlled by NetSuite roles and permissions, ensuring that each integration operates only within its authorized scope.</p>',
 			),
 
 			// SAP ECC.
@@ -93,770 +93,770 @@ trait Cliconnect_Seed_En_Faq {
 				'<p>Yes. CLI Connect uses the Boomi Atom installed inside the on-premises ECC network, which establishes secure outbound connections with no inbound firewall ports. The local Runtime talks to the cloud platform over an encrypted channel, so SAP ECC stays completely isolated from the internet while still exchanging data with external systems.</p>',
 			),
 			'sap-ecc-cutover-s4hana'                   => array(
-				'How does the parallel cutover with S/4HANA work?',
+				'How does parallel cutover with S/4HANA work?',
 				'<p>During the migration to S/4HANA, CLI Connect runs both systems at once on the same integration platform. Data flows can be routed to ECC, to S/4HANA or to both, depending on the phase of the project, so there is no need to rebuild integrations after the cutover. Transaction history and mapping rules are preserved throughout the transition.</p>',
 			),
 			'sap-ecc-pos-migracao'                     => array(
-				'What changes in the integration after the move to S/4HANA?',
+				'What changes in the integration after migrating to S/4HANA?',
 				'<p>With CLI Connect, almost nothing has to be rebuilt. The platform abstracts the differences between the ECC RFC/BAPI and the S/4HANA OData/BAPIs, adapting the connectors automatically. Integrations with external systems such as Salesforce, e-commerce and tax platforms keep working with no change to the business flows already configured.</p>',
 			),
 
 			// SAP Business One.
 			'sap-business-one-service-layer'           => array(
-				'How does integration through the SAP B1 Service Layer work?',
-				'<p>CLI Connect uses the official SAP Business One REST/OData Service Layer to connect enterprise applications without relying on fragile customisation. Secure session authentication means every request is validated before it reaches the SAP B1 database, and the integration model hides the complexity of the native API, delivering ready-made mappings for orders, customers, products and tax documents.</p>',
+				'How does integration via the SAP B1 Service Layer work?',
+				'<p>CLI Connect uses the official SAP Business One Service Layer REST/OData to connect corporate applications without relying on fragile customizations. Secure session-based authentication ensures that every request is validated before accessing the SAP B1 database, and the integration model abstracts the complexity of the native API, delivering ready-made mappings for orders, customers, products, and tax documents.</p>',
 			),
 			'sap-business-one-migracao-s4hana'         => array(
-				'Can the integrations be migrated when the company moves to S/4HANA?',
-				'<p>Yes. The CLI Connect integration layer is agnostic to the SAP version. When you move from Business One to S/4HANA, the data flows stay on the platform and only the destination connector is reconfigured, preserving the whole history of mappings, business rules and connections with external systems, with no rebuild from scratch.</p>',
+				'Is it possible to migrate integrations when the company moves to S/4HANA?',
+				'<p>Yes. The CLI Connect integration layer is agnostic to the SAP version. When migrating from Business One to S/4HANA, data flows stay on the platform and only the destination connector is reconfigured, preserving the full history of mappings, business rules, and connections to external systems without rebuilding from scratch.</p>',
 			),
 			'sap-business-one-multiplas-filiais'       => array(
-				'How do you handle several branches in SAP B1?',
-				'<p>CLI Connect works with several SAP Business One companies at the same time, routing transactions to the right branch based on configurable business rules. You can consolidate orders from different channels into specific branches, synchronise price lists and stock across units and produce integrated financial reports with no additional customisation in SAP.</p>',
+				'How do you handle multiple branches in SAP B1?',
+				'<p>CLI Connect operates with multiple companies in SAP Business One simultaneously, routing transactions to the correct branch based on configurable business rules. You can consolidate orders from different channels into specific branches, synchronize price lists and inventory across units, and generate integrated financial reports without additional customizations in SAP.</p>',
 			),
 
 			// Target Sistemas.
 			'target-sistemas-edi-onboarding'           => array(
-				'How do you speed up onboarding a new supplier over EDI?',
-				'<p>CLI Connect provides a ready-made EDI integration accelerator that shortens supplier onboarding in Target ERP. The template includes pre-configured mappings for the main order, invoice and delivery confirmation formats, so there is no development from scratch and new partners can be connected in days rather than weeks.</p>',
+				'How Can You Speed Up EDI Onboarding for a New Supplier?',
+				'<p>CLI Connect provides a ready-made EDI integration accelerator that reduces supplier onboarding time in Target ERP. The template includes preconfigured mappings for the main order, electronic invoice, and delivery confirmation formats, eliminating development from scratch and making it possible to connect new partners in days instead of weeks.</p>',
 			),
 			'target-sistemas-forca-vendas'             => array(
-				'Can several field sales apps be integrated with Target?',
-				'<p>Yes. The CLI Connect platform acts as a central hub between Target ERP and several field sales apps at once. Orders captured in the field are transmitted to the ERP in real time, with stock, price list and commercial terms synchronised by team or region, and no individual customisation needed in each app.</p>',
+				'Can You Integrate Multiple Sales Force Applications with Target?',
+				'<p>Yes. The CLI Connect platform operates as a central hub between Target ERP and different sales force applications simultaneously. Orders captured in the field are transmitted to the ERP in real time, with inventory, price list, and commercial terms synchronized by team or region, with no individual customization required in each application.</p>',
 			),
 			'target-sistemas-financeiro-multi-empresa' => array(
-				'How does multi-company financial consolidation work?',
-				'<p>CLI Connect centralises the flow of financial data between branches and the holding company through governed integrations with Target ERP. Bank reconciliation, transfers between companies and consolidated reporting are automated, so the finance systems of each entity stay in sync with no manual intervention and with full traceability of every transaction.</p>',
+				'How Does Multi-Company Financial Consolidation Work?',
+				'<p>CLI Connect centralizes the flow of financial data between branches and the holding company through governed integrations with Target ERP. Bank reconciliations, intercompany transfers, and consolidated reports are automated, ensuring that each entity\'s financial systems stay synchronized with no manual intervention and full traceability for every transaction.</p>',
 			),
 
 			// Neogrid.
 			'neogrid-erp-nativo'                       => array(
-				'How do you integrate Neogrid with an ERP outside the native connectors?',
-				'<p>CLI Connect works as an integration layer independent of the native Neogrid connectors, so any ERP can be connected through the Boomi platform. It does this by translating the Neogrid EDI formats and APIs into the standard of the destination ERP, with no custom development in either system.</p>',
+				'How Can Neogrid Be Integrated with an ERP Without Native Connectors?',
+				'<p>CLI Connect acts as an integration layer independent of Neogrid\'s native connectors, making it possible to connect any ERP through the Boomi platform. It does so by translating Neogrid\'s EDI formats and APIs into the target ERP\'s standard, with no custom development required in each system.</p>',
 			),
 			'neogrid-bi-varejo'                        => array(
-				'Can retail visibility data be taken into enterprise BI?',
-				'<p>Yes. The integration extracts the sell-out, stockout and inventory data available in Neogrid and forwards it to the enterprise BI in real time or in scheduled batches. Sales and operations teams can then decide on current data, with no manual exports and no intermediate spreadsheets.</p>',
+				'Can Retail Visibility Data Be Sent to Enterprise BI?',
+				'<p>Yes. The integration extracts sell-out, stockout, and inventory data available in Neogrid and sends it to your corporate BI in real time or in scheduled batches. This allows sales and operations teams to make decisions based on up-to-date data, with no manual exports or intermediate spreadsheets.</p>',
 			),
 			'neogrid-traducao-edi'                     => array(
-				'How does EDI order translation work?',
-				'<p>The CLI Connect platform receives orders in the EDI format Neogrid transmits and translates them automatically into the native format of the internal ERP — XML, JSON or a proprietary layout. The process is audited with a log of every transaction, which gives traceability and makes diagnosis straightforward whenever something does not match.</p>',
+				'How Does EDI Order Translation Work?',
+				'<p>The CLI Connect platform receives orders in the EDI format transmitted by Neogrid and automatically translates them into the internal ERP\'s native format — whether XML, JSON, or proprietary layouts. The process is audited with logs for every transaction, ensuring traceability and making it easier to diagnose any discrepancies.</p>',
 			),
 
 			// Narwal (Comex).
 			'narwal-custos-importacao'                 => array(
-				'How do you synchronise import costs with the ERP automatically?',
-				'<p>CLI Connect integrates Narwal with the ERP through a dedicated integration layer, transmitting freight, customs clearance expenses and duties automatically as soon as they are recorded in the system. That removes manual entries, cuts reconciliation errors and keeps finance reflecting the real cost of each import.</p>',
+				'How Can You Automatically Synchronize Import Costs with Your ERP?',
+				'<p>CLI Connect integrates Narwal with the ERP through a dedicated integration layer, automatically transmitting freight, customs clearance expenses, and customs duties as soon as they are recorded in the system. This eliminates the need for manual entries, reduces reconciliation errors, and ensures that finance reflects the actual costs of each import process.</p>',
 			),
 			'narwal-multiplas-filiais'                 => array(
-				'Can several branches and foreign trade operations be integrated?',
-				'<p>Yes. The CLI Connect platform supports multi-company environments, so the foreign trade operations of different branches can be centralised in a single integration with the ERP. Each branch keeps its own visibility while the data is consolidated for corporate financial and operational analysis.</p>',
+				'Can You Integrate Multiple Branches and International Trade Operations?',
+				'<p>Yes. The CLI Connect platform supports multi-company environments, allowing you to centralize the foreign trade operations of different branches in a single integration with the ERP. Each branch keeps its individual visibility, while data is consolidated for corporate financial and operational analysis.</p>',
 			),
 			'narwal-duimp'                             => array(
-				'How does it work with the move to the DUIMP?',
-				'<p>The integration is adapted to the new DUIMP model (the single import declaration), connecting Narwal processes to the Brazilian federal revenue systems and to the ERP in a way that is compatible with the new scheme. That keeps the data flow between foreign trade and finance running through the transition.</p>',
+				'How Does the Transition to DUIMP Work?',
+				'<p>The integration is adapted to the new DUIMP (Single Import Declaration) model, connecting Narwal\'s processes to the Receita Federal systems and to the ERP in a way that is compatible with the new system. This ensures the transition happens without interruptions in the data flow between foreign trade and finance.</p>',
 			),
 
 			// OnBlox (WMS/TMS).
 			'onblox-estoque-erp'                       => array(
-				'How do you synchronise stock between OnBlox and the ERP?',
-				'<p>CLI Connect builds a real-time integration between OnBlox and the ERP, transmitting stock movements automatically at every warehouse transaction. That removes manual reprocessing, reduces inventory discrepancies and keeps the sales channels showing the stock that is actually available.</p>',
+				'How Do You Synchronize Inventory Between OnBlox and Your ERP?',
+				'<p>CLI Connect creates a real-time integration between OnBlox and the ERP, transmitting inventory movements automatically with every warehouse transaction. This eliminates manual rework, reduces inventory discrepancies, and ensures sales channels always reflect actual stock availability.</p>',
 			),
 			'onblox-frota-financeiro'                  => array(
-				'Can fleet data be integrated with finance?',
-				'<p>Yes. The integration connects the OnBlox fleet management module to the finance system, automating the transfer of maintenance, fuel and fine costs. Accounting entries are then produced accurately and operating cost reports stay current with no manual intervention.</p>',
+				'Can Fleet Data Be Integrated with Financial Systems?',
+				'<p>Yes. The integration connects the OnBlox fleet management module to the financial system, automatically sending maintenance, fuel, and fine costs. As a result, accounting entries are generated accurately and operational cost reports stay up to date with no manual intervention.</p>',
 			),
 			'onblox-multiplos-cds'                     => array(
-				'How does it work with several distribution centres?',
-				'<p>The CLI Connect platform supports several distribution centres, routing orders automatically to the most suitable one based on proximity, stock availability and operational capacity. Each centre works integrated with the ERP and the e-commerce, and the whole logistics operation stays visible from one place.</p>',
+				'How Does It Work with Multiple Distribution Centers?',
+				'<p>The CLI Connect platform supports multiple distribution centers, automatically routing orders to the most suitable DC based on proximity rules, stock availability, and operational capacity. Each DC operates integrated with the ERP and e-commerce, keeping centralized visibility over the entire logistics operation.</p>',
 			),
 
 			// Magento / Adobe Commerce.
 			'magento-extensoes'                        => array(
-				'How do you reduce the dependency on custom Magento extensions?',
-				'<p>CLI Connect builds an integration layer outside Magento, moving business logic — order, catalogue and payment synchronisation — onto the Boomi platform. That cuts the number of extensions installed, makes version upgrades simpler and keeps the Magento core stable and fast.</p>',
+				'How Can You Reduce Reliance on Custom Magento Extensions?',
+				'<p>CLI Connect creates an external integration layer for Magento, moving business logic — such as order, catalog, and payment synchronization — to the Boomi platform. This reduces the number of installed extensions, simplifies version upgrades, and keeps the Magento core stable and high-performing.</p>',
 			),
 			'magento-pim'                              => array(
-				'Can the catalogue be centralised through a PIM?',
-				'<p>Yes. The integration connects the PIM to Magento to synchronise products, descriptions, prices and attributes automatically. When something is updated in the PIM it propagates to Magento with no manual import, which keeps the catalogue consistent across every channel.</p>',
+				'Can You Centralize Your Catalog Through a PIM?',
+				'<p>Yes. The integration connects the PIM to Magento to synchronize products, descriptions, prices, and attributes automatically. When an update is made in the PIM, it propagates to Magento with no need for manual imports, ensuring catalog consistency across all channels.</p>',
 			),
 			'magento-pagamentos'                       => array(
-				'How does payment and anti-fraud reconciliation work?',
-				'<p>The integration connects the payment gateways and anti-fraud systems to company finance, automating the reconciliation of transactions made in Magento. Discrepancies are identified and handled in one place, which cuts manual errors and speeds up the financial close.</p>',
+				'How Does Payment Reconciliation and Fraud Prevention Work?',
+				'<p>The integration connects payment gateways and fraud-prevention systems to the company\'s finance team, automating reconciliation of transactions made in Magento. Discrepancies are identified and handled centrally, reducing manual errors and speeding up the financial close.</p>',
 			),
 
 			// Shopify.
 			'shopify-nfe'                                => array(
-				'How does CLI Connect powered by Boomi handle NF-e issuing from Shopify?',
-				'<p>The Boomi platform connects the orders received in Shopify to the Brazilian tax system, generating the NF-e automatically with the right product, tax and recipient details. It happens in real time once the order is confirmed, with no manual intervention and in line with the tax rules in force.</p>',
+				'How does CLI Connect powered by Boomi handle NF-e issuance from Shopify?',
+				'<p>The Boomi platform connects orders received in Shopify to the Brazilian tax system, automatically generating the NF-e with the correct product, tax, and recipient data. The process runs in real time after the order is confirmed, with no manual intervention and in compliance with current tax rules.</p>',
 			),
 			'shopify-estoque-multicanal'                 => array(
-				'Can stock be synchronised across several channels?',
-				'<p>Yes. CLI Connect integrates Shopify with the ERP, WMS and marketplaces, keeping stock up to date in real time on every channel. When a sale happens anywhere, the balance is decremented automatically everywhere else, which removes overselling and keeps the operation consistent.</p>',
+				'Can inventory be synchronized across multiple channels?',
+				'<p>Yes. CLI Connect integrates Shopify with ERP, WMS, and marketplaces, keeping inventory updated in real time across all channels. When a sale occurs at any point, the balance is automatically decremented on the others, eliminating overselling and ensuring operational consistency.</p>',
 			),
 			'shopify-plus'                               => array(
 				'Does it work with Shopify Plus?',
-				'<p>Yes. The integration supports both Shopify and Shopify Plus, drawing on the advanced APIs available in the Plus version for more complex automation, such as custom checkout flows, multiple stores and B2B operations.</p>',
+				'<p>Yes. The integration supports both Shopify and Shopify Plus, taking advantage of the advanced APIs available in the Plus version for more complex automations, such as custom checkout flows, multiple stores, and B2B operations.</p>',
 			),
 
 			// VTEX.
 			'vtex-pico-trafego'                          => array(
-				'How does CLI Connect powered by Boomi handle traffic peaks such as Black Friday?',
-				'<p>The Boomi platform runs on an elastic cloud architecture, scaling automatically to absorb order volumes well above normal. Through Black Friday the connectors keep processing orders, stock updates and payments with the same reliability, with no manual intervention and no infrastructure tuning.</p>',
+				'How does CLI Connect powered by Boomi handle traffic spikes such as Black Friday?',
+				'<p>The Boomi platform runs on an elastic cloud architecture, scaling automatically to absorb order volumes higher than in normal periods. During Black Friday, the connectors keep processing orders, inventory updates, and payments with the same reliability, with no need for manual intervention or infrastructure adjustments.</p>',
 			),
 			'vtex-multiplos-marketplaces'                => array(
-				'Can stock be synchronised between VTEX and several marketplaces?',
-				'<p>Yes. CLI Connect integrates VTEX with the main marketplaces, keeping stock up to date in real time on every channel. When a sale happens on any channel, stock is decremented automatically on the others, which avoids overselling and keeps the buying experience consistent.</p>',
+				'Can inventory be synchronized between VTEX and multiple marketplaces?',
+				'<p>Yes. CLI Connect integrates VTEX with the leading marketplaces, keeping inventory updated in real time across all channels. When a sale happens on any channel, inventory is automatically decremented on the others, avoiding overselling and ensuring a consistent shopping experience.</p>',
 			),
 			'vtex-ship-from-store'                       => array(
-				'How does ship-from-store fulfilment work?',
-				'<p>The integration matches the orders received in VTEX with the physical stores eligible to ship them, based on proximity, available stock and operational capacity. Picking, packing and dispatch are then managed by the integration between VTEX and the WMS or the store point-of-sale system.</p>',
+				'How does ship-from-store fulfillment work?',
+				'<p>The integration connects orders received in VTEX to eligible physical stores for shipping, based on proximity rules, available inventory, and operational capacity. The picking, packing, and dispatch process is managed by the integration between VTEX and the store\'s WMS or point-of-sale system.</p>',
 			),
 
 			// MV.
 			'mv-reduzir-glosas-ris-pacs'                 => array(
-				'How do you cut claim rejections with a RIS/PACS to MV integration?',
-				'CLI Connect validates the details of the exam request automatically before the exam happens, cross-checking data between RIS/PACS and MV to catch the inconsistencies that cause claim rejections before they occur.',
+				'How can RIS/PACS ↔ MV integration reduce claim denials?',
+				'CLI Connect automatically validates the exam order information before execution, cross-checking data between RIS/PACS and MV to detect inconsistencies that cause denials before they happen.',
 			),
 			'mv-conectar-mv-tasy-rede-hospitalar'        => array(
-				'Can MV and Tasy be connected in the same hospital network?',
-				'Yes. The platform works as a neutral integration layer and can orchestrate flows between MV and Tasy, so hospital networks running different HIS can share data in a standard way.',
+				'Can MV and Tasy be connected within the same hospital network?',
+				'Yes. The platform acts as a neutral integration layer and can orchestrate flows between MV and Tasy, allowing hospital networks with different HIS to share data in a standardized way.',
 			),
 			'mv-consolidacao-financeira-multi-unidade'   => array(
-				'How does multi-unit financial consolidation work?',
-				'CLI Connect collects financial data from each MV unit and centralises it in the enterprise ERP, removing manual consolidation in spreadsheets and giving a single view of the financial result across the network.',
+				'How does multi-facility financial consolidation work?',
+				'CLI Connect collects financial data from each MV unit and centralizes it in the corporate ERP, eliminating manual spreadsheet consolidations and ensuring unified visibility into the network\'s financial results.',
 			),
 
 			// Tasy.
 			'tasy-cli-connect-tasy-open-api'             => array(
-				'How does CLI Connect powered by Boomi use the Tasy Open API?',
-				'CLI Connect connects to the Tasy Open API with secure authentication and orchestrates the integration flows between Tasy and external systems such as the ERP, health insurers and laboratories — without changing the hospital core.',
+				'How does CLI Connect powered by Boomi use Tasy Open API?',
+				'CLI Connect connects to the Tasy Open API with secure authentication and orchestrates the integration flows between Tasy and external systems such as ERP, health insurers, and laboratories — without changing the hospital core.',
 			),
 			'tasy-faturamento-tiss-multiplas-operadoras' => array(
-				'Can TISS billing be integrated for several health insurers?',
-				'Yes. The platform allows connectors to be configured for different health insurers, processing claims and authorisation responses centrally and automatically.',
+				'Can TISS billing be integrated across multiple health insurers?',
+				'Yes. The platform lets you configure connectors for different health insurers, processing authorization forms and responses centrally and automatically.',
 			),
 			'tasy-consolidacao-financeira-multi-hospital' => array(
 				'How does multi-hospital financial consolidation work?',
-				'CLI Connect builds a single integration layer that collects financial data from several Tasy units and sends it to the enterprise ERP, removing manual reconciliation work.',
+				'CLI Connect creates a single integration layer that collects financial data from multiple Tasy units and sends it to the corporate ERP, eliminating manual reconciliation processes.',
 			),
 
 			// Bionexo.
 			'bionexo-sincronizar-pedidos-erp'            => array(
-				'How do you synchronise Bionexo purchase orders straight with the ERP?',
-				'CLI Connect connects through the Bionexo API and fires an event at every newly approved order, writing it automatically into the hospital ERP — Totvs or SAP, for example — with no manual intervention.',
+				'How can I synchronize Bionexo purchase orders directly with the ERP?',
+				'CLI Connect connects via the Bionexo API and triggers events for every newly approved order, automatically writing them to the hospital ERP — such as Totvs or SAP — with no manual intervention.',
 			),
 			'bionexo-conciliar-notas-fiscais'            => array(
 				'Can invoices be reconciled automatically?',
-				'Yes. The platform captures the invoices issued through Bionexo and reconciles them against the purchase orders recorded in the ERP, flagging discrepancies and removing the manual checking step.',
+				'Yes. The platform captures the invoices issued by Bionexo and reconciles them with the purchase orders recorded in the ERP, flagging discrepancies and eliminating the manual checking process.',
 			),
 			'bionexo-multiplas-unidades-hospitalares'    => array(
-				'How does it work with several hospital units?',
-				'The integration supports several units in a single setup: each unit can have its own credentials and independent flows, all centralised and monitored on the same platform.',
+				'How does it work across multiple hospital facilities?',
+				'The integration supports multiple units in a single configuration: each unit can have its own credentials and independent workflows, centralized and monitored on the same platform.',
 			),
 
 			// Zendesk.
 			'zendesk-processo-sem-app-pago'              => array(
-				'How do you build a Zendesk process that writes to another system with no paid app?',
-				'CLI Connect works as an external integration layer: Zendesk fires an event through a webhook, the platform receives it, processes it and writes the data into the destination system — SAP or Totvs, for example — with no paid Marketplace app involved.',
+				'How can I create a Zendesk process that writes to another system without a paid app?',
+				'<p>CLI Connect acts as an external integration layer: Zendesk triggers a webhook event, the platform receives and processes it, and writes the data to the destination system — such as SAP or Totvs — with no paid Marketplace apps required.</p>',
 			),
 			'zendesk-enriquecer-ticket-erp-crm'          => array(
-				'How do you enrich a ticket with ERP and CRM data in real time?',
-				'When a ticket is opened, CLI Connect queries the ERP and the CRM in parallel using the customer email or ID and returns the data — orders, invoices, contracts — into the ticket through the Zendesk API, with no manual step from the agent.',
+				'How can I enrich a ticket with ERP and CRM data in real time?',
+				'<p>When a ticket is opened, CLI Connect queries the ERP and CRM in parallel using the customer\'s email or ID and returns the data — orders, invoices, contracts — directly in the ticket via the Zendesk API, with no manual intervention from the agent.</p>',
 			),
 			'zendesk-tickets-macros-agentes-ia'          => array(
 				'Can tickets and macros be exposed as tools for AI agents?',
-				'Yes. CLI Connect publishes the Zendesk endpoints as authenticated MCP tools. AI agents can query tickets, apply macros and update fields using natural language, with permissions controlled by scope.',
+				'<p>Yes. CLI Connect publishes Zendesk endpoints as authenticated MCP tools. AI agents can look up tickets, apply macros, and update fields using natural language, with scope-based permission controls.</p>',
 			),
 			'zendesk-sincronizacao-status-crm'           => array(
-				'How does status synchronisation between Zendesk and the CRM work?',
-				'CLI Connect watches for status changes in Zendesk through a webhook and replicates the state in the CRM in real time. The reverse also works: updates in the CRM are reflected automatically in the Zendesk ticket.',
+				'How does status synchronization between Zendesk and CRM work?',
+				'<p>CLI Connect monitors status changes in Zendesk via webhook and replicates the status in the CRM in real time. The reverse flow is also supported: updates in the CRM are automatically reflected in the Zendesk ticket.</p>',
 			),
 
 			// Portal de API / MCP Server.
 			'portal-de-api-diferenca-api-mcp'            => array(
 				'What is the difference between publishing an API and exposing an MCP server?',
-				'An API publishes documented REST endpoints for systems and applications to consume. An MCP Server exposes authenticated tools for AI agents, which use natural language to discover and run the actions available in the portal.',
+				'<p>The API publishes documented REST endpoints for consumption by systems and applications. The MCP Server exposes authenticated tools for consumption by AI agents, which use natural language to discover and execute the actions available in the Portal.</p>',
 			),
 			'portal-de-api-agente-descobre-ferramentas'  => array(
-				'How does an AI agent find and use the tools published in the portal?',
-				'The agent connects to the portal MCP server, which lists the available tools automatically with name, description and parameters. The agent then picks and runs the right tool, with authentication and scope control inherited from the platform.',
+				'How does an AI agent discover and use tools published in the Portal?',
+				'<p>The agent connects to the Portal\'s MCP server, which automatically lists the available tools with their names, descriptions, and parameters. The agent selects and executes the appropriate tool with authentication and scope control inherited from the platform.</p>',
 			),
 			'portal-de-api-limitar-acesso-consumidor'    => array(
-				'Can the access of each consumer be limited?',
-				'Yes. Each consumer — a system, a person or an agent — gets its own credentials with defined scopes. The portal controls which APIs and tools each consumer can reach, and audits every call.',
+				'Can access be restricted for each consumer?',
+				'<p>Yes. Each consumer — whether a system, user, or agent — receives its own credentials with defined scopes. The Portal controls which APIs and tools each consumer can access and audits all calls.</p>',
 			),
 			'portal-de-api-pipeline-vira-api'            => array(
-				'Can an existing pipeline become an API with no rework?',
-				'Yes. The API Portal publishes Boomi pipelines you have already built as documented REST endpoints in a few clicks, with no new development project and no integration rewritten.',
+				'Can an existing pipeline become an API without rework?',
+				'<p>Yes. The API Portal lets you publish existing Boomi pipelines as documented REST endpoints in just a few clicks, without creating new development projects or rewriting integrations.</p>',
 			),
 
 			// ServiceNow.
 			'servicenow-processo-sem-modulo'             => array(
-				'How do you build a ServiceNow process that writes directly into another system, with no native integration module?',
-				'<p>CLI Connect works as an external integration layer: ServiceNow fires an event through the API, the platform receives it, processes it and writes the data into the destination system — SAP or Totvs, for example — with no Spokes and no additional ServiceNow modules.</p>',
+				'How can you create a ServiceNow process that writes data directly to another system without a native integration module?',
+				'<p>CLI Connect acts as an external integration layer: ServiceNow triggers an event via API, the platform receives it, processes it, and writes the data to the destination system — such as SAP or Totvs — without the need for Spokes or additional ServiceNow modules.</p>',
 			),
 			'servicenow-cadastro-produtos-totvs'         => array(
-				'How does the product registration to Totvs ERP example work?',
-				'<p>The user fills in a form in the ServiceNow service catalogue. Once it is approved, CLI Connect receives the payload, validates the data and calls the Totvs API to create the product. ServiceNow gets the confirmation and closes the ticket automatically.</p>',
+				'How does the product registration → TOTVS ERP example work?',
+				'<p>The user fills out a form in the ServiceNow service catalog. Once approved, CLI Connect receives the payload, validates the data, and calls the Totvs API to create the product. ServiceNow receives the confirmation and closes the ticket automatically.</p>',
 			),
 			'servicenow-agente-ia-incidente'             => array(
-				'How does an AI agent open a ServiceNow incident automatically?',
-				'<p>The AI agent sends a request to CLI Connect with the event data. The platform formats the payload to the ServiceNow schema and creates the incident through the REST API, including category, urgency and description — with no human involved.</p>',
+				'How can an AI agent automatically create an incident in ServiceNow?',
+				'<p>The AI agent sends a request to CLI Connect with the event data. The platform formats the payload according to the ServiceNow schema and creates the incident via REST API, including category, urgency, and description — with no human intervention.</p>',
 			),
 
 			// Freshservice.
 			'freshservice-processo-sem-modulo'           => array(
-				'Can a business process be built in Freshservice without buying an extra module?',
-				'<p>Yes. CLI Connect lets you build forms, approvals and service catalogues that integrate directly with the internal systems — ERP and CRM, for instance — with no need to buy additional Freshservice modules.</p>',
+				'Can you create a business process in Freshservice without purchasing an additional module?',
+				'<p>Yes. CLI Connect lets you create forms, approvals, and service catalogs that integrate directly with internal systems — such as ERP and CRM — without purchasing additional Freshservice modules.</p>',
 			),
 			'freshservice-formulario-grava-sistema'      => array(
-				'How does a Freshservice form write straight into another internal system?',
-				'<p>The integration runs through the Freshservice REST APIs. When a user submits a form, CLI Connect triggers the integration flow, which translates and sends the data to the destination system — SAP, Totvs or Active Directory, for example — in real time.</p>',
+				'How does a Freshservice form write directly to another internal system?',
+				'<p>The integration is done through Freshservice\'s REST APIs. When a user submits a form, CLI Connect triggers the integration workflow, which translates and sends the data to the destination system — such as SAP, Totvs, or Active Directory — in real time.</p>',
 			),
 			'freshservice-abrir-tickets-automaticamente' => array(
-				'How do you open tickets automatically from another system?',
-				'<p>Events from external systems — monitoring alerts, HR events or security incidents — call the CLI Connect API, which creates the matching tickets in Freshservice with the right data and priority.</p>',
+				'How can tickets be created automatically from another system?',
+				'<p>Events from external systems — such as monitoring alerts, HR events, or security incidents — trigger API calls to CLI Connect, which creates the corresponding tickets in Freshservice with the correct data and priorities.</p>',
 			),
 
 			// Thomson Reuters Tax One.
 			'tax-one-divergencia-calculo'                => array(
-				'How do you avoid tax calculation differences between the ERP and the e-commerce?',
-				'<p>CLI Connect centralises every call to the Tax One engine at a single integration point. Both the ERP and the e-commerce query the same tax engine, so the tax calculated at checkout is identical to the one recorded on the invoice the ERP issues, and the discrepancies disappear.</p>',
+				'How can you prevent tax calculation discrepancies between ERP and e-commerce systems?',
+				'<p>CLI Connect centralizes all calls to the Tax One engine at a single integration point. Both the ERP and e-commerce query the same tax engine, ensuring the tax calculated at checkout is identical to the tax recorded on the invoice issued by the ERP and eliminating calculation discrepancies.</p>',
 			),
 			'tax-one-multiplos-erps'                     => array(
-				'Can the tax engine be centralised for several ERPs?',
-				'<p>Yes. CLI Connect can connect different ERPs — SAP, TOTVS and Dynamics, for example — to the same Tax One engine. Each system makes its calculation calls independently, but all of them go through the same tax rule configuration, which keeps the whole organisation consistent.</p>',
+				'Can the tax engine be centralized across multiple ERP systems?',
+				'<p>Yes. CLI Connect makes it possible to connect different ERPs — such as SAP, TOTVS, and Dynamics — to the same Tax One engine. Each system makes its calculation calls independently, but they all go through the same tax rule configuration, ensuring tax consistency across the entire organization.</p>',
 			),
 			'tax-one-auditoria-chamadas'                 => array(
-				'How does the audit of calls to the calculation engine work?',
-				'<p>CLI Connect records every call made to Tax One, including the source system, the parameters sent, the result returned and the timestamp. That audit trail is available for consultation, which makes it straightforward to evidence a calculation during a tax inspection.</p>',
+				'How are requests to the calculation engine audited?',
+				'<p>CLI Connect logs every call made to Tax One, including the source system, the parameters sent, the result returned, and the operation timestamp. This audit trail is available for review, making it easier to substantiate calculations during tax audit processes.</p>',
 			),
 
 			// RD Station Marketing.
 			'rd-station-marketing-nutricao'              => array(
-				'How do you stop a lead who has already bought from receiving nurture emails?',
-				'<p>CLI Connect can automatically remove the lead from the active RD Station Marketing lists as soon as it sees a won deal or a converted customer in the CRM. Contacts who have already bought stop receiving nurture flows automatically, with no manual step from the marketing team.</p>',
+				'How can I prevent a closed lead from continuing to receive nurturing emails?',
+				'<p>CLI Connect can automatically remove the lead from RD Station Marketing\'s active lists when it detects a won deal or converted customer in the CRM. That way, contacts who have already closed a sale automatically stop receiving nurturing workflows, with no manual intervention from the marketing team.</p>',
 			),
 			'rd-station-marketing-atribuicao'            => array(
-				'Can campaign attribution be measured through to the close in the ERP?',
-				'<p>Yes. CLI Connect connects RD Station Marketing campaign data with the sales and billing records in the ERP. You can then trace the lead journey from the first click on a campaign to the invoiced order, which gives real visibility of the ROI of each marketing action.</p>',
+				'Can campaign attribution be measured through to deal closure in the ERP?',
+				'<p>Yes. CLI Connect connects RD Station Marketing campaign data with sales and billing records in the ERP. This makes it possible to track the lead\'s journey from the first campaign click to the invoiced order, providing visibility into the real ROI of each marketing action.</p>',
 			),
 			'rd-station-marketing-webhooks'              => array(
-				'How does the real-time webhook integration work?',
-				'<p>RD Station Marketing sends events through a webhook as soon as something happens — a form submitted, a lead qualified, an automation completed. CLI Connect receives those events, validates the payload and triggers the configured flows immediately, with no polling. Average latency is a matter of seconds, so the data reaches the CRM or ERP practically in real time.</p>',
+				'How does real-time webhook integration work?',
+				'<p>RD Station Marketing sends webhook events as soon as an action occurs — a form is submitted, a lead is qualified, an automation is completed. CLI Connect receives these events, validates the payload, and triggers the configured workflows immediately, with no polling required. Average latency is seconds, ensuring data reaches the CRM or ERP in near real time.</p>',
 			),
 
 			// RD Station CRM.
 			'rd-station-crm-erp'                         => array(
-				'How do you synchronise closed deals straight with the ERP?',
-				'<p>When a deal closes in RD Station CRM, CLI Connect picks the event up through a webhook and triggers the configured integration flow automatically — creating the order, contract or customer record in the ERP with no manual step. The field mapping is defined once and can be adjusted to the rules of your sales process.</p>',
+				'How can closed deals be synchronized directly with the ERP?',
+				'<p>When a deal is closed in RD Station CRM, CLI Connect detects the event via webhook and automatically triggers the configured integration workflow — creating the order, contract, or customer record in the ERP with no manual intervention. Field mapping is defined once and can be adjusted to match your sales process rules.</p>',
 			),
 			'rd-station-crm-multiplas-contas'            => array(
-				'Can several RD Station accounts from different business units be connected?',
-				'<p>Yes. CLI Connect supports several simultaneous connections to separate RD Station CRM accounts. Each business unit works with its own credentials and independent flows, all centralised on a single integration platform to keep governance simple.</p>',
+				'Can multiple RD Station accounts from different business units be connected?',
+				'<p>Yes. CLI Connect supports multiple simultaneous connections to different RD Station CRM accounts. Each business unit operates with its own set of credentials and independent workflows, centralized on a single integration platform for easier governance.</p>',
 			),
 			'rd-station-crm-rate-limit'                  => array(
-				'How do you deal with the RD Station CRM API rate limits?',
-				'<p>CLI Connect manages the RD Station CRM API rate limits automatically through queues and retries with exponential backoff. During volume peaks — bulk imports or large campaigns — the data is processed in a controlled way, with no errors and no records lost.</p>',
+				'How do you handle RD Station CRM API rate limits?',
+				'<p>CLI Connect automatically manages RD Station CRM API rate limits through queues and retry mechanisms with exponential backoff. During volume spikes — such as bulk imports or large-scale campaigns — data is processed in a controlled way, with no errors or lost records.</p>',
 			),
 
 			// Salesforce Marketing Cloud.
 			'mc-jornada-evento-externo'                  => array(
-				'How do you trigger a journey from an event outside Salesforce?',
-				'<p>CLI Connect uses the Marketing Cloud Event API together with native ERP and e-commerce connectors. When an external event happens — a purchase or a product update — the integration sends the payload straight to Journey Builder, which starts the matching journey with no manual step.</p>',
+				'How can I trigger a journey from an event outside Salesforce?',
+				'<p>CLI Connect uses the Marketing Cloud Events API combined with native ERP and e-commerce connectors. When an external event occurs — such as a purchase or product update — the integration sends the payload directly to Journey Builder, triggering the corresponding journey with no manual intervention.</p>',
 			),
 			'mc-optout-todos-canais'                     => array(
-				'How do you make sure an opt-out propagates to every channel?',
-				'<p>CLI Connect keeps contact preferences in sync across Marketing Cloud, the CRM and the other connected systems. When a contact opts out on any channel, the integration propagates it in real time to every point of communication, which keeps you compliant and stops unwanted sends.</p>',
+				'How can I ensure an opt-out is applied across all channels?',
+				'<p>CLI Connect syncs contact preferences across Marketing Cloud, the CRM, and other connected systems. When a contact requests an opt-out on any channel, the integration propagates that information in real time to every communication touchpoint, ensuring compliance and preventing unwanted sends.</p>',
 			),
 			'mc-segmentos-tempo-real'                    => array(
-				'Can audience segments be synchronised with the CRM in real time?',
-				'<p>Yes. CLI Connect keeps the Marketing Cloud Data Extensions up to date from business events in the CRM, ERP and e-commerce platforms. Segments and lists reflect real purchase, product usage and support data, with no manual exports and no periodic scheduling.</p>',
+				'Can audience segments be synchronized with the CRM in real time?',
+				'<p>Yes. CLI Connect keeps Marketing Cloud Data Extensions updated from business events in the CRM, ERP, and e-commerce platforms. Segments and lists reflect real purchase, product usage, and support interaction data, with no need for manual exports or scheduled jobs.</p>',
 			),
 
 			// Salesforce Service Cloud.
 			'svc-erp-tempo-real'                         => array(
 				'How does Service Cloud receive ERP information in real time?',
-				'<p>CLI Connect uses the Salesforce Subscription API together with webhooks and native ERP connectors to propagate events in real time. When an order is updated in the ERP, the matching case in Service Cloud receives the updated data automatically, with no manual lookup.</p>',
+				'<p>CLI Connect uses Salesforce\'s Subscription API combined with webhooks and native ERP connectors to propagate events in real time. When an order is updated in the ERP, the corresponding case in Service Cloud receives the updated data automatically, with no need for manual lookups.</p>',
 			),
 			'svc-reembolso-automatico'                   => array(
 				'Can refund processes be automated from a case?',
-				'<p>Yes. CLI Connect lets you build flows where closing a case with a given status automatically triggers the chargeback or refund process in the ERP or finance system. The agent does not need to open any other system to start it.</p>',
+				'<p>Yes. CLI Connect lets you build flows that, when a case is closed with a given status, automatically trigger the charge reversal or refund process in the ERP or financial system. The support agent doesn\'t need to access any other system to start the process.</p>',
 			),
 			'svc-whatsapp-telefonia'                     => array(
-				'How does the integration with WhatsApp and telephony work?',
-				'<p>CLI Connect connects telephony platforms and messaging channels such as WhatsApp to Service Cloud through the official APIs. Interactions are recorded automatically as cases or activities, which keeps the whole support journey in one place with no duplicated data.</p>',
+				'How does the integration with WhatsApp and phone systems work?',
+				'<p>CLI Connect connects telephony platforms and messaging channels such as WhatsApp to Service Cloud via official APIs. Interactions are automatically logged as cases or activities, centralizing the entire support journey in one place with no duplicate data.</p>',
 			),
 
 			// Salesforce Sales Cloud.
 			'sc-oportunidades-tempo-real'                => array(
-				'How does real-time opportunity synchronisation work?',
-				'<p>CLI Connect uses the Salesforce Subscription API (Platform Events / Change Data Capture) to capture opportunity changes the moment they happen. As soon as a record is updated in Sales Cloud, the event is processed and the data is propagated to the ERP or destination system, with no manual polling.</p>',
+				'How does real-time opportunity synchronization work?',
+				'<p>CLI Connect uses Salesforce\'s Subscription API (Platform Events / Change Data Capture) to capture changes to opportunities as they happen. As soon as a record is updated in Sales Cloud, the event is processed and the data is propagated to the ERP or target system without manual polling.</p>',
 			),
 			'sc-multiplas-orgs'                          => array(
-				'Can several Salesforce orgs be connected to the same integration?',
-				'<p>Yes. CLI Connect supports several Salesforce orgs in a single integration project. Each organisation is configured as an independent connection, so data flows between different Sales Cloud instances and the enterprise systems can be centralised without duplicating architecture.</p>',
+				'Can multiple Salesforce organizations be connected through the same integration?',
+				'<p>Yes. CLI Connect supports multiple Salesforce orgs in a single integration project. Each organization is configured as an independent connection, allowing data flows to be centralized across different Sales Cloud instances and corporate systems without duplicating architectures.</p>',
 			),
 			'sc-vs-mulesoft'                             => array(
-				'How does CLI Connect compare to MuleSoft for integrating Sales Cloud?',
-				'<p>CLI Connect is a more affordable and faster route to integrating Sales Cloud with ERPs and enterprise systems. Where MuleSoft calls for specialist teams and long implementation cycles, CLI Connect offers ready-made accelerators, a quicker rollout and a lower total cost of ownership — while keeping enterprise governance, security and scalability.</p>',
+				'How does CLI Connect compare with MuleSoft for Sales Cloud integration?',
+				'<p>CLI Connect is a more affordable and agile alternative for integrating Sales Cloud with ERPs and corporate systems. While MuleSoft requires specialized teams and long implementation cycles, CLI Connect offers ready-made accelerators, faster deployment, and a lower total cost of ownership — while maintaining enterprise governance, security, and scalability.</p>',
 			),
 
 			// TOTVS Logix.
 			'logix-overselling'                          => array(
-				'How do you avoid overselling across several sales channels?',
-				'<p>CLI Connect synchronises the Logix stock balance in real time with every connected channel — marketplaces, e-commerce and the physical store. Whenever a sale is confirmed, the platform updates the other channels automatically, which removes the risk of selling a product that is no longer available.</p>',
+				'How can you prevent overselling across multiple sales channels?',
+				'<p>CLI Connect syncs Logix inventory balances in real time with all connected channels — marketplaces, e-commerce, and physical stores. Whenever a sale is confirmed, the platform automatically updates the other channels, eliminating the risk of selling a product that is no longer available.</p>',
 			),
 			'logix-cds'                                  => array(
-				'Does CLI Connect support several distribution centres?',
-				'<p>Yes. The platform lets you map routing rules by region, product type or stock capacity, sending each order to the right distribution centre automatically. The movements of every centre are reflected in Logix in a consolidated view.</p>',
+				'Does CLI Connect support multiple distribution centers?',
+				'<p>Yes. The platform lets you map routing rules by region, product type, or inventory capacity, automatically directing each order to the right distribution center. Movements from each DC are reflected in Logix in consolidated form.</p>',
 			),
 			'logix-transportadoras'                      => array(
-				'How does the integration with carriers work?',
-				'<p>CLI Connect automates sending the order data to the carrier once it is dispatched in Logix, receives the tracking code and updates the delivery status in the ERP and in the sales channels. That removes manual entries and cuts errors in logistics follow-up.</p>',
+				'How does carrier integration work?',
+				'<p>CLI Connect automates sending order data to the carrier after dispatch in Logix, receives the tracking code, and updates delivery status in the ERP and sales channels. The process eliminates manual entries and reduces logistics tracking errors.</p>',
 			),
 
 			// TOTVS Winthor.
 			'winthor-volume'                             => array(
-				'Does the platform support operations with a large order volume?',
-				'<p>Yes. CLI Connect uses connectors dedicated to the Winthor automatic routines and web services, designed for the high order volumes typical of distributors and wholesalers. The platform processes large batches without compromising the stability of the ERP.</p>',
+				'Can the platform handle high order volumes?',
+				'<p>Yes. CLI Connect uses dedicated connectors for Winthor\'s automated routines and web services, designed to support the high order volume typical of distributors and wholesalers. The platform processes large batches without compromising ERP stability.</p>',
 			),
 			'winthor-forca-vendas'                       => array(
-				'Can several field sales apps be integrated?',
-				'<p>Yes. CLI Connect connects different pre-sales and field sales apps to Winthor at the same time, concentrating order intake in a single integration layer. That removes manual keying and makes sure every channel feeds the ERP automatically and in a standard way.</p>',
+				'Can multiple sales force applications be integrated?',
+				'<p>Yes. CLI Connect simultaneously connects different pre-sales and sales force applications to Winthor, centralizing order intake in a single integration layer. This eliminates manual data entry and ensures all channels feed the ERP in an automated, standardized way.</p>',
 			),
 			'winthor-transportadoras'                    => array(
-				'How does the integration with carriers work?',
-				'<p>CLI Connect automates sending delivery data to the partner carriers, including label generation, manifest transmission and receiving tracking events. Delivery status is updated automatically in Winthor, which keeps customers and the operation informed with no manual intervention.</p>',
+				'How does integration with shipping carriers work?',
+				'<p>CLI Connect automates the delivery of shipping data to partner carriers, including label generation, manifest transmission, and receipt of tracking events. Delivery status is updated automatically in Winthor, keeping customers and operations informed at all times without manual intervention.</p>',
 			),
 
 			// TOTVS Datasul.
 			'datasul-banco-direto'                       => array(
 				'Does CLI Connect access the Datasul database directly?',
-				'<p>No. CLI Connect uses the Progress/EMS protocol to talk to Datasul natively and securely, with no direct database access. Processing happens inside the company infrastructure, which preserves data integrity and the corporate security policies.</p>',
+				'<p>No. CLI Connect uses the Progress/EMS protocol to communicate with Datasul natively and securely, with no direct database access. Processing takes place inside the company\'s infrastructure, preserving data integrity and corporate security policies.</p>',
 			),
 			'datasul-versoes'                            => array(
-				'Can different versions of Datasul be integrated?',
-				'<p>Yes. CLI Connect supports several Datasul versions, adapting the connectors to the APIs available in each environment. There is no need to upgrade the ERP before you start integrating — the platform works with what your current installation offers.</p>',
+				'Can different Datasul versions be integrated?',
+				'<p>Yes. CLI Connect supports multiple Datasul versions, adapting connectors to the APIs available in each environment. You do not need to upgrade the ERP to start integrating — the platform adjusts to what is available in your current installation.</p>',
 			),
 			'datasul-sap'                                => array(
 				'Can I integrate Datasul and SAP in the same company?',
-				'<p>Yes. CLI Connect is a single platform that integrates different ERPs at the same time, Datasul and SAP included. Companies that grew through acquisitions and run several systems can centralise every integration in one governance layer.</p>',
+				'<p>Yes. CLI Connect is a unified platform that lets you integrate different ERPs simultaneously, including Datasul and SAP. Companies that grew through acquisitions and run multiple systems can centralize all integrations in a single governance layer.</p>',
 			),
 			'datasul-mes'                                => array(
-				'How do you integrate Datasul with the MES?',
-				'<p>CLI Connect offers ready-made connectors and accelerators to synchronise production orders between Datasul and MES systems. The integration updates the status of the orders automatically throughout the industrial operation, removing manual rework and reducing errors on the shop floor.</p>',
+				'How do you integrate Datasul with MES?',
+				'<p>CLI Connect offers ready-made connectors and accelerators to synchronize production orders between Datasul and MES systems. The integration automatically updates order status throughout the industrial operation, eliminating manual rework and reducing shop-floor errors.</p>',
 			),
 			'datasul-bi-ia'                              => array(
-				'Can the data be used in BI or Artificial Intelligence?',
-				'<p>Yes. CLI Connect makes Datasul data available to BI platforms such as Power BI and Tableau, and lets AI agents query ERP information safely through governed integrations. That turns operational data into raw material for analysis and intelligent automation.</p>',
+				'Can the data be used in BI or artificial intelligence?',
+				'<p>Yes. CLI Connect makes Datasul data available to BI platforms such as Power BI and Tableau, and lets AI agents query ERP information securely through governed integrations. This turns operational data into input for analysis and intelligent automation.</p>',
 			),
 
 			// SAP.
 			'sap-integracao'                             => array(
 				'How does CLI Connect integrate with SAP?',
-				'<p>CLI Connect uses a native add-on certified by SAP, alongside RFC, BAPI, IDoc, OData, REST and SOAP connectors. That approach keeps compatibility with the main SAP ECC and S/4HANA versions, preserves the Clean Core architecture and removes any need for unsupported modifications in the system.</p>',
+				'<p>CLI Connect uses a native Add-on certified by SAP, along with RFC, BAPI, IDoc, OData, REST, and SOAP connectors. This approach ensures compatibility with the main SAP ECC and S/4HANA versions, preserving the Clean Core architecture and eliminating the need for unsupported modifications to the system.</p>',
 			),
 			'sap-versoes'                                => array(
 				'Which SAP versions are supported?',
-				'<p>The platform supports SAP ECC (from version 6.0 onwards) and SAP S/4HANA, both Cloud and On-Premises. Which connector fits — RFC/BAPI for legacy processes or OData/REST APIs for S/4HANA — is decided during the integration architecture stage.</p>',
+				'<p>The platform supports SAP ECC (including versions 6.0 and later) and SAP S/4HANA (Cloud and On-Premises). The choice of the right connector — RFC/BAPI for legacy processes or OData/REST APIs for S/4HANA — is defined during the integration architecture stage.</p>',
 			),
 			'sap-implantacao'                            => array(
 				'How long does an implementation take?',
-				'<p>It depends on how complex the scenario is, but projects that start from ready-made accelerators can reach production in a few weeks. CLI Connect provides pre-built templates for the most common scenarios — Order-to-Cash, Procure-to-Pay and the ECC to S/4HANA migration — which cuts the timeline considerably.</p>',
+				'<p>Timing varies depending on the complexity of the scenario, but projects with ready-made accelerators can go live in a few weeks. CLI Connect provides prebuilt templates for the most common scenarios — such as Order-to-Cash, Procure-to-Pay, and ECC → S/4HANA migration — significantly reducing implementation time.</p>',
 			),
 			'sap-atualizacoes'                           => array(
-				'Do SAP updates affect the integrations?',
-				'<p>Integrations built with the native add-on and SAP-supported APIs follow the update cycle without breaking. CLI Connect tracks each release and validates the critical flows preventively, raising support whenever an adjustment is needed after an update.</p>',
+				'Do SAP updates impact integrations?',
+				'<p>Integrations built with a native Add-on and SAP-supported APIs follow the update cycle without breaking. CLI Connect monitors each release and proactively validates critical flows, engaging support whenever an adjustment is needed after an update.</p>',
 			),
 			'sap-cleancore'                              => array(
-				'How do you preserve the Clean Core during the migration?',
-				'<p>The main way to guarantee a Clean Core is to avoid modifying the SAP core directly. CLI Connect uses APIs and extensions supported by SAP itself — the certified add-on, OData, RFC and BAPI — keeping all the integration logic on the iPaaS platform, outside the ERP core. That makes future updates easier and lowers the operational risk of moving to S/4HANA.</p>',
+				'How can you preserve Clean Core during the migration?',
+				'<p>The main way to ensure Clean Core is to avoid direct modifications to the SAP core. CLI Connect uses APIs and extensions supported by SAP itself — certified Add-on, OData, RFC, and BAPI — keeping all integration logic in the iPaaS platform, outside the ERP core. This makes future updates easier and reduces operational risk during the migration to S/4HANA.</p>',
 			),
 
 			// TOTVS Protheus.
 			'totvs-sem-vpn'                              => array(
 				'How does CLI Connect integrate Protheus without a VPN?',
-				'<p>CLI Connect uses an agent (the Boomi Atom) installed inside the corporate network, which communicates outbound with the cloud platform. There are no firewall ports to open and no VPN to configure — Protheus stays protected while the integrations run normally.</p>',
+				'<p>CLI Connect uses an agent (Boomi Atom) installed inside the corporate network that handles outbound communication with the cloud platform. There is no need to open firewall ports or set up a VPN — Protheus stays protected while integrations run normally.</p>',
 			),
 			'totvs-advpl'                                => array(
-				'Do you need to develop AdvPL routines for every integration?',
-				'<p>No. CLI Connect uses ExecAuto calling the standard Protheus MATA routines and the native REST APIs, which removes the need for custom AdvPL development in most scenarios. That reduces the dependency on the Protheus environment and makes the integrations more stable and easier to maintain.</p>',
+				'Do you need to develop AdvPL routines for each integration?',
+				'<p>No. CLI Connect uses ExecAuto calling the standard Protheus MATA routines and native REST APIs, eliminating the need for custom AdvPL development in most scenarios. This reduces dependence on the Protheus environment and makes integrations more stable and easier to maintain.</p>',
 			),
 			'totvs-legados'                              => array(
 				'Does the solution work in legacy Protheus environments?',
-				'<p>Yes. CLI Connect supports legacy Protheus versions, using connectors compatible with the APIs available in each environment. The integration architecture is adapted to what your environment offers, with no immediate ERP upgrade required.</p>',
+				'<p>Yes. CLI Connect supports legacy Protheus versions, using connectors compatible with the APIs available in each environment. The integration architecture adapts to what is available in your environment, without requiring an immediate ERP upgrade.</p>',
 			),
 			'totvs-filiais'                              => array(
-				'How does integration across several branches work?',
-				'<p>CLI Connect centralises the integrations of every branch on a single platform, synchronising stock, orders and records between units automatically. That removes operational discrepancies and keeps every branch working from the same information in real time.</p>',
+				'How does integration across multiple branches work?',
+				'<p>CLI Connect centralizes integrations for all branches on a single platform, automatically synchronizing inventory, orders, and records across units. This eliminates operational discrepancies and ensures every branch works with the same real-time information.</p>',
 			),
 			'totvs-prazo'                                => array(
 				'How long does it take to put an integration into production?',
-				'<p>With the ready-made CLI Connect accelerators, most integrations between Protheus and other systems go live in a few days. More complex scenarios go through a quick assessment first, but the pre-configured templates still shorten the timeline considerably compared with a custom project.</p>',
+				'<p>With CLI Connect\'s ready-made accelerators, most integrations between Protheus and other systems go live in a few days. More complex scenarios go through a quick assessment before implementation, but using preconfigured templates significantly reduces timelines compared with custom projects.</p>',
 			),
 
 			// Sankhya.
 			'sankhya-banco-direto'                       => array(
 				'Does CLI Connect access the Sankhya database directly?',
-				'<p>No. CLI Connect uses the official Sankhya API Gateway for every operation. There is no direct database access, which preserves the integrity of the business rules and the governance of the platform.</p>',
+				'<p>No. CLI Connect uses Sankhya\'s official API Gateway exclusively for all operations. There is no direct database access, preserving the integrity of business rules and platform governance.</p>',
 			),
 			'sankhya-autenticacao'                       => array(
-				'How does authentication work in the Sankhya integrations?',
-				'<p>Authentication uses the native Sankhya integration user, with credentials configured on the CLI Connect platform. Each integration operates with the permissions explicitly assigned to that user, which keeps traceability and access control in place.</p>',
+				'How does authentication work for Sankhya integrations?',
+				'<p>Authentication is done through Sankhya\'s native integration user, with credentials configured in the CLI Connect platform. Each integration operates with the permissions explicitly assigned to that user, maintaining traceability and access control.</p>',
 			),
 			'sankhya-permissoes'                         => array(
-				'Can you limit which data each integration reaches?',
-				'<p>Yes. Permissions are defined in Sankhya itself, by entity and operation (read, write, delete). CLI Connect respects that configuration, so each integration only reaches the data the ERP administrator has authorised.</p>',
+				'Can you limit which data each integration can access?',
+				'<p>Yes. Permissions are defined in Sankhya itself, by entity and operation (read, write, delete). CLI Connect respects these settings, ensuring each integration accesses only the data authorized by the ERP administrator.</p>',
 			),
 
 			// Senior.
 			'senior-dados-sensiveis'                     => array(
 				'How does CLI Connect protect sensitive Senior data?',
-				'<p>The platform automatically masks sensitive fields — tax ID, salary and bank details — before the information travels between systems. The whole process is written to an audit log, which gives traceability and keeps you compliant with the LGPD.</p>',
+				'<p>The platform automatically masks sensitive fields — such as CPF tax IDs, salaries, and banking details — before information moves between systems. The entire process is recorded in an audit log, ensuring traceability and LGPD compliance.</p>',
 			),
 			'senior-multiplas-filiais'                   => array(
-				'Can several branches on different Senior databases be integrated?',
-				'<p>Yes. CLI Connect supports multi-company and multi-database scenarios, so branches on separate Senior instances can be integrated on the same platform. Routing and data mapping rules are configured per company, which gives isolation with centralised governance.</p>',
+				'Can multiple branches using different Senior databases be integrated?',
+				'<p>Yes. CLI Connect supports multi-company and multi-database scenarios, letting you integrate branches running different Senior instances on the same platform. Routing and data-mapping rules are configured per company, ensuring isolation and centralized governance.</p>',
 			),
 			'senior-tempo-implantacao'                   => array(
-				'How long does it take to automate the joiner and leaver flow?',
-				'<p>With the CLI Connect JML (Joiner, Mover, Leaver) accelerators, joiner and leaver projects can be rolled out in weeks. The pre-configured templates cut the development effort and leave room for quick adjustments to the specific rules of each company.</p>',
+				'How long does it take to automate onboarding and offboarding?',
+				'<p>With CLI Connect\'s JML (Joiner, Mover, Leaver) accelerators, onboarding and offboarding projects can be deployed in weeks. The preconfigured templates reduce development effort and allow quick adaptation to each company\'s specific rules.</p>',
 			),
 
 			// Dynamics 365.
 			'dynamics365-business-central'               => array(
 				'Does CLI Connect work with Dynamics 365 Business Central and Finance & Operations at the same time?',
-				'<p>Yes. CLI Connect supports several products of the Dynamics 365 family in parallel. Each product is configured as an independent connection on the platform, so you can orchestrate data between Business Central, Finance & Operations and other enterprise systems in a single integration project.</p>',
+				'<p>Yes. CLI Connect supports multiple Dynamics 365 family products in parallel. Each product is configured as an independent connection on the platform, allowing data to be orchestrated across Business Central, Finance & Operations, and other corporate systems in a single integration project.</p>',
 			),
 			'dynamics365-autenticacao'                   => array(
 				'How does CLI Connect authenticate with Microsoft Dynamics?',
-				'<p>Authentication runs through Azure AD (Microsoft Entra ID) using OAuth2 with registered application credentials. That model means no user password is stored, and access can be audited and revoked centrally by the tenant administrator.</p>',
+				'<p>Authentication is performed via Azure AD (Microsoft Entra ID) using OAuth2 with registered application credentials. This model ensures no user password is stored and that access can be audited and revoked centrally by the tenant administrator.</p>',
 			),
 			'dynamics365-power-automate'                 => array(
 				'Can integrations built in Power Automate be replaced?',
-				'<p>Yes. CLI Connect offers an enterprise integration layer that replaces Power Automate flows in scenarios with high volume, complex logic or a need for centralised governance. The migration happens gradually, with no interruption to the operation.</p>',
+				'<p>Yes. CLI Connect provides an enterprise integration layer that replaces Power Automate flows in high-volume scenarios, complex logic, or where centralized governance is required. Migration is done gradually, without interrupting operations.</p>',
 			),
 
 			// Home.
 			'home-o-que-faz'                                 => array(
 				'What exactly does CLI Connect do?',
-				'<p>CLI Connect is an enterprise integration platform that connects ERPs, CRMs, e-commerce and other corporate systems. We use Boomi technology to build, monitor and maintain secure, scalable and auditable data flows between the systems in your company.</p>',
+				'<p>CLI Connect is an enterprise integration platform that connects ERPs, CRMs, e-commerce platforms, and other corporate systems. We use Boomi technology to create, monitor, and maintain secure, scalable, and auditable data flows between your company\'s systems.</p>',
 			),
 			'home-quanto-tempo'                              => array(
 				'How long does the service take?',
-				'<p>The time varies with the complexity of the integrations. Simple projects can go live in a few weeks; more complex scenarios, with several systems and business rules, may take a few months. During the initial assessment we present a realistic timeline for your case.</p>',
+				'<p>Timing varies depending on the complexity of the integrations. Simple projects can go live in a few weeks; more complex scenarios, with multiple systems and business rules, can take a few months. During the initial assessment, we present a realistic timeline for your case.</p>',
 			),
 			'home-algo-parar'                                => array(
 				'What if something stops working?',
-				'<p>Our team monitors the integrations continuously. If a failure happens, we open a ticket automatically and call in the support team before you even notice the problem. You can also reach support at any time through our service channels.</p>',
+				'<p>Our team continuously monitors the integrations. If a failure occurs, we automatically open a ticket and alert the support team before you even notice the problem. You can also contact support at any time through our service channels.</p>',
 			),
 			'home-dependencia'                               => array(
 				'Will I depend on CLI for everything?',
-				'<p>No. The integrations are built on the Boomi platform, which is your property. CLI Connect takes care of running, evolving and supporting them — but you have access to the environment and can bring in other Boomi partners if you wish. Our model is partnership, not lock-in.</p>',
+				'<p>No. The integrations are built on the Boomi platform, which is yours. CLI Connect handles operation, evolution, and support — but you have access to the environment and can work with other Boomi partners if you wish. Our model is partnership, not lock-in.</p>',
 			),
 			'home-contratacao'                               => array(
-				'How does the contract model work?',
-				'<p>We work with implementation projects (fixed scope) and managed service contracts (a monthly fee per monitored environment). The most suitable model depends on your moment: new clients usually start with the implementation and move to the managed service after go-live.</p>',
+				'How does the pricing model work?',
+				'<p>We work with implementation projects (fixed scope) and managed service contracts (monthly fee per monitored environment). The most suitable model depends on your stage: new clients usually start with implementation and move to managed service after go-live.</p>',
 			),
 			'home-criar-integracoes'                         => array(
 				'Can I build my own integrations in CLI Connect?',
-				'<p>Yes. The Boomi platform lets internal teams build and edit integrations. CLI Connect can train your team, run code reviews and take over the operation when needed. Many clients choose a hybrid model, developing in-house and counting on CLI for support and monitoring.</p>',
+				'<p>Yes. The Boomi platform allows internal teams to create and edit integrations. CLI Connect can train your team, review code, and take over operations when needed. Many clients choose a hybrid model, developing internally while relying on CLI for support and monitoring.</p>',
 			),
 
 			// HubSpot CRM.
 			'hubspot-crm-erp'                                => array(
-				'How do you sync closed deals from HubSpot straight into the ERP?',
-				'<p>When a deal is closed in HubSpot CRM, CLI Connect detects the event through a webhook and automatically triggers the configured integration flow — creating the order, contract or customer record in the ERP with no manual work. Field mapping is defined once and can be adjusted to the rules of your sales process.</p>',
+				'How do you sync closed HubSpot deals directly with the ERP?',
+				'<p>When a deal closes in HubSpot CRM, CLI Connect detects the event via webhook and automatically triggers the configured integration flow — creating the order, contract, or customer record in the ERP with no manual intervention. Field mapping is defined once and can be adjusted to match the rules of your sales process.</p>',
 			),
 			'hubspot-crm-multiplos-portais'                  => array(
-				'Can several HubSpot portals from different business units be connected?',
-				'<p>Yes. CLI Connect supports several simultaneous connections to separate HubSpot CRM portals. Each business unit operates with its own set of credentials and independent flows, centralised on a single integration platform to make governance easier.</p>',
+				'Can multiple HubSpot portals from different business units be connected?',
+				'<p>Yes. CLI Connect supports multiple simultaneous connections to different HubSpot CRM portals. Each business unit operates with its own set of credentials and independent flows, centralized on a single integration platform for easier governance.</p>',
 			),
 			'hubspot-crm-rate-limit'                         => array(
-				'How do you handle the API rate limits?',
-				'<p>CLI Connect automatically manages the HubSpot API rate limits through queues and retry mechanisms with exponential backoff. In volume peaks — such as bulk imports or large-scale campaigns — the data is processed in a controlled way, with no errors or lost records.</p>',
+				'How do you handle API rate limits?',
+				'<p>CLI Connect automatically manages HubSpot API rate limits through queues and retry mechanisms with exponential backoff. During volume peaks — such as bulk imports or large-scale campaigns — data is processed in a controlled way, with no errors or lost records.</p>',
 			),
 
 			// TOTVS Consinco.
 			'totvs-consinco-precos'                          => array(
-				'How do you sync prices between the physical store and the digital channel?',
-				'<p>CLI Connect creates a centralised flow that captures price and promotion changes directly in Consinco and distributes them automatically to the POS and the e-commerce platform. Any change to a price list, promotional campaign or discount is propagated in real time to every channel, removing price discrepancies and manual rework for the commercial teams.</p>',
+				'How do you synchronize prices between physical and digital stores?',
+				'<p>CLI Connect creates a centralized flow that captures price and promotion changes directly in Consinco and automatically distributes them to the POS and the e-commerce platform. Any change to the price list, promotional campaign, or discount is propagated in real time to every channel, eliminating price discrepancies and manual rework for sales teams.</p>',
 			),
 			'totvs-consinco-edi'                             => array(
-				'Can several suppliers be integrated over EDI quickly?',
-				'<p>Yes. CLI Connect offers EDI integration accelerators that standardise the onboarding of new suppliers. Instead of building a specific mapping for each partner, the platform reuses configurable EDI connectors that support the main formats in the sector. That cuts integration time from weeks to days and makes it easy to add new suppliers as the operation grows.</p>',
+				'Can multiple suppliers be integrated quickly via EDI?',
+				'<p>Yes. CLI Connect provides EDI integration accelerators that standardize new supplier onboarding. Instead of building a specific mapping for each partner, the platform reuses configurable EDI connectors that support the industry\'s main formats. This cuts integration time from weeks to days and makes it easier to add new suppliers as the operation grows.</p>',
 			),
 			'totvs-consinco-reposicao'                       => array(
-				'How does automatic stock replenishment work?',
-				'<p>CLI Connect connects the sales turnover data in Consinco with the purchasing system and the suppliers, creating an automated replenishment cycle. When the stock of a product reaches the defined reorder point, the platform automatically triggers the purchase process with the corresponding supplier, with no manual intervention. That reduces empty shelves and excess inventory across the whole chain.</p>',
+				'How does automatic inventory replenishment work?',
+				'<p>CLI Connect connects Consinco sales turnover data with the purchasing system and suppliers, creating an automated replenishment cycle. When a product\'s stock reaches the defined reorder point, the platform automatically triggers the purchasing process with the corresponding supplier, with no manual intervention required. This reduces shelf stockouts and excess inventory across the entire network.</p>',
 			),
 
 			// TOTVS Linx.
 			'totvs-linx-bandeiras'                           => array(
-				'How do you consolidate sales from several Linx brands?',
-				'<p>CLI Connect creates a central hub that aggregates transactions from different Linx verticals — fashion, pharmacies, petrol stations, convenience — and consolidates the data in a single financial repository. Each brand keeps its own independent POS operation, but the results are consolidated automatically in the corporate ERP. That removes manual reconciliation and gives real-time visibility of the performance of the whole chain.</p>',
+				'How do you consolidate sales across multiple Linx brands?',
+				'<p>CLI Connect creates a central hub that aggregates transactions from different Linx verticals — fashion, pharmacies, gas stations, convenience stores — and consolidates the data into a single financial repository. Each brand keeps its POS operation independent, but results are automatically consolidated in the corporate ERP. This eliminates manual reconciliations and ensures real-time visibility into performance across the entire network.</p>',
 			),
 			'totvs-linx-fidelidade'                          => array(
-				'Can it be integrated with third-party loyalty programmes?',
-				'<p>Yes. CLI Connect connects Linx to any CRM or loyalty platform through an API, whether proprietary or third-party solutions. The purchase data recorded at the POS is sent automatically to the loyalty programme, which processes points and benefits and returns the information to the till in real time. The integration is configurable and reusable for each new loyalty partner.</p>',
+				'Can you integrate with third-party loyalty programs?',
+				'<p>Yes. CLI Connect connects Linx to any CRM or loyalty platform via API, whether proprietary or third-party solutions. Purchase data recorded at the POS is automatically sent to the loyalty program, which processes points and benefits and returns the information to the checkout in real time. The integration is configurable and reusable for each new loyalty partner.</p>',
 			),
 			'totvs-linx-fiscal'                              => array(
-				'How does the centralised tax integration (SAT/NFC-e) work?',
-				'<p>CLI Connect centralises the issuing and storage of the tax documents generated by Linx POS — SAT, NF-e and NFC-e — in a single repository integrated with the ERP. Every document issued by the stores is automatically transmitted, validated and stored in a structured way, which makes ancillary obligations, audits and tax reconciliation easier without manual processes store by store.</p>',
+				'How does centralized tax integration (SAT/NFC-e) work?',
+				'<p>CLI Connect centralizes the issuance and storage of tax documents generated by Linx POS — SAT, NF-e, and NFC-e — in a single repository integrated with the ERP. Any document issued by the stores is automatically transmitted, validated, and stored in a structured way, making ancillary obligations, audits, and tax reconciliation easier without relying on manual processes at each store.</p>',
 			),
 
 			// TOTVS RM.
 			'totvs-rm-admissao'                              => array(
-				'How do you orchestrate joiners and leavers between RM and other systems?',
-				'<p>CLI Connect creates a centralised process that runs automatically when a joiner or leaver is recorded in RM Folha. The flow provisions or deactivates the employee in Active Directory, notifies the benefits platform and syncs the profile in the LMS — all with no manual work. Every step is audited and can be monitored in real time on the platform dashboard.</p>',
+				'How can onboarding and offboarding be orchestrated between RM and other systems?',
+				'<p>CLI Connect creates a centralized process that triggers automatically when a hire or termination is recorded in RM Folha. The flow provisions or deactivates the employee in Active Directory, notifies the benefits platform, and syncs the profile in the LMS — all with no manual intervention. Every step is audited and can be monitored in real time from the platform dashboard.</p>',
 			),
 			'totvs-rm-nucleo'                                => array(
 				'Can RM Núcleo be connected to a third-party student portal?',
-				'<p>Yes. CLI Connect uses the native RM Núcleo web services to expose academic data securely to third-party portals. Enrolment, grades, attendance and academic history are synced automatically, with no manual exports or custom integrations. The external portal always receives up-to-date data straight from the source system.</p>',
+				'<p>Yes. CLI Connect uses RM Núcleo\'s native web services to securely expose academic data to third-party portals. Enrollment, grades, attendance, and records are synced automatically, with no manual exports or custom integrations required. The external portal always receives up-to-date data directly from the source system.</p>',
 			),
 			'totvs-rm-dados-rh'                              => array(
 				'How does RM protect sensitive HR data?',
-				'<p>CLI Connect masks sensitive information in transit, such as tax ID, salary and employees\' medical data. Every movement is written to an audit log with the user, the timestamp and the data exchanged. Access is controlled by permission profiles, so each satellite system only receives the information it needs to operate.</p>',
+				'<p>CLI Connect applies data masking in transit to sensitive information such as CPF, salary, and employees\' medical data. Every transaction is recorded in an audit log with user identification, timestamp, and the data transferred. Access is controlled by permission profiles, ensuring each satellite system receives only the information it needs for its operation.</p>',
 			),
 
 			// Arius ERP.
 			'arius-erp-mes'                                  => array(
-				'How do you connect Arius to the shop floor (MES)?',
-				'CLI Connect offers native connectors to integrate Arius ERP with MES systems, syncing production orders, material consumption and line status in real time, with no customisation in the ERP.',
+				'How can Arius be connected to the shop floor (MES)?',
+				'CLI Connect provides native connectors to integrate Arius ERP with MES systems, syncing production orders, material consumption, and line status in real time, with no customizations in the ERP.',
 			),
 			'arius-erp-crm-pedidos'                          => array(
 				'Can it be integrated with a CRM to automate sales orders?',
-				'Yes. The integration between the CRM and Arius ERP means orders created in the CRM are automatically created in the ERP, removing rekeying and shortening the sales cycle.',
+				'Yes. The integration between CRM and Arius ERP allows orders generated in the CRM to be automatically created in the ERP, eliminating rekeying and reducing sales cycle time.',
 			),
 			'arius-erp-estoque-multiplanta'                  => array(
-				'How does multi-plant stock consolidation work?',
-				'CLI Connect centralises stock data from several Arius ERP plants in a single view, with automatic syncing of movements and availability in real time.',
+				'How does multi-plant inventory consolidation work?',
+				'CLI Connect centralizes inventory data from multiple Arius ERP plants into a single view, with automatic syncing of movements and real-time availability.',
 			),
 
 			// CISS Poder ERP.
 			'ciss-poder-erp-pdv'                             => array(
-				'How do you sync POS sales with CISSPoder?',
-				'CLI Connect integrates the points of sale with CISSPoder in real time, automatically sending the transactions made in the stores to the ERP. That removes manual exports and keeps stock and finance always up to date.',
+				'How can POS sales be synchronized with CISSPoder?',
+				'CLI Connect integrates points of sale with CISSPoder in real time, automatically sending store transactions to the ERP. This eliminates manual exports and keeps inventory and financials always up to date.',
 			),
 			'ciss-poder-erp-ecommerce'                       => array(
 				'Can CISSPoder be integrated with e-commerce and marketplaces?',
-				'Yes. The integration connects CISSPoder to e-commerce platforms and marketplaces, syncing orders, stock and product information automatically, with centralised visibility of the digital operation.',
+				'Yes. The integration connects CISSPoder to e-commerce platforms and marketplaces, automatically syncing orders, inventory, and product information, with centralized visibility into the digital operation.',
 			),
 			'ciss-poder-erp-edi'                             => array(
-				'How do you integrate CISSPoder with suppliers over EDI?',
-				'CLI Connect implements the exchange of electronic documents over EDI between CISSPoder and the suppliers, automating the receipt of orders, invoices and confirmations with no manual keying.',
+				'How can CISSPoder be integrated with suppliers via EDI?',
+				'CLI Connect implements electronic document exchange via EDI between CISSPoder and suppliers, automating the receipt of orders, electronic invoices, and confirmations with no manual data entry required.',
 			),
 
 			// IFS Cloud.
 			'ifs-cloud-ia-preditiva'                         => array(
-				'How do you connect IFS maintenance data to a predictive AI agent?',
-				'CLI Connect exposes the EAM data in IFS Cloud as tools that AI agents can consume, so predictive models can reach work order history, asset status and IoT sensor alerts without coupling directly to the core of the system.',
+				'How can IFS maintenance data be connected to a predictive AI agent?',
+				'CLI Connect exposes IFS Cloud EAM data as tools that AI agents can consume, allowing predictive models to access order history, asset status, and IoT sensor alerts without coupling directly to the system core.',
 			),
 			'ifs-cloud-fsm-crm'                              => array(
-				'Can field service (FSM) be integrated with the CRM?',
-				'Yes. The integration connects the FSM module of IFS Cloud to the CRM of the operation, syncing tickets, scheduling and service history. That gives the sales and support teams a unified view of the customer with no duplicate records.',
+				'Can field service (FSM) be integrated with CRM?',
+				'Yes. The integration connects the IFS Cloud FSM module to the operation\'s CRM, syncing tickets, schedules, and service history. This ensures sales and support teams have a unified view of the customer without duplicating records.',
 			),
 			'ifs-cloud-consolidacao-financeira'              => array(
-				'How does financial consolidation between IFS and the corporate ERP work?',
-				'CLI Connect collects entries, cost centres and accounting data from IFS Cloud and sends them automatically to the corporate ERP, removing manual exports. The process is audited and configurable per closing period, which keeps consolidated financial reporting consistent.',
+				'How does financial consolidation between IFS and an enterprise ERP work?',
+				'CLI Connect collects entries, cost centers, and accounting data from IFS Cloud and automatically sends them to the corporate ERP, eliminating manual exports. The process is audited and configurable by closing period, ensuring consistency in consolidated financial reports.',
 			),
 
 			// QAD Redzone.
 			'qad-redzone-oee'                                => array(
-				'How do you take OEE data from Redzone into QAD ERP?',
-				'CLI Connect captures the OEE indicators generated by QAD Redzone in real time and sends them automatically to QAD ERP, so managers can follow line performance directly in the corporate reports, with no manual exports.',
+				'How can Redzone OEE data be sent to QAD ERP?',
+				'CLI Connect captures the OEE indicators generated by QAD Redzone in real time and sends them automatically to QAD ERP, allowing managers to track line performance directly in corporate reports, with no manual exports.',
 			),
 			'qad-redzone-alertas'                            => array(
-				'Can line stoppage alerts be raised in real time?',
-				'Yes. The integration monitors the stoppage events recorded in Redzone and automatically triggers notifications for the maintenance, quality or operations teams. The alerts can be sent by email or message, or integrated with maintenance management systems.',
+				'Can line-stop alerts be generated in real time?',
+				'Yes. The integration monitors downtime events recorded in Redzone and automatically triggers notifications for maintenance, quality, or operations teams. Alerts can be sent by email or message, or integrated with maintenance management systems.',
 			),
 			'qad-redzone-multiplanta'                        => array(
 				'How does multi-plant consolidation work?',
-				'CLI Connect aggregates productivity and quality data from the several plants using QAD Redzone in a centralised repository connected to the ERP and the corporate BI. That gives a unified view of the industrial operation without depending on manual consolidation plant by plant.',
+				'CLI Connect aggregates productivity and quality data from multiple plants that use QAD Redzone into a centralized repository connected to the ERP and corporate BI. This ensures unified visibility of industrial operations without relying on manual consolidation by plant.',
 			),
 
 			// RP Info.
 			'rp-info-pdv'                                    => array(
-				'How do you sync front-of-store sales in real time?',
-				'CLI Connect integrates RPDV from RP Info with Flex ERP, automatically sending every checkout transaction in real time. That removes manual closing routines and keeps stock and billing always up to date, with no dependency on periodic syncing.',
+				'How can point-of-sale transactions be synchronized in real time?',
+				'CLI Connect integrates RP Info\'s RPDV with Flex ERP, automatically sending every checkout transaction in real time. This eliminates manual closings and ensures inventory and billing are always up to date without relying on periodic syncs.',
 			),
 			'rp-info-edi'                                    => array(
-				'Can several suppliers be integrated over EDI?',
-				'Yes. CLI Connect implements the EDI protocol for exchanging orders, invoices and delivery confirmations between RP Info and suppliers using different formats and standards. The integration is configurable per partner and lets new suppliers be onboarded without changing the core of the system.',
+				'Can you integrate with multiple suppliers via EDI?',
+				'Yes. CLI Connect implements the EDI protocol to exchange orders, invoices, and delivery confirmations between RP Info and suppliers using different formats and standards. The integration can be configured per partner and lets you onboard new suppliers without changing the system core.',
 			),
 			'rp-info-multiloja'                              => array(
 				'How does multi-store sales consolidation work?',
-				'CLI Connect aggregates sales data from the several stores using RP Info and consolidates it in a single repository connected to the corporate BI. Managers get a unified view of performance by store, region and period, with no manual exports from each unit.',
+				'CLI Connect aggregates sales data from multiple stores that use RP Info and consolidates it into a single repository connected to corporate BI. Managers get unified visibility into performance by store, region, and period, without relying on manual exports from each location.',
 			),
 
 			// Viasoft.
 			'viasoft-consolidacao-financeira'                => array(
-				'How do you consolidate financial data across different Viasoft verticals?',
-				'CLI Connect centralises financial and tax data from several Viasoft verticals — agribusiness, fuels, manufacturing — in a single integration layer connected to the corporate BI. That allows consolidated analysis by business without depending on manual exports per system.',
+				'How can financial data be consolidated across different Viasoft verticals?',
+				'CLI Connect centralizes financial and tax data from multiple Viasoft verticals — agriculture, fuels, industry — in a single integration layer connected to corporate BI. This enables consolidated analysis by business without relying on manual exports per system.',
 			),
 			'viasoft-defensivos-agricolas'                   => array(
-				'Can crop protection expiry control be integrated with the ERP?',
-				'Yes. CLI Connect integrates the crop protection control data in Agrotitan with Viasoft ERP, syncing expiry dates, stock movements and regulatory alerts automatically. That keeps you compliant with the requirements of the sector with no manual processes.',
+				'Can pesticide expiration control be integrated with the ERP?',
+				'Yes. CLI Connect integrates Agrotitan\'s agricultural pesticide control data with the Viasoft ERP, automatically synchronizing expiration dates, inventory movements, and regulatory alerts. This ensures compliance with sector requirements without manual processes.',
 			),
 			'viasoft-integracao-fiscal'                      => array(
-				'How does tax integration by vertical work?',
-				'CLI Connect adapts the tax integration flows to the specific rules of each Viasoft vertical. For agribusiness, fuels and manufacturing, the NF-e, SPED and ancillary obligation processes are connected automatically to the ERP, respecting the tax particularities of each segment.',
+				'How does tax integration work by vertical?',
+				'CLI Connect adapts tax integration flows to the specific rules of each Viasoft vertical. For agriculture, fuels, and industry, NF-e, SPED, and ancillary obligation processes are automatically connected to the ERP, respecting the tax particularities of each segment.',
 			),
 
 			// Onclick ERP.
 			'onclick-erp-estoque-omnichannel'                => array(
-				'How do you sync stock between the physical store and e-commerce in Onclick?',
-				'<p>CLI Connect monitors stock movement events in Onclick ERP and replicates the updates in real time to the configured digital channels — own e-commerce, marketplaces and POS. The flow is bidirectional: digital sales also debit the ERP stock automatically, removing discrepancies and empty shelves.</p>',
+				'How can I synchronize inventory between a physical store and e-commerce in Onclick?',
+				'<p>CLI Connect monitors inventory movement events in the Onclick ERP and replicates updates in real time to the configured digital channels — its own e-commerce, marketplaces, and POS. The flow is bidirectional: digital sales also deduct ERP inventory automatically, eliminating discrepancies and stockouts.</p>',
 			),
 			'onclick-erp-marketplaces'                       => array(
-				'Can several marketplaces be integrated at the same time?',
-				'<p>Yes. CLI Connect supports simultaneous connections to several marketplaces — such as Mercado Livre, Amazon, Shopee and others — all integrated with Onclick ERP in a single project. Each channel operates with its own mapping of categories, prices and shipping rules, with centralised monitoring on the platform.</p>',
+				'Can multiple marketplaces be integrated simultaneously?',
+				'<p>Yes. CLI Connect supports simultaneous connections with multiple marketplaces — such as Mercado Livre, Amazon, Shopee, and others — all integrated with the Onclick ERP in a single project. Each channel operates with its own mapping of categories, prices, and shipping rules, with centralized monitoring on the platform.</p>',
 			),
 			'onclick-erp-forca-de-vendas'                    => array(
 				'How does sales force automation work?',
-				'<p>CLI Connect connects the sales force app to Onclick ERP, syncing orders, price lists, credit limits and stock availability in real time. Field reps work with up-to-date information and the orders are transmitted automatically to the ERP, with no rekeying or manual reconciliation.</p>',
+				'<p>CLI Connect connects the sales force app to the Onclick ERP, synchronizing orders, price lists, credit limits, and inventory availability in real time. Field salespeople work with up-to-date information and orders are transmitted to the ERP automatically, with no need for retyping or manual reconciliation.</p>',
 			),
 
 			// Propz.
 			'propz-dados-venda'                              => array(
-				'How do you feed Propz with sales data in real time?',
-				'<p>CLI Connect monitors sales events at the POS, in the e-commerce and in the ERP and sends them automatically to Propz in real time. Each transaction updates the shopper\'s purchase history, so the platform can recalculate offers and segments with no delay — with no manual export or periodic batch.</p>',
+				'How can Propz be fed real-time sales data?',
+				'<p>CLI Connect monitors sales events in the POS, e-commerce, and ERP and sends them automatically to Propz in real time. Each transaction updates the consumer\'s purchase history, allowing the platform to recalculate offers and segments without delay — with no manual exports or periodic batches.</p>',
 			),
 			'propz-ofertas-canais'                           => array(
-				'Can the offers generated by Propz be returned to the app/SMS automatically?',
-				'<p>Yes. CLI Connect receives the campaigns published by Propz and distributes them automatically to the configured channels — app, SMS, email and push. The flow is bidirectional: sales data goes into Propz and the personalised offers go out to the digital channels with no manual work.</p>',
+				'Can offers generated by Propz be automatically sent back to the app/SMS?',
+				'<p>Yes. CLI Connect receives the campaigns published by Propz and distributes them automatically to the configured channels — app, SMS, email, and push. The flow is bidirectional: sales data goes into Propz and personalized offers go out to digital channels without manual intervention.</p>',
 			),
 			'propz-atribuicao-resultados'                    => array(
-				'How does campaign result attribution work in the CRM/ERP?',
-				'<p>CLI Connect captures the conversion events recorded by Propz — purchases made after an offer is activated — and returns them to the CRM and the ERP with the campaign attributes. That lets managers see ROI, conversion rate and incremental revenue directly in the management tools, with no manual data matching.</p>',
+				'How does campaign results attribution work in the CRM/ERP?',
+				'<p>CLI Connect captures the conversion events recorded by Propz — purchases made after an offer is activated — and returns them to the CRM and ERP with the campaign attributes. This allows managers to see ROI, conversion rate, and incremental revenue directly in their management tools, without manual data cross-checks.</p>',
 			),
 
 			// Microsoft Teams.
 			'microsoft-teams-aprovacao-card'                 => array(
-				'How do you create a process approval straight in a Teams card?',
-				'<p>CLI Connect connects your corporate systems — ERP, CRM or ITSM — to Microsoft Teams through the Bot Framework and the Microsoft Graph API. When an approval event is triggered (a purchase, a holiday request, a proposal), the platform automatically posts an adaptive card in the configured channel. The approver clicks "Approve" or "Reject" straight in Teams and the answer is written to the source system with no email exchange at all.</p>',
+				'How can I create a process approval directly in a Teams card?',
+				'<p>CLI Connect connects your corporate systems — ERP, CRM, or ITSM — to Microsoft Teams via Bot Framework and Microsoft Graph API. When an approval event is triggered (purchase, vacation, proposal), the platform automatically sends an Adaptive Card to the configured channel. The approver clicks “Approve” or “Reject” directly in Teams and the response is recorded in the source system with no email exchange.</p>',
 			),
 			'microsoft-teams-bot-erp'                        => array(
 				'Can an AI bot in Teams query the ERP?',
-				'<p>Yes. CLI Connect exposes ERP data such as stock, orders and customer status as secure endpoints that Teams bots can consume. With Azure AD authentication, team members look up corporate information by chatting with the bot in Teams — with no need to open the legacy system directly. The bot can also trigger actions, such as opening service orders or updating records.</p>',
+				'<p>Yes. CLI Connect exposes ERP data such as inventory, orders, and customer status as secure endpoints that Teams bots can consume. With Azure AD authentication, team members consult corporate information by chatting with the bot in Teams — without needing to access the legacy system directly. The bot can also trigger actions, such as opening service orders or updating records.</p>',
 			),
 			'microsoft-teams-azure-ad'                       => array(
-				'How does Azure AD authentication work?',
-				'<p>CLI Connect uses the OAuth 2.0 flow of Azure Active Directory to authenticate the calls between Teams and the integrated systems. Each integration is registered as an application in Azure AD with permission scopes specific to each team and channel. That ensures only authorised users can trigger actions or look up data, respecting corporate security policy without exposing credentials in the flows.</p>',
+				'How does authentication through Azure AD work?',
+				'<p>CLI Connect uses the Azure Active Directory OAuth 2.0 flow to authenticate calls between Teams and integrated systems. Each integration is registered as an application in Azure AD with permission scopes specific to each team and channel. This ensures that only authorized users can trigger actions or consult data, respecting corporate security policies without exposing credentials in the flows.</p>',
 			),
 
 			// Snowflake.
-			'snowflake-ingestao'                             => array(
-				'How does CLI Connect feed Snowflake with ERP data?',
-				'<p>The integration uses the Boomi certified connector for Snowflake, transferring transactional ERP data — orders, billing and stock — continuously and traceably. The flows are configured visually, with no custom ETL scripts, and support bulk load for large volumes and streaming for real-time data.</p>',
+			'snowflake-etl-batch'                             => array(
+				'How can I reduce reliance on nightly batch ETL for Snowflake?',
+				'<p>CLI Connect, via Boomi, lets you replace nightly loads with continuous or event-based integration flows. Instead of waiting for batch processing, data is transferred to Snowflake as it is generated in operational systems — orders, transactions, inventory updates — ensuring dashboards and analytical models reflect the real state of the business in near real time.</p>',
 			),
-			'snowflake-seguranca'                            => array(
-				'Which security mechanisms are used in the connection to Snowflake?',
-				'<p>CLI Connect uses OAuth 2.0 and key-pair authentication to make sure only authorised systems reach Snowflake. All traffic is encrypted in transit and every access is audited, which keeps you compliant with the LGPD, the GDPR and the internal data governance policy of the company.</p>',
+			'snowflake-pii'                            => array(
+				'How is PII governance handled for ingested data?',
+				'<p>CLI Connect applies governance controls across the entire pipeline: data travels encrypted in transit and at rest, and you can configure masking or anonymization of sensitive fields before loading them into Snowflake. Flows record traceable audit logs, making it easier to demonstrate LGPD and GDPR compliance during audits.</p>',
 			),
-			'snowflake-transformacoes'                       => array(
-				'Can data be transformed before it is loaded into Snowflake?',
-				'<p>Yes. The Boomi integration flows let you normalise, enrich and filter data before sending it to Snowflake. That includes format conversions, deduplication, field validation and schema mapping, so only quality data reaches the Data Warehouse for analysis.</p>',
+			'snowflake-reverse-etl'                       => array(
+				'Is reverse ETL possible (Snowflake → operational systems)?',
+				'<p>Yes. The bidirectional integration allows insights generated in Snowflake — such as customer scores, demand forecasts, or inventory alerts — to be sent back to the CRM, ERP, or other operational platforms. Flows are configured visually in Boomi, with support for transformations and schema mapping to ensure compatibility between systems.</p>',
 			),
 
 			// Databricks.
 			'databricks-ingestao'                            => array(
-				'How do you take operational data into Databricks in real time?',
-				'<p>CLI Connect uses the Boomi certified connector for Databricks, transferring data from ERP, CRM and legacy systems continuously and traceably. The flows are configured visually, with no custom ETL scripts, and support batch and streaming ingestion, so the data feeding the machine learning models is always up to date.</p>',
+				'How can I bring operational data into Databricks in real time?',
+				'<p>CLI Connect uses Boomi\'s certified connector for Databricks, transferring data from ERP, CRM, and legacy systems continuously and traceably. Flows are configured visually, with no custom ETL scripts, and support batch and streaming ingestion to keep data always up to date for machine learning models.</p>',
 			),
 			'databricks-writeback'                           => array(
-				'Can the result of an AI model be returned to the ERP automatically?',
-				'<p>Yes. Once Databricks generates scores, forecasts or recommendations, the integration writes the results back into the source systems — ERP, CRM or operational platforms — automatically. That closes the loop between data and action with no manual work, speeding up decisions in sales, supply chain and finance.</p>',
+				'Can an AI model\'s results be sent back to the ERP automatically?',
+				'<p>Yes. After Databricks generates scores, forecasts, or recommendations, the integration writes the results back to the source systems — ERP, CRM, or operational platforms — automatically. This closes the loop between data and action without manual intervention, speeding up decisions in sales, supply chain, and finance.</p>',
 			),
 			'databricks-governanca'                          => array(
-				'How does the governance of sensitive data work in that flow?',
-				'<p>CLI Connect uses the official Databricks APIs with token authentication and Delta Sharing to control precisely which data reaches the models. Sensitive fields can be masked or excluded before ingestion, which keeps you compliant with the LGPD and the GDPR and leaves a full audit trail of every access to the analytics environment.</p>',
+				'How is sensitive data governed throughout this flow?',
+				'<p>CLI Connect uses the official Databricks APIs with token authentication and Delta Sharing to precisely control which data reaches the models. Sensitive fields can be masked or excluded before ingestion, ensuring LGPD and GDPR compliance and maintaining a complete audit of every access to the analytics environment.</p>',
 			),
 
 			// AWS.
 			'aws:1'                                          => array(
-				'Which AWS services have a native connector in CLI Connect powered by Boomi?',
-				'The platform offers native connectors for the main AWS services, including S3, Lambda, SQS, SNS, EventBridge, DynamoDB, RDS, API Gateway and more. These connectors remove the need for specific development to integrate your AWS ecosystem.',
+				'Which AWS services have native connectors in CLI Connect powered by Boomi?',
+				'The platform offers native connectors for the main AWS services, including S3, Lambda, SQS, SNS, EventBridge, DynamoDB, RDS, API Gateway, and more. These connectors eliminate the need for custom development to integrate your AWS ecosystem.',
 			),
 			'aws:2'                                          => array(
-				'How does CLI Connect powered by Boomi help with an incremental migration to AWS?',
-				'The platform lets you connect legacy systems and AWS workloads at the same time, which makes a gradual migration possible without interrupting the operation. You can evolve your architecture in stages, keeping the existing integrations running while new cloud services are adopted.',
+				'How does CLI Connect powered by Boomi support incremental migration to AWS?',
+				'The platform lets you connect legacy systems and AWS workloads simultaneously, enabling a gradual migration without disrupting operations. You can evolve your architecture in stages, keeping existing integrations running while new cloud services are adopted.',
 			),
 			'aws:3'                                          => array(
-				'How does authentication through IAM/STS work?',
-				'The integration uses IAM roles and policies to authenticate the connections to AWS services, with support for STS for temporary credentials. That gives controlled and auditable access, following AWS security best practice without storing fixed credentials.',
+				'How does IAM/STS authentication work?',
+				'The integration uses IAM roles and policies to authenticate connections to AWS services, with STS support for temporary credentials. This ensures controlled, auditable access, following AWS security best practices without storing fixed credentials.',
 			),
 
 			// Microsoft Azure.
 			'microsoft-azure:1'                              => array(
-				'Which Azure services have a native connector in CLI Connect powered by Boomi?',
-				'The platform offers native connectors for the main Azure services, including Event Hubs, Service Bus, CosmosDB, Blob Storage, Azure AD, Key Vault, Functions and API Management. These connectors remove the need for specific development to integrate your Microsoft ecosystem.',
+				'Which Azure services have native connectors in CLI Connect powered by Boomi?',
+				'The platform offers native connectors for the main Azure services, including Event Hubs, Service Bus, Cosmos DB, Blob Storage, Azure AD, Key Vault, Functions, and API Management. These connectors eliminate the need for custom development to integrate your Microsoft ecosystem.',
 			),
 			'microsoft-azure:2'                              => array(
-				'How does secret management through Key Vault work?',
-				'CLI Connect powered by Boomi integrates natively with Azure Key Vault to store and retrieve the secrets, keys and certificates used in the connections. That removes fixed credentials from the pipelines and makes sure every access is auditable and rotated in line with corporate security policy.',
+				'How does secrets management work with Key Vault?',
+				'CLI Connect powered by Boomi integrates natively with Azure Key Vault to store and retrieve the secrets, keys, and certificates used in connections. This eliminates hardcoded credentials in pipelines and ensures all access is auditable and rotated in line with corporate security policies.',
 			),
 			'microsoft-azure:3'                              => array(
-				'Can Azure be combined with Dynamics 365 and Teams in the same pipeline?',
-				'Yes. The platform lets you orchestrate flows involving several services of the Microsoft ecosystem in a single pipeline — for example, capturing an event in Azure Event Hubs, updating a record in Dynamics 365 and notifying a team through Teams, all integrated and with no custom code.',
+				'Can Azure, Dynamics 365, and Teams be combined in the same pipeline?',
+				'Yes. The platform lets you orchestrate workflows spanning multiple Microsoft ecosystem services in a single pipeline — for example, capturing an event in Azure Event Hubs, updating a record in Dynamics 365, and notifying a team via Teams, all integrated and without custom code.',
 			),
 
 			// Google Cloud.
 			'google-cloud:1'                                 => array(
-				'How does CLI Connect powered by Boomi speed up the adoption of BigQuery and Vertex AI?',
-				'The platform offers native connectors for BigQuery and Vertex AI, so data from ERP, CRM and operational systems can be sent straight to analytics and AI models. That removes custom integrations and shortens the delivery time of data and artificial intelligence initiatives.',
+				'How Does CLI Connect Powered by Boomi Accelerate BigQuery and Vertex AI Adoption?',
+				'The platform offers native connectors for BigQuery and Vertex AI, making it possible to send data from ERP, CRM, and operational systems directly to analytics and AI models. This eliminates custom integrations and reduces delivery time for data and artificial intelligence initiatives.',
 			),
 			'google-cloud:2'                                 => array(
-				'Can you run reverse ETL from BigQuery to operational systems?',
-				'Yes. CLI Connect powered by Boomi supports bidirectional flows, so analytical results from BigQuery can be sent back to operational systems such as the ERP and the CRM. That makes sure data-driven decisions are automatically reflected in the business processes.',
+				'Can You Run Reverse ETL from BigQuery to Operational Systems?',
+				'Yes. CLI Connect powered by Boomi supports bidirectional flows, making it possible to send BigQuery analytical results back to operational systems such as ERP and CRM. This ensures that data-driven decisions are automatically reflected in business processes.',
 			),
 			'google-cloud:3'                                 => array(
-				'How does the event-driven architecture through Pub/Sub work?',
-				'The platform integrates natively with Google Cloud Pub/Sub to distribute events between applications asynchronously and decoupled. You can configure triggers that publish or consume Pub/Sub messages inside complete integration flows, with no custom code.',
+				'How Does Event-Driven Architecture Work with Pub/Sub?',
+				'The platform integrates natively with Google Cloud Pub/Sub to distribute events across applications asynchronously and in a decoupled way. You can configure triggers that publish or consume Pub/Sub messages within complete integration flows, with no custom code.',
 			),
 
 			// Gemini.
 			'gemini-conectar-sistemas'                       => array(
-				'How do you connect Gemini to the company systems?',
-				'<p>The connection is made through the CLI Connect integration layer: Gemini reaches systems, databases and corporate processes through the MCP Server, which exposes those resources as tools. There is no need to develop APIs or change the source systems — the platform manages authentication, permissions and traceability end to end.</p>',
+				'How do you connect Gemini to enterprise systems?',
+				'<p>The connection is made through CLI Connect\'s integration layer: Gemini accesses corporate systems, databases, and processes via MCP Server, which exposes resources as tools. There is no need to develop APIs or modify the source systems — the platform manages authentication, permissions, and end-to-end traceability.</p>',
 			),
 			'gemini-dados-internos'                          => array(
-				'Can internal data be used to give Gemini context?',
-				'<p>Yes. CLI Connect connects Gemini to internal sources — ERP, CRM, databases, documents and wikis — sending the relevant context with each query. The data only travels during the execution and is not used to retrain the model, which preserves privacy and compliance.</p>',
+				'Can internal data be used to provide context to Gemini?',
+				'<p>Yes. CLI Connect connects Gemini to internal sources — ERP, CRM, databases, documents, and wikis — sending the relevant context with each query. Data flows only during execution and is not used to retrain the model, ensuring privacy and compliance.</p>',
 			),
 			'gemini-executar-acoes'                          => array(
-				'Can Gemini run actions in the connected systems?',
-				'<p>Yes. Beyond looking up information, Gemini can run actions — such as creating orders, updating records or triggering processes — as long as the corresponding tool is published on the MCP Server and the user profile has permission. Every execution is logged on the platform for auditing.</p>',
+				'Can Gemini perform actions in connected systems?',
+				'<p>Yes. Beyond querying information, Gemini can execute actions — such as creating orders, updating records, or triggering processes — provided the corresponding tool is published in MCP Server and the user\'s profile has permission. Every execution is recorded on the platform for auditing.</p>',
 			),
 
 			// Claude.
 			'claude-conectar-documentos'                     => array(
-				'How do you connect Claude to the company documents and data?',
-				'<p>The connection is made through the CLI Connect integration layer: Claude reaches documents, databases and systems through the MCP Server, which exposes the corporate resources as tools. There is no need to develop APIs or change the source systems — the platform creates the secure channel and manages authentication, permissions and traceability.</p>',
+				'How can Claude be connected to company documents and data?',
+				'<p>The connection is made through CLI Connect\'s integration layer: Claude accesses documents, databases, and systems via MCP Server, which exposes corporate resources as tools. There is no need to develop APIs or modify the source systems — the platform creates the secure channel and manages authentication, permissions, and traceability.</p>',
 			),
 			'claude-analisar-contratos'                      => array(
-				'Can Claude be used to analyse contracts and other documents?',
-				'<p>Yes. Claude is especially effective at reading and interpreting long documents — contracts, reports, policies and historical records. The CLI Connect platform sends the relevant context to the model and returns the insights in a structured form, without storing the content of the documents after the execution.</p>',
+				'Can Claude be used to analyze contracts and other documents?',
+				'<p>Yes. Claude is especially effective at reading and interpreting long documents — contracts, reports, policies, and records. The CLI Connect platform sends the relevant context to the model and returns insights in a structured form, without storing the documents\' content after execution.</p>',
 			),
 			'claude-executar-acoes'                          => array(
-				'Can Claude run actions in the systems?',
-				'<p>Yes. Beyond looking up and analysing information, Claude can run actions — such as creating an order in the ERP, updating a record in the CRM or opening a ticket — as long as the corresponding tool is published on the MCP Server and the user profile has permission. Every execution is logged on the platform for auditing.</p>',
+				'Can Claude perform actions in connected systems?',
+				'<p>Yes. Beyond querying and analyzing information, Claude can execute actions — such as creating an order in the ERP, updating a record in the CRM, or opening a ticket — provided the corresponding tool is published in MCP Server and the user\'s profile has permission. Every execution is recorded on the platform for auditing.</p>',
 			),
 
 			// ChatGPT.
 			'chatgpt-conectar-sistemas'                      => array(
-				'How do you connect ChatGPT to the company systems?',
-				'<p>The connection is made through the CLI Connect integration layer: ChatGPT reaches the systems through the MCP Server, which exposes the corporate processes as tools. There is no need to develop APIs or change the source systems — the platform creates the secure channel and manages authentication, permissions and traceability end to end.</p>',
+				'How Can I Connect ChatGPT to My Company’s Systems?',
+				'<p>The connection is made through CLI Connect\'s integration layer: ChatGPT accesses systems via MCP Server, which exposes corporate processes as tools. There is no need to develop APIs or modify the source systems — the platform creates the secure channel and manages authentication, permissions, and end-to-end traceability.</p>',
 			),
 			'chatgpt-dados-treinamento'                      => array(
-				'Is company data used to train the models?',
-				'<p>No. The data only travels while a query is running and is not retained by OpenAI for training when the API is used in a corporate environment. On top of that, CLI Connect controls which information reaches the model, so sensitive data can be anonymised and masked before any call.</p>',
+				'Is Company Data Used to Train the Models?',
+				'<p>No. Data flows only while a query is running and is not retained by OpenAI for training when the API is used in a corporate environment. CLI Connect also controls which information reaches the model, allowing sensitive data to be anonymized and masked before any call.</p>',
 			),
 			'chatgpt-executar-acoes'                         => array(
-				'Can ChatGPT run actions in the systems?',
-				'<p>Yes. Beyond looking up information, ChatGPT can run actions — such as creating an order in the ERP, updating a record in the CRM or opening a ticket in ServiceNow — as long as the corresponding tool is published on the MCP Server and the user profile has permission for that action. Every execution is logged on the platform for auditing.</p>',
+				'Can ChatGPT Perform Actions in Connected Systems?',
+				'<p>Yes. Beyond querying information, ChatGPT can execute actions — such as creating an order in the ERP, updating a record in the CRM, or opening a ticket in ServiceNow — provided the corresponding tool is published in MCP Server and the user\'s profile has permission for that action. Every execution is recorded on the platform for auditing.</p>',
 			),
 		);
 	}
@@ -870,160 +870,160 @@ trait Cliconnect_Seed_En_Faq {
 		return array(
 			// Atualização de Sistemas Legados.
 			'legado-mainframe-rede'      => array(
-				'Can mainframes be connected without changing the network infrastructure?',
-				'<p>Yes. The Runtime is installed inside the environment itself, on the same side of the firewall the mainframe already lives on, and it is the Runtime that opens the connection outward — not the other way round. z/OS and AS/400 environments stay where they are, with the same network rules, no dedicated VPN and no new port exposed to the internet. All that changes is who talks to those systems: the integration layer, instead of each application on its own.</p>',
+				'Can mainframes be connected without changing network infrastructure?',
+				'<p>Yes. The Runtime is installed inside your own environment, on the same side of the firewall where the mainframe already lives, and it is the Runtime that opens the connection outward — not the other way around. z/OS and AS/400 environments stay where they are, with the same network rules, no dedicated VPN and no new port exposed to the internet. The only thing that changes is who talks to those systems: the integration layer, instead of each application on its own.</p>',
 			),
 			'legado-esb-transicao'       => array(
-				'Do the integrations keep running while the ESB is being replaced?',
-				'<p>They do. The transition happens route by route: the new architecture runs alongside the current ESB and each flow is only redirected after it has run in production with the same result as the old one. While a route is being rebuilt the legacy version stays active, which means you can step back without stopping the operation. The ESB is only switched off when no flow depends on it any more.</p>',
+				'Do integrations keep running during ESB replacement?',
+				'<p>They keep working. The transition is done route by route: the new architecture runs in parallel with the current ESB, and each flow is only redirected after running in production with the same result as the old one. While a route is being rebuilt, the legacy version stays active, which makes it possible to roll back without stopping operations. The ESB is only switched off when no flow still depends on it.</p>',
 			),
 			'legado-esb-vs-ipaas'        => array(
-				'What changes when you replace an ESB with a modern integration platform?',
-				'<p>A traditional ESB concentrates the rules in proprietary code, needs specialists in that specific technology and treats every change as a new project. The modern platform puts those same flows in a visual environment, on open and portable standards, with execution history, error handling and access governance in one place. In practice the gain is not only technical: it is depending less on a small group of people to keep the integration standing.</p>',
+				'What is the difference between replacing an ESB and adopting a modern integration platform?',
+				'<p>A traditional ESB concentrates rules in proprietary code, requires specialists in that specific technology, and treats every change as a new project. A modern platform puts the same flows in a visual environment, on open and portable standards, with execution history, error handling, and access governance in one place. In practice, the gain is not just technological: it is reducing dependence on a small group of people to keep integration running.</p>',
 			),
 			'legado-prazo-reconstrucao'  => array(
 				'How long does it take to rebuild existing integrations?',
-				'<p>It depends far more on how many business rules are buried in the old route than on the source technology. Straightforward flows — one read, one transformation, one delivery — are usually rebuilt and certified in weeks. What stretches the timeline is the archaeology: undocumented routes, transformations written as code inside the ESB and rules nobody remembers have to be mapped before they can be rewritten. That is why the replacement happens in waves, starting with the highest-volume, lowest-complexity routes.</p>',
+				'<p>It depends far more on the number of business rules embedded in the old route than on the source technology. Straightforward flows — one read, one transformation, one delivery — are usually rebuilt and certified within weeks. What stretches the timeline is the archaeology: undocumented routes, transformations written in code inside the ESB, and rules nobody knows anymore have to be mapped before they can be rewritten. That is why replacement is done in waves, starting with the highest-volume, lowest-complexity routes.</p>',
 			),
 			'legado-pos-desativacao'     => array(
 				'What happens once the ESB is fully decommissioned?',
-				'<p>The operation lives on the new layer, and the licence and support cost of the old platform leaves the budget. From then on integration stops being a project and becomes routine: new connections, rule changes and flow adjustments all come through the same environment, with centralised monitoring and no need for a legacy technology specialist. It is also the moment the event-driven architecture starts to pay off — new applications connect to what already exists instead of opening yet another point-to-point integration.</p>',
+				'<p>Operations move onto the new layer, and the old platform\'s license and maintenance costs come off the bill. From then on, integration stops being a project and becomes routine: new connections, rule changes, and flow adjustments go through the same environment, with centralized monitoring and no need for a legacy-technology specialist. It is also the moment when the event-driven architecture starts paying off — new applications connect to what already exists instead of opening yet another point-to-point integration.</p>',
 			),
 
 			// Integração Pós-Fusão.
 			'ipf-runtime-firewall'       => array(
-				'How does the Runtime remove the firewall problem on Day 1?',
-				'<p>The runtime runs inside the acquired company environment and opens the connection outbound — it reaches for the platform, never the other way round. Because there is no inbound port to publish, there is no new edge rule, no fixed IP to negotiate and no exception for the other company security team to approve. That is exactly what tends to hold up the first weeks of an acquisition, when the two networks are still independent and nobody wants to relax the perimeter.</p>',
+				'How does Runtime solve the day-one firewall challenge?',
+				'<p>The runtime runs inside the acquired company\'s environment and opens the connection from the inside out — it reaches out to the platform, never the other way around. Because there is no inbound port to publish, there are no new edge rules, no fixed IP to negotiate, and no exceptions for the other company\'s security team to approve. That is precisely the point that usually stalls the first weeks of an acquisition, when the two networks are still independent and nobody wants to loosen the perimeter.</p>',
 			),
 			'ipf-antes-consolidacao-ti'  => array(
-				'Can systems be connected before the IT consolidation?',
-				'<p>Yes, and it is the most common scenario. The integration happens at the data and process layer, on the systems as they are today — two ERPs, two identity directories, two payrolls. Identity, HR and ERP can be connected even before the deal closes, so the operation stays on its feet on day one. The final consolidation follows its own schedule without blocking the capture of synergies.</p>',
+				'Can systems be connected before IT consolidation?',
+				'<p>Yes, and it is the most common scenario. Integration happens at the data and process layer, on top of the systems as they are today — two ERPs, two identity directories, two payrolls. Identity, HR, and ERP can be connected even before the deal closes, so operations stay up on day one. The final consolidation follows its own schedule, without blocking synergy capture.</p>',
 			),
 			'ipf-velocidade-deploy'      => array(
-				'How fast can the operation be deployment-ready for Day 1?',
-				'<p>The runtime comes up on multi-cloud or managed Kubernetes, so provisioning the environment is a matter of hours, not a project. What sets the schedule is access: credential approval on the source and destination systems, and sign-off on the design by the areas involved. With more than 300 connectors ready at no extra cost, the critical Day 1 flows — access, payroll, orders — normally ship in weeks rather than months.</p>',
+				'How quickly can deployment make operations ready on day one?',
+				'<p>The runtime spins up in multi-cloud or managed Kubernetes, so provisioning the environment is a matter of hours, not a project. What sets the timeline is access: credential release in source and target systems, and sign-off on the design by the areas involved. With more than 300 ready-made connectors at no extra cost, the critical Day 1 flows — access, payroll, orders — usually go live within weeks, not months.</p>',
 			),
 			'ipf-pipelines-pos-projeto'  => array(
-				'Do the pipelines keep producing value after the integration project?',
-				'<p>They do. Each integration is built as a reusable capsule, with the mapping pattern, error handling and governance already defined. Once the incorporation is finished, those capsules become the company repertoire for the next acquisition: whatever was built to connect an ERP or an identity directory is reused instead of starting from scratch. They also keep supporting the running operation — record synchronisation, analytics data and processes between the combined units.</p>',
+				'Do pipelines continue delivering value after the integration project?',
+				'<p>They keep delivering value. Each integration is built as a reusable capsule, with the mapping pattern, error handling, and governance already defined. Once the incorporation is complete, those capsules become the company\'s playbook for the next acquisition: what was built to connect an ERP or an identity directory gets reused instead of starting from scratch. They also keep supporting current operations — record synchronization, analytics data, and processes across the combined units.</p>',
 			),
 			'ipf-substituir-middleware-legado' => array(
-				'How do you replace the legacy middleware of the acquired company?',
-				'<p>The swap happens flow by flow, with no big bang. The first step is to inventory what the old middleware actually runs and how often; then the flows are rebuilt on the platform and run in parallel with the legacy, with results compared before the cutover. Each migrated flow is switched off on the old side only once it is stable, which keeps the operation running throughout the transition and avoids concentrating risk on a single date.</p>',
+				'How can the acquired company\'s legacy middleware be replaced?',
+				'<p>The switch is made flow by flow, with no big bang. The first step is to inventory what the old middleware actually runs and how often; then the flows are rebuilt on the platform and run in parallel with the legacy system, with results compared before cutover. Each migrated flow is switched off on the old side only after it is stable, which keeps operations running throughout the transition and avoids concentrating risk on a single date.</p>',
 			),
 
 			// IA Corporativa.
 			'ia-provedores-llm'          => array(
-				'Which LLM providers are supported natively?',
-				'<p>The connection to the model is just another endpoint of the integration, so it works with any provider that exposes an API — the major cloud vendors and open models hosted on your own infrastructure included. In practice that means the agent talks to the model through the same path it uses for the ERP: credentials kept in one place, the call logged and cost limits applied before the request leaves.</p>',
+				'Which LLM providers are natively supported?',
+				'<p>Connecting to the model is just one more endpoint in the integration, so it works for any provider that exposes an API — including the major cloud vendors and open models hosted on your own infrastructure. In practice, that means the agent talks to the model through the same path it uses to talk to the ERP: credentials stored in one place, calls logged, and cost limits applied before the request goes out.</p>',
 			),
 			'ia-pipelines-mcp'           => array(
 				'How do integration pipelines become MCP tools?',
-				'<p>A flow that already exists — look up an order in SAP, raise a ticket in ServiceNow, fetch a customer record from Salesforce — is published as a tool, with a description of what it does, the parameters it takes and what it returns. The agent sees that tool in the catalogue and calls it when needed, with no direct access to the source system: authentication, role-based permission control and the execution log stay in the integration layer.</p>',
+				'<p>An existing flow — checking an order in SAP, opening a ticket in ServiceNow, looking up a customer record in Salesforce — is published as a tool, with a description of what it does, the parameters it accepts, and the result it returns. The agent then sees that tool in the catalog and calls it when needed, with no direct access to the source system: authentication, profile-based permission control, and execution logging stay in the integration layer.</p>',
 			),
 			'ia-vs-data-factory-glue'    => array(
-				'How is this different from Azure Data Factory or AWS Glue?',
-				'<p>Data Factory and Glue are data pipeline tools: they move volume from one point to another in batches, to feed a data warehouse. Enterprise AI needs something different — a live answer to a specific question, at the moment the agent asks, plus the ability to take an action back in the source system. That is why the layer here is application integration rather than ETL, and why it exposes tools and events as well as tables.</p>',
+				'How does this approach differ from Azure Data Factory or AWS Glue?',
+				'<p>Data Factory and Glue are data pipeline tools: they move volume from one point to another in batches, to feed a data warehouse. What enterprise AI requires is different — a live answer to a specific question at the moment the agent asks it, and the ability to execute an action back in the source system. That is why the layer here is application integration rather than ETL, and why it exposes tools and events in addition to tables.</p>',
 			),
 			'ia-tempo-rag'               => array(
-				'How long does it take to put RAG into production?',
-				'<p>With the Confluence and SharePoint connectors ready, the schedule depends less on development and more on access and curation: approving credentials, deciding which spaces go into the base and defining who can see what. A well-scoped first pass usually ships in weeks. What stretches the timeline is a disorganised document base and permissions inherited inconsistently at the source — in those cases the clean-up is more work than the integration.</p>',
+				'How long does it take to deploy RAG to production?',
+				'<p>With the Confluence and SharePoint connectors already ready, the timeline depends less on development and more on access and curation: releasing credentials, deciding which spaces go into the knowledge base, and defining who can see what. A well-scoped first phase usually goes live within weeks. What stretches the timeline is a disorganized document base and inconsistently inherited permissions at the source — in those cases, the cleanup work is bigger than the integration work.</p>',
 			),
 			'ia-troca-de-provedor'       => array(
-				'Does my architecture stay flexible if I change AI provider?',
-				'<p>Yes, because the model sits behind the integration layer, not in the middle of it. The business rules, the published tools, the guardrails and the execution history belong to the platform; changing provider means changing a credential and an endpoint at one end, with everything else staying put. It also lets you run more than one model in parallel — one for simple tasks, another for the expensive ones — without duplicating the integration.</p>',
+				'Will my architecture remain flexible if I switch AI providers?',
+				'<p>Yes, because the model sits behind the integration layer, not in the middle of it. The business rules, published tools, guardrails, and execution history belong to the platform; switching providers means swapping the credentials and endpoint on one side, keeping everything else in place. It also makes it possible to run more than one model in parallel — one for simple tasks, another for the expensive ones — without duplicating the integration.</p>',
 			),
 
 			// Pedido ao Recebimento (O2C).
 			'o2c-tempo-venda-recebimento' => array(
-				'How do you shorten the time between closing the sale and getting paid?',
-				'<p>What usually stretches the cycle is not the sale or the invoice itself, but the wait between them: the deal closed in the CRM that only becomes billing when someone retypes it, the invoice issued that only produces a charge the next day. By connecting CRM, ERP and the billing system in a single flow, each step triggers the next as soon as the previous one ends, with no overnight batch and no retyping. The gain shows up first in data consistency — order, invoice and receivable carrying the same figures — and only then in the average timeline.</p>',
+				'How can you reduce the time between closing a sale and receiving payment?',
+				'<p>What usually stretches the cycle is not the sale or the collection itself, but the wait in between: the order closed in the CRM that only becomes billing when someone retypes it, the invoice issued that only generates a collection the next day. By connecting CRM, ERP, and the billing system in a single flow, each step triggers the next as soon as the previous one ends — no overnight batch, no retyping. The gain shows up first in data consistency — order, invoice, and receivable with the same values — and only then in the average collection period.</p>',
 			),
 			'o2c-multiplos-erps-crms'    => array(
-				'Can several ERPs and CRMs run in the same Order-to-Cash flow?',
-				'<p>Yes, and it is the most common scenario in companies with several business units or a history of acquisitions. The transformation rules live in the integration layer, not inside each system, so one more ERP joins as a new endpoint on the flow that already exists, reusing the order, billing and reconciliation design. The real work is reconciling the master records — customer, product, payment terms — which usually differ between the bases.</p>',
+				'Can multiple ERPs and CRMs be connected in the same Order-to-Cash workflow?',
+				'<p>Yes, and it is the most common scenario in companies with multiple business units or that have gone through acquisitions. Transformation rules live in the integration layer, not inside each system, so one more ERP joins as a new endpoint in the existing flow, reusing the order, billing, and reconciliation design. The real work is reconciling master data — customer, product, payment terms — which usually differs across systems.</p>',
 			),
 			'o2c-conciliacao-bancos'     => array(
-				'How does automatic reconciliation with banks and acquirers work?',
-				'<p>The integration receives the return files and statements from the institutions, matches each payment against the corresponding receivable in the ERP and settles what clears. Whatever does not match — a different amount, a partial payment, an acquirer fee deducted — is set aside in an exception queue with the reason, so finance handles case by case instead of checking everything by hand. Every attempt is logged, which supports the audit and allows reprocessing without settling twice.</p>',
+				'How does automated reconciliation with banks and payment processors work?',
+				'<p>The integration receives return files and statements from the institutions, matches each payment to the corresponding receivable in the ERP, and settles what closed. What doesn\'t match — a different amount, a partial payment, an acquirer fee deducted — goes into an exception queue with the reason, for finance to handle case by case instead of checking everything by hand. The history of each attempt is recorded, which supports auditing and allows reprocessing without duplicating settlements.</p>',
 			),
 			'o2c-status-do-pedido'       => array(
-				'How can you follow an order status from start to finish?',
-				'<p>Because the flow goes through a single layer, each order carries an identifier that travels across CRM, ERP, billing and collection. That makes an end-to-end view possible — which step the order is on, when it got there, what failed and what was reprocessed — without checking system by system. Sales, finance and logistics look at the same status, which resolves most of the discrepancies between areas before they turn into rework.</p>',
+				'How can you track an order from start to finish?',
+				'<p>Because the flow passes through a single layer, each order carries an identifier that travels across CRM, ERP, billing, and collections. That makes it possible to build an end-to-end view — which stage the order is in, when it entered that stage, what failed, and what was reprocessed — without checking system by system. Sales, finance, and logistics all look at the same status, which resolves most cross-team discrepancies before they turn into rework.</p>',
 			),
 			'o2c-sistemas-do-fluxo'      => array(
-				'Which systems can be part of the Order-to-Cash flow?',
-				'<p>Typically the CRM where the deal is closed, the ERP that invoices, the billing platform or payment method, the banks and acquirers that confirm receipt, and the management tools that consume the days-outstanding indicators. Logistics systems also join the flow when delivery gates invoicing, as do credit and collections platforms when there is a limit check or a dunning ladder. The choice depends less on the connector catalogue and more on where the manual steps sit today.</p>',
+				'Which systems can be part of the Order-to-Cash workflow?',
+				'<p>Typically the CRM where the order is closed, the ERP that bills and issues the invoice, the billing platform or payment method, the banks and acquirers that confirm receipt, and the management tools that consume average collection period metrics. Logistics systems also join the flow when delivery determines billing, and credit and collections platforms when there is limit analysis or delinquency rules. The choice depends less on the connector catalog and more on where the manual steps are today.</p>',
 			),
 
 			// Compras ao Pagamento (S2P).
 			's2p-matching-3-vias'        => array(
-				'How do you automate three-way matching between order, receipt and invoice?',
-				'<p>The integration reads the three documents where they originate — the purchase order in the ERP, the goods receipt in the warehouse or WMS and the invoice sent by the supplier — and compares quantity, price and commercial terms line by line. When all three match within the tolerances the company has set, the invoice goes straight to payment; when there is a discrepancy the flow stops and notifies the owner with the exact reason. The finance team stops checking spreadsheet by spreadsheet and handles only the exceptions.</p>',
+				'How can three-way matching between purchase orders, receipts, and invoices be automated?',
+				'<p>The integration reads all three documents where they originate — the purchase order in the ERP, the receiving record in the warehouse or WMS, and the invoice sent by the supplier — and compares quantity, price, and commercial terms line by line. When all three match within the company\'s defined tolerances, the invoice goes straight to payment; when there is a discrepancy, the flow stops and alerts the responsible person with the exact reason for the difference. The finance team stops checking spreadsheet after spreadsheet and deals only with exceptions.</p>',
 			),
 			's2p-visibilidade-gastos'    => array(
-				'Can finance get real-time visibility of spend?',
-				'<p>Yes. Because every step of the cycle passes through the integration, the financial commitment is recorded the moment it happens: the requisition approved, the order issued, the receipt confirmed and the invoice released. That data is consolidated by category, cost centre and supplier and sent to the ERP or the company BI tool, which means committed spend can be followed before it becomes booked expense — and negotiations can be based on real volume per supplier.</p>',
+				'Can the finance team gain real-time spend visibility?',
+				'<p>Yes. Because every stage of the cycle runs through the integration, the financial commitment is recorded the moment it happens: the approved requisition, the issued order, the confirmed receipt, and the released invoice. This data is consolidated by category, cost center, and supplier and sent to the company\'s ERP or BI tool, so you can track committed spend before it becomes a booked expense — and negotiate based on real volume per supplier.</p>',
 			),
 			's2p-segregacao-funcoes'     => array(
-				'How does segregation of duties between approval and payment work?',
-				'<p>Approving and paying are separate steps of the flow, with separate permissions: whoever authorises the purchase is not the one who releases the payment, and the integration respects the roles already defined in the ERP and the approval system. Every transition records who acted, when and on which document, building a complete approval history available for audit. No payment is triggered before the previous step has been completed by an authorised role.</p>',
+				'How does segregation of duties work between approval and payment?',
+				'<p>Approving and paying are separate steps in the flow, with separate permissions: whoever authorizes the purchase is not the one who releases the payment, and the integration respects the roles already defined in the ERP and approval system. Every transition records who acted, when, and on which document, creating a complete approval history available for audit. No payment is triggered until the previous step has been completed by the authorized role.</p>',
 			),
 
 			// Jornada do Colaborador (H2R).
 			'h2r-desligamento-acessos'   => array(
-				'How do you guarantee that an exit revokes every access automatically?',
-				'<p>The exit recorded in the HR system becomes a single event the integration distributes to every system tied to that person — identity directory, email, VPN, ERP, benefits, physical access control and the business tools they used. Each revocation returns a confirmation, and anything that does not confirm shows up as an outstanding item instead of slipping through. The window between the exit and the access cut is measured in minutes, not in days of manual checklist.</p>',
+				'How can you ensure offboarding automatically revokes all access?',
+				'<p>The termination recorded in the HR system becomes a single event that the integration distributes to every system tied to that employee — the identity directory, email, VPN, ERP, benefits, physical access control, and the business tools they used. Each revocation returns a confirmation, and anything unconfirmed shows up as a pending item instead of going unnoticed. The window between departure and access cutoff is measured in minutes, not in days of manual checklists.</p>',
 			),
 			'h2r-admissao-multiplos-sistemas' => array(
-				'Can onboarding be orchestrated across several systems at once?',
-				'<p>Yes. The hire approved in the HRIS triggers a single activation that creates the employee in payroll, opens the email account, provisions access according to the role, enrols them in benefits and signs them up for the LMS tracks. Steps that do not depend on each other happen in parallel, and those that do respect the order — the badge is only requested once the identity exists, for instance. HR follows progress in one place and the new joiner arrives on day one with everything ready.</p>',
+				'Can onboarding be orchestrated across multiple systems simultaneously?',
+				'<p>Yes. The onboarding approved in the HRIS triggers a single activation that creates the employee on payroll, opens the email account, provisions access based on the role, enrolls them in benefits, and registers them in LMS learning paths. Steps that don\'t depend on each other run in parallel, and dependent steps respect the order — the badge, for example, is only requested after the identity exists. HR tracks progress in one place, and the new employee arrives on day one with everything ready.</p>',
 			),
 			'h2r-auditoria-ciclo-de-vida' => array(
-				'How does the audit trail work across the employee lifecycle?',
-				'<p>Every status change — hire, promotion, transfer, salary band change and exit — is recorded with the event that caused it, the systems updated, the time of each update and the result each one returned. Sensitive personal data travels masked, so the history stays auditable without exposing PII. That record is available for internal and external audit and is the same base used for turnover and tenure analysis.</p>',
+				'How does change auditing work throughout the employee lifecycle?',
+				'<p>Every status change — hiring, promotion, transfer, salary-band change, and termination — is recorded with the event that triggered it, the systems updated, the time of each update, and the result returned by each one. Sensitive personal data travels masked, so the history remains auditable without exposing PII. This record is available for internal and external audits and is the same basis used for turnover and tenure analysis.</p>',
 			),
 
 			// Soberania de Dados.
 			'soberania-jurisdicao'       => array(
-				'How does CLI Connect powered by Boomi guarantee data never leaves the required jurisdiction?',
-				'<p>The execution engine runs inside the environment you specify — your own AWS, Azure or GCP account, or the company internal data centre. That is where data is read, transformed and written; the platform control plane handles configuration, versioning and monitoring, not the content that moves. In practice, a record that originates in one region only leaves it if a flow you designed yourself tells it to.</p>',
+				'How does CLI Connect powered by Boomi ensure data stays within the required jurisdiction?',
+				'<p>The execution engine runs inside the environment you specify — your AWS, Azure, or GCP account, or the company\'s internal data center. That\'s where data is read, transformed, and written; the platform\'s control plane handles configuration, versioning, and monitoring, not the content in transit. In practice, a record born in one region only leaves it if a flow you designed yourself tells it to.</p>',
 			),
 			'soberania-multi-regiao'     => array(
-				'Is multi-region deployment possible for operations in several countries?',
-				'<p>Yes, and it is the most common design in international operations: one execution environment per country or regulatory bloc, each with its own data boundary, all administered from a single place. Flows are built once and distributed to each region, which avoids keeping parallel teams looking after nearly identical integrations — and lets a local rule, where one exists, appear as an explicit exception rather than a whole copy of the project.</p>',
+				'Is multi-region deployment possible for operations across multiple countries?',
+				'<p>Yes, and it\'s the most common design in international operations: one execution environment per country or regulatory block, each with its own data boundary, all managed from a single place. Flows are built once and distributed to each region, which avoids maintaining parallel teams looking after nearly identical integrations — and allows a local rule, when one exists, to appear as an explicit exception rather than a full copy of the project.</p>',
 			),
 			'soberania-auditoria'        => array(
-				'How do you audit where data was processed?',
-				'<p>Every execution records which environment processed it, when, with which flow version and with what result. That history is what answers an auditor: instead of a policy statement, you show the execution trail by region. The records can be kept in your own environment and exported to whichever observability or compliance tool the company already uses.</p>',
+				'How does auditing where data was processed work?',
+				'<p>Every execution leaves a record of which environment processed it, when, with which flow version, and with what result. That history is what supports the answer to an auditor: instead of a policy statement, you show the execution trail by region. Records can be kept in your own environment and exported to the observability or compliance tool the company already uses.</p>',
 			),
 
 			// Centro de Excelência em Integração.
 			'cei-catalogo-reutilizavel'  => array(
-				'How do you structure an internal catalogue of reusable integrations?',
-				'<p>The catalogue starts with an inventory of what already exists: every pipeline in production becomes an entry with an owner, the systems it connects, its input and output contract and its criticality. From there, the parts that repeat across projects — authentication, error handling, transforming the same business object — are extracted into versioned capsules published to the whole organisation. The gain shows up on the second project: instead of rebuilding the connection from scratch, the team assembles the integration from pieces that are already certified.</p>',
+				'How can you structure an internal catalog of reusable integrations?',
+				'<p>The catalog starts with an inventory of what already exists: each pipeline in production becomes an entry with an owner, connected systems, input and output contract, and criticality level. From there, the parts that repeat across projects — authentication, error handling, transformation of the same business object — are extracted into versioned capsules, published to the whole organization. The benefit shows up in the second project: instead of rebuilding the connection from scratch, the team assembles the integration from already-approved pieces.</p>',
 			),
 			'cei-governanca-aprovacao'   => array(
-				'How does the approval governance for new integrations work?',
-				'<p>Every integration goes through a review flow before reaching production: whoever builds is not whoever approves, and promotion between environments requires sign-off from a technical owner in the Center of Excellence. What gets checked at that stage is always the same set — adherence to the naming standard, credentials kept in the vault, error handling and retries configured, and no duplication against the catalogue. Access is role-based, so creating, changing and publishing are separate permissions.</p>',
+				'How does governance work for approving new integrations?',
+				'<p>Every integration goes through a review flow before reaching production: whoever builds it is not whoever approves it, and promotion between environments requires sign-off from a technical lead at the Center of Excellence. What is checked at this stage is always the same set — adherence to the naming standard, credentials stored in the vault, error handling and retry configured, and no duplication of items already in the catalog. Access is controlled by role, so that creating, changing, and publishing are separate permissions.</p>',
 			),
 			'cei-custo-e-performance'    => array(
-				'Can cost and performance be measured centrally for each integration?',
-				'<p>Yes. Because every integration runs on the same platform and follows the same instrumentation standard, volume processed, execution time, error rate and resource consumption are available in a single dashboard, broken down by integration, by connected system and by owning area. That data is what supports the next decisions of the Center of Excellence: which flows to optimise, which to consolidate and which to retire for low usage.</p>',
+				'Can the cost and performance of each integration be measured centrally?',
+				'<p>Yes. Because all integrations run on the same platform and follow the same instrumentation standard, processed volume, execution time, error rate, and resource consumption are available in a single dashboard, broken down by integration, by connected system, and by responsible area. That data is what supports the Center of Excellence\'s next decisions: which flows to optimize, which to consolidate, and which to retire due to low use.</p>',
 			),
 
 			// Visão 360° do Cliente.
 			'v360-resolucao-identidade'  => array(
-				'How do you resolve one customer identity across different systems?',
-				'<p>Each system stores the customer under its own key — a code in the ERP, an ID in the CRM, an email in support — which is why the same company shows up three times with different data. Identity resolution cross-references those identifiers with matching rules (tax ID, email domain, legal name) and keeps a table of equivalences between them. The unified profile becomes the reference, and each system carries on with the key it already uses, with no record migration.</p>',
+				'How can you resolve a customer’s identity across different systems?',
+				'<p>Each system stores the customer under its own key — code in the ERP, ID in the CRM, email in support — which is why the same company shows up three times with different data. Identity resolution matches those identifiers using matching rules (document, email domain, legal name) and keeps a mapping table between them. The unified profile becomes the reference, and each system keeps working with the key it already uses, with no record migration.</p>',
 			),
 			'v360-tempo-real-ou-batch'   => array(
 				'Is the 360° view updated in real time or in batches?',
-				'<p>In real time: every relevant change in a connected system — an order invoiced, a ticket closed, a record corrected — triggers the update of the unified profile as it happens, without waiting for the overnight window. Batch loads are still available for what makes sense to process in bulk, such as the initial history load or legacy bases, but the day-to-day operation does not depend on them.</p>',
+				'<p>In real time: every relevant change in a connected system — an invoiced order, a closed ticket, a corrected registration detail — triggers an update to the unified profile the moment it happens, without waiting for the overnight window. Batch loads remain available for what makes sense to process in bulk, such as the initial history load or legacy databases, but day-to-day operations don\'t depend on them.</p>',
 			),
 			'v360-contexto-agente-ia'    => array(
 				'How does an AI agent use this unified view?',
-				'<p>The agent queries the unified profile before answering or acting, and gets in one go what would otherwise be scattered across CRM, ERP, support and product: current contracts, open orders, recent tickets and product usage. With that context the answer stops being generic, and the actions taken — raising a ticket, updating a record, escalating a case — happen on current data. The same read and write controls per system apply to the agent, so it only sees and changes what it has been authorised to.</p>',
+				'<p>The agent consults the unified profile before responding or acting, and receives at once what would be scattered across CRM, ERP, support, and product: active contracts, open orders, recent tickets, and product usage. With that context, the answer stops being generic and the actions taken — opening a ticket, updating a record, escalating a case — happen on current data. The same per-system read and write controls apply to the agent, so it only sees and changes what was authorized.</p>',
 			),
 		);
 	}
@@ -1037,90 +1037,90 @@ trait Cliconnect_Seed_En_Faq {
 		return array(
 			// Recursos Humanos (RH).
 			'rh-hris-folha-prazo'        => array(
-				'How long does it take to integrate the HRIS with payroll?',
-				'<p>The timeline depends far less on development than on access to the systems and the quality of the records. When the HRIS and payroll expose documented APIs and credentials are already approved, the flow for hires, moves and leavers usually goes live in weeks. What stretches the schedule is reconciling records that differ between the two systems and certifying with the vendor. Because the components are reusable, the first integration is the slowest and the ones after it build on what already exists.</p>',
+				'How long does it take to integrate HRIS with payroll?',
+				'<p>The timeline depends far less on development than on access to the systems and the quality of the records. When HRIS and payroll expose documented APIs and credentials are already approved, the flow for hires, moves, and terminations usually goes live in weeks. What stretches the schedule is reconciling divergent records between the two systems and certification with the vendor. Because components are reusable, the first integration is the slowest and the following ones build on what was already created.</p>',
 			),
 			'rh-autonomia-do-time'       => array(
-				'Can HR manage the integrations without the development team?',
-				'<p>Day to day, yes. The HR team follows executions, sees where a record stopped and reprocesses what failed from its own dashboard, without raising a ticket. Structural changes — adding a new system to the flow or changing the rules for a field — still go through whoever maintains the integration, but they start from ready-made components, so they are configuration changes rather than projects.</p>',
+				'Can HR manage integrations without relying on the development team?',
+				'<p>Day to day, yes. The HR team tracks executions, sees where a record stopped, and reprocesses what failed from its own dashboard, without opening a ticket. Structural changes — adding a new system to the flow or changing a field\'s rules — still go through whoever maintains the integration, but they start from ready-made components, so they are configuration adjustments, not projects.</p>',
 			),
 			'rh-criterios-plataforma'    => array(
-				'What should I look at when choosing an integration platform for HR?',
-				'<p>Three points matter more than the connector list. The first is how personal data is handled: the platform has to detect and mask sensitive information before moving it, not after. The second is traceability — every hire, move and exit should leave a record of when it ran, where it went and what happened if it failed. The third is reuse: flows built as components lower the cost of each new integration, while point-to-point integrations add maintenance with every system you connect.</p>',
+				'What criteria should I consider when choosing an HR integration platform?',
+				'<p>Three points matter more than the connector list. The first is personal data handling: the platform must detect and mask sensitive information before moving it, not after. The second is traceability — every hire, move, and termination must leave a record of when it passed through, where it went, and what happened if it failed. The third is reuse: flows built as components lower the cost of each new integration, while point-to-point integrations grow in maintenance with every system added.</p>',
 			),
 			'rh-dados-sensiveis'         => array(
 				'How is sensitive employee data protected during integrations?',
-				'<p>The protection happens inside the flow itself. Fields such as tax IDs, bank details and health information are identified automatically and masked before they move on to the destination system, so only those who need the full value receive it. Traffic is encrypted end to end, access is granted by role and every movement is written to an audit trail — that is what keeps LGPD requirements met without relying on manual discipline.</p>',
+				'<p>Protection happens inside the flow itself. Fields such as CPF, banking data, and health information are identified automatically and masked before moving on to the destination system, so only those who need the complete data receive it. Traffic is encrypted end to end, access is granted by profile, and every movement is recorded in an audit trail — which is what supports compliance with LGPD requirements without relying on manual discipline.</p>',
 			),
 			'rh-mudanca-de-api'          => array(
-				'How do HRIS vendor API changes affect the integrations?',
-				'<p>The impact stays contained in the translation layer. Each system talks to a common internal format, so a new HRIS API version only requires adjusting the piece that talks to it — the rest of the flow, including payroll, identity and training, stays untouched. New versions are certified in a separate environment before going live, and monitoring flags when an endpoint changes behaviour, instead of the failure appearing at the payroll close.</p>',
+				'How do changes to HRIS vendors’ APIs affect integrations?',
+				'<p>The impact stays contained in the translation layer. Each system speaks a common internal format, so a new version of the HRIS API only requires adjusting the part that talks to it — the rest of the flow, including payroll, identity, and training, stays unchanged. New versions are certified in a separate environment before going into production, and monitoring alerts when an endpoint changes behavior, instead of the failure showing up at payroll close.</p>',
 			),
 
 			// Operações de Receita (RevOps).
 			'revops-crm-automacao-prazo' => array(
-				'How long does it take to connect the CRM and the marketing automation platform?',
-				'<p>Development is usually the short part: CRMs and marketing automation tools have well-documented APIs and ready-made connectors, so a lead and opportunity flow goes live within a few weeks. What stretches the schedule is the business decision — deciding which system owns each field, what counts as a qualified lead and how to handle the duplicates already in the base. It is worth starting with one flow, putting it into production and widening from there.</p>',
+				'How long does it take to connect a CRM and a marketing automation platform?',
+				'<p>Development is usually the short part: CRM and marketing automation tools have well-documented APIs and ready-made connectors, so a lead and opportunity flow goes live in a few weeks. What stretches the timeline is the business decision — defining which system owns each field, what characterizes a qualified lead, and how to handle the existing duplicate records. It\'s worth starting with a single flow, putting it into production, and expanding from there.</p>',
 			),
 			'revops-sem-desenvolvedor'   => array(
 				'Can the RevOps team build integrations without dedicated developers?',
-				'<p>Yes, for most of the day-to-day work. The visual builder assembles the flow by dragging and connecting steps, with AI support for mapping fields and suggesting transformations, and someone who knows the commercial process can create, adjust and monitor the automation without writing code. IT still steps in where it makes sense — approving credentials, reviewing critical flows and cases that need more elaborate logic — but stops being the bottleneck for every small change.</p>',
+				'<p>Yes, for most of the day-to-day work. The visual builder assembles the flow by dragging and connecting steps, with AI support when mapping fields and suggesting data-handling rules, and whoever knows the sales process can create, adjust, and monitor automations without writing code. IT still steps in where it makes sense — credential release, review of critical flows, and cases requiring more elaborate logic — but stops being the bottleneck for every small adjustment.</p>',
 			),
 			'revops-ponto-a-ponto-ipaas' => array(
-				'What is the difference between a point-to-point integration and an iPaaS?',
-				'<p>A point-to-point integration links two systems directly and works well while there are only two. The problem shows up at scale: every new tool multiplies the connections, each with its own logic and its own error handling, and nobody sees the whole. An iPaaS puts a layer in the middle — systems talk to it, not to each other. That centralises monitoring, reuses mappings and means swapping a tool is a change to one section, not to the whole web.</p>',
+				'What is the difference between point-to-point integration and an iPaaS?',
+				'<p>A point-to-point integration connects two systems directly and works well while there are two. The problem appears at scale: each new tool multiplies connections, each with its own logic and its own error handling, and nobody sees the whole picture. An iPaaS puts a layer in the middle — systems talk to it, not to each other. That centralizes monitoring, reuses mappings, and means swapping a tool means redoing one stretch, not the whole web.</p>',
 			),
 			'revops-mudanca-api'         => array(
-				'How do system API changes affect the integrations?',
-				'<p>Version changes are expected and handled in the integration layer, not in each flow. Because the mapping between a system format and the internal format is isolated, an API change usually means adjusting one point, without touching the flows that depend on it. Monitoring reports the failure as soon as it happens, affected messages are held in a queue and reprocessed after the fix, with no record lost.</p>',
+				'How do changes to system APIs affect integrations?',
+				'<p>Version changes are expected and handled in the integration layer, not in each flow. Because the mapping between each system\'s format and the internal format is isolated, an API change usually requires an adjustment in a single place, without touching the flows that depend on it. Monitoring flags the failure as soon as it happens, affected messages are held in a queue and reprocessed after the fix, with no lost records.</p>',
 			),
 			'revops-protecao-dados'      => array(
-				'How is commercial data protected during the integrations?',
-				'<p>Traffic is encrypted end to end and the credentials of each system live in a vault, never inside the flow. Access is granted by role, so whoever operates the automation does not need to see the sensitive content moving through it, and every action is written to an audit trail — who changed what, when and with what result. The operation follows the compliance and security standards listed on this page.</p>',
+				'How is sales data protected during integrations?',
+				'<p>Traffic is encrypted end to end and each system\'s credentials stay in a vault, never inside the flow. Access is granted by profile, so whoever operates the automations doesn\'t need to see the sensitive content passing through them, and every movement is recorded in an audit trail — who changed what, when, and with what result. The operation follows the compliance and security standards listed on this page.</p>',
 			),
 
 			// Marketing.
 			'mkt-velocidade-sincronizacao' => array(
-				'How fast is the sync between the marketing platform and the CRM?',
-				'<p>The flows work by event, not in batches: as soon as a lead is created or updated the message enters the queue and reaches the other system within seconds — the project benchmark is keeping the cycle under a minute. What usually weighs on that time is not the integration platform but the API limits of the destination system, which are respected automatically to avoid being throttled.</p>',
+				'How fast is synchronization between the marketing platform and the CRM?',
+				'<p>Flows work by event, not by batch: as soon as a lead is created or updated, the message enters the queue and reaches the other system within seconds — the project benchmark is to keep the cycle under a minute. What usually weighs on that time is not the integration platform but the destination system\'s API limits, which are respected automatically to avoid blocks from too many calls.</p>',
 			),
 			'mkt-marketing-operations'   => array(
-				'Can the Marketing Operations team manage the integrations without IT?',
-				'<p>Largely, yes. Flow design is low-code and the monitoring dashboards show volume, errors and reprocessing without requiring anyone to read a technical log, so changes to mapping, fields and segmentation rules stay with the marketing team. IT remains in the loop for what is theirs — approving credentials, granting access to internal systems and setting data policy — but stops being a queue for every campaign change.</p>',
+				'Can the Marketing Operations team manage integrations without relying on IT?',
+				'<p>For the most part, yes. Flow design is low-code and the monitoring dashboards show volume, errors, and reprocessing without requiring technical log reading, so mapping, field, and segmentation-rule adjustments stay with the marketing team itself. IT stays in the loop for what is its responsibility — releasing credentials, approving access to internal systems, and setting data policies — but stops being the queue for every campaign change.</p>',
 			),
 			'mkt-ipaas-vs-nativas'       => array(
-				'What is the difference between an iPaaS and the native integrations of marketing automation platforms?',
-				'<p>Native integrations handle the pair of systems they were built for, with the mapping the vendor chose to offer. An iPaaS works in the middle: it connects marketing, CRM, ERP, paid media and analytics with the same logic, lets you transform and enrich data in transit, applies your own deduplication rules and keeps the whole history auditable in one place. In practice the native option is enough while the ecosystem is small; the iPaaS is what supports growth without multiplying point-to-point connections.</p>',
+				'What is the difference between an iPaaS and native marketing automation platform integrations?',
+				'<p>Native integrations handle the pair of systems they were built for well, with the mapping the vendor chose to offer. An iPaaS acts as an intermediate layer: it connects marketing, CRM, ERP, paid media, and analytics with the same logic, lets you transform and enrich data in transit, applies its own deduplication rules, and keeps all history auditable in one place. In practice, the native integration is enough while the ecosystem is small; the iPaaS is what sustains growth without multiplying point-to-point connections.</p>',
 			),
 			'mkt-criterios-plataforma'   => array(
-				'What should I look at when choosing an integration platform for Marketing?',
-				'<p>Five points are worth checking: connector coverage for the tools already in use; the ability to process launch peaks and seasonal campaigns without losing a message; how much autonomy the marketing team gains to operate without raising a ticket; visibility over errors and reprocessing; and how personal data is handled, including where it travels and where it is stored. Total cost counts too — beyond the licence, think about who will operate and monitor the platform day to day.</p>',
+				'What criteria should I consider when choosing a marketing integration platform?',
+				'<p>It\'s worth looking at five points: connector coverage for the tools already in use; the ability to process launch peaks and seasonal campaigns without losing messages; the autonomy the marketing team gains to operate without opening tickets; visibility into errors and reprocessing; and personal data handling, including where data travels and where it is stored. Total cost counts too — beyond the license, consider who will operate and monitor the platform day to day.</p>',
 			),
 			'mkt-lgpd-gdpr'              => array(
-				'How does the platform keep LGPD and GDPR compliance while data is in transit?',
-				'<p>Data travels encrypted end to end and the connection to internal systems runs through an agent that communicates outbound, with no inbound firewall ports exposed. Every flow records who accessed what and when, which supports the audit and erasure requests both laws provide for. Sensitive fields can be masked or simply never travel, and consent and opt-out rules are applied in the flow itself, so a contact who withdrew permission stops being distributed to the other platforms.</p>',
+				'How does the platform ensure LGPD and GDPR compliance during data transfer?',
+				'<p>Data travels encrypted end to end, and the connection to internal systems is made through an agent that communicates from the inside out, without exposing inbound firewall ports. Each flow records who accessed what and when, which supports audit and deletion requests under both laws. Sensitive fields can be masked or simply not transmitted, and consent and opt-out rules are applied in the flow itself, so a contact who revoked permission stops being distributed to the other platforms.</p>',
 			),
 
 			// Financeiro.
 			'fin-tempo-erp'              => array(
-				'How long does it take to integrate SAP, Oracle or NetSuite?',
-				'<p>All three already have ready-made connectors, so the schedule depends less on development and more on access to the environment. Common finance flows — trial balance, journal entries, accounts payable — usually ship within weeks, counted from credential approval and sign-off on the design by the accounting team. What stretches the timeline is heavy ERP customisation and a chart of accounts that differs between units, not the connection itself.</p>',
+				'How long does it take to integrate SAP, Oracle, or NetSuite?',
+				'<p>All three already have ready-made connectors, so the timeline depends less on development and more on access to the environment. Common finance flows — trial balance, accounting entries, accounts payable — usually go live in weeks, counted from credential release and design sign-off by the accounting team. What stretches the timeline is heavy ERP customization and chart-of-accounts divergence between units, not the connection itself.</p>',
 			),
 			'fin-autonomia-financeiro'   => array(
-				'Can the finance team follow the integrations without IT?',
-				'<p>Yes. Day-to-day monitoring — did the overnight batch run, how many entries came through, which record failed and why — sits in an operations dashboard the finance team accesses directly, with reprocessing of whatever failed without raising a ticket. What stays with IT is the structural change: building a new flow, changing a credential or altering a business rule.</p>',
+				'Can the finance team monitor integrations without relying on IT?',
+				'<p>Yes. Day-to-day monitoring — whether the overnight batch ran, how many entries came in, which record failed and why — lives in an operations dashboard the finance area accesses directly, with reprocessing of what failed without opening a ticket. What stays with IT is structural change: creating a new flow, changing a credential, or touching a business rule.</p>',
 			),
 			'fin-nativa-vs-ipaas'        => array(
 				'What is the difference between native ERP integrations and an iPaaS?',
-				'<p>A native integration handles the pair of systems it was built for, but every new endpoint becomes a separate project, with its own rules, its own log and its own maintenance. An iPaaS puts a single layer between all the systems: transformation rules, execution history, error handling and access governance live in one place, and a new business unit reuses what already exists instead of starting over.</p>',
+				'<p>The native integration handles the pair of systems it was built for well, but each new endpoint becomes an isolated project, with its own rule, its own log, and its own maintenance. The iPaaS places a single layer between all systems: transformation rules, execution history, error handling, and access governance live in one place, and a new business unit reuses what was already built instead of starting over.</p>',
 			),
 			'fin-criterios-plataforma'   => array(
-				'What should I look at when choosing an integration platform for Finance?',
-				'<p>Start with traceability: every movement needs a complete record of what came in, what went out and who changed it, because that is what supports the audit. Then check the connector catalogue for the ERPs and banks you already use, the behaviour on failure (reprocessing without duplicating an entry), role-based access control and where execution happens — inside your own infrastructure, when corporate policy requires it. Finally, look at how it evolves: financial integration changes constantly, and needing a new project for every adjustment gets expensive.</p>',
+				'What criteria should I consider when choosing an integration platform for Finance?',
+				'<p>Start with traceability: every movement needs a complete record of what came in, what went out, and who changed it, because that is what supports the audit. Then check the connector catalog for the ERPs and banks you already use, failure behavior (reprocessing without duplicating entries), access control by profile, and where execution happens — inside your infrastructure, when corporate policy requires it. Finally, evaluate the evolution model: financial integration changes all the time, and depending on a new project for every adjustment gets expensive.</p>',
 			),
 			'fin-atualizacao-apis'       => array(
-				'How do ERP API updates affect the integrations?',
-				'<p>The impact stays contained in the connection layer. When a vendor publishes a new version, it is the connector that gets updated — the flows, the rules and the destinations stay as they are. Changes announced in advance are certified in a separate environment before going live; when something breaks without warning, messages are held and reprocessed after the fix, with no entry lost and none duplicated.</p>',
+				'How do ERP API updates affect integrations?',
+				'<p>The impact stays contained in the connection layer. When the vendor publishes a new version, it is the connector that is updated — flows, rules, and destinations stay as they are. Changes announced in advance are validated in a separate environment before going into production; when something breaks without warning, messages are held and reprocessed after the fix, with no lost entries or duplication.</p>',
 			),
 		);
 	}
@@ -1135,155 +1135,155 @@ trait Cliconnect_Seed_En_Faq {
 			// Serviços Financeiros.
 			'sf-fin-core-banking'        => array(
 				'How long does it take to integrate a core banking system?',
-				'<p>The first flows usually go live in weeks, not months. The timeline depends on the core in use, the data volume and the security checks required, but the rollout happens in stages: the critical integrations go first and the rest follow in later waves, without holding up the operation.</p>',
+				'<p>The first flows usually go live in weeks, not months. The timeline depends on the core system used, data volume, and required security validations, but implementation is phased: critical integrations go live first and the rest follow in subsequent waves, without halting operations.</p>',
 			),
 			'sf-fin-legados'             => array(
 				'Does CLI work with legacy systems?',
-				'<p>Yes. Beyond REST and SOAP APIs, the platform connects to databases, files, message queues and internal services that expose no API at all. For on-premises environments the communication runs through an agent installed inside the corporate network, with no inbound firewall ports opened.</p>',
+				'<p>Yes. In addition to REST and SOAP APIs, the platform connects to databases, files, messaging queues, and internal services that expose no API. For on-premises environments, communication goes through an agent installed inside the corporate network, without opening inbound firewall ports.</p>',
 			),
 			'sf-fin-open-finance'        => array(
-				'How do the integrations keep up with Open Finance?',
-				'<p>The integrations sit on a governed API layer, with versioning, access control and end-to-end traceability. That lets you expose and consume partner services at the pace the regulation and the Open Finance phases move, without rewriting the architecture at every change.</p>',
+				'How do integrations support Open Finance initiatives?',
+				'<p>Integrations are built on a governed API layer, with versioning, access control, and end-to-end traceability. This makes it possible to expose and consume partner services at the pace regulation and the Open Finance phases advance, without rewriting the architecture with every change.</p>',
 			),
 			'sf-fin-dados-ia'            => array(
 				'Can legacy data be used in AI projects?',
-				'<p>Yes. The integrations normalise and connect information that is scattered across systems today, leaving it in a reliable, traceable shape. It is that prepared set of data that feeds intelligent agents, decision engines and advanced analysis.</p>',
+				'<p>Yes. Integrations normalize and connect information that is currently scattered across systems, leaving it in a reliable, traceable format. It is this curated dataset that feeds intelligent agents, decision engines, and advanced analytics.</p>',
 			),
 			'sf-fin-dados-sensiveis'     => array(
 				'How does CLI protect sensitive data during integrations?',
-				'<p>Data travels encrypted, credentials are kept in a vault and every access is logged for audit. The operation follows the compliance standards of the platform — SOC 2, ISO 27001, PCI DSS and LGPD/GDPR, among others — and the flows are designed to expose only the information each system actually needs.</p>',
+				'<p>Data travels encrypted, credentials are kept in a vault, and every access is logged for auditing. Operations follow the platform\'s compliance standards — SOC 2, ISO 27001, PCI DSS, and LGPD/GDPR, among others — and flows are designed to expose only the information each system needs.</p>',
 			),
 
 			// Manufatura.
 			'mf-ipaas-vs-sap'            => array(
 				'What is the difference between an iPaaS and SAP Integration Suite or SAP MII?',
-				'<p>SAP Integration Suite and SAP MII handle what starts and ends inside the SAP world very well. An iPaaS treats integration as an independent layer: the same environment connects SAP S/4HANA, MES, WMS, Salesforce, industrial systems and cloud services, with a single view of governance and monitoring. In practice the two coexist — the iPaaS takes on the flows that cross system boundaries and stops every new project from becoming another point-to-point integration.</p>',
+				'<p>SAP Integration Suite and SAP MII handle very well anything that starts and ends inside the SAP world. An iPaaS treats integration as an independent layer: the same environment connects SAP S/4HANA, MES, WMS, Salesforce, industrial systems, and cloud services, with unified governance and monitoring. In practice, the two coexist — the iPaaS takes on the flows that cross system boundaries and keeps each new project from becoming a point-to-point integration.</p>',
 			),
 			'mf-ot-nuvem-seguranca'      => array(
-				'Can industrial equipment be connected to the cloud securely?',
-				'<p>Yes. Communication with the industrial environment runs through an agent installed inside the network itself, which opens the connection outbound — no inbound firewall ports are needed. On top of that sits a zero-trust architecture: data encrypted in transit, credentials in a vault and every access logged, with each flow seeing only the information it needs.</p>',
+				'Can industrial equipment be securely connected to the cloud?',
+				'<p>Yes. Communication with the industrial environment goes through an agent installed inside the network itself, which opens the connection from the inside out — there is no need to expose inbound firewall ports. On top of that runs a zero-trust architecture: data encrypted in transit, credentials in a vault, and every access logged, with each flow seeing only the information it needs.</p>',
 			),
 			'mf-mulesoft'                => array(
 				'Can CLI Connect replace platforms such as MuleSoft?',
-				'<p>Yes, that kind of replacement is a common project scenario. The assessment maps the existing integrations, the volume processed and the governance requirements, and the migration happens in waves: the critical flows go first and the rest follow in stages, with both environments running in parallel until the cutover. The gain is usually in maintenance cost and in how quickly new flows can be built.</p>',
+				'<p>Yes, this kind of replacement is a common project scenario. The assessment involves mapping existing integrations, processed volume, and governance needs, and migration is done in waves: critical flows go first and the rest follow in stages, keeping both environments running in parallel until cutover. The gain is usually in maintenance cost and in the speed of creating new flows.</p>',
 			),
 			'mf-compliance-industrial'   => array(
 				'Does the platform meet industrial compliance requirements?',
-				'<p>The platform operates under the security and privacy standards listed on this page — SOC 2, ISO 27001, ISO 27701, ISO 27018, PCI DSS and GDPR/LGPD, among others. For industry, what usually matters most is traceability: every flow execution is logged, with version history and an audit trail, which supports quality and process validation requirements.</p>',
+				'<p>The platform operates under the security and privacy standards listed on this page — SOC 2, ISO 27001, ISO 27701, ISO 27018, PCI DSS, and GDPR/LGPD, among others. For industry, what usually matters most is traceability: every flow execution is recorded, with version history and an audit trail, which supports quality and process-validation requirements.</p>',
 			),
 			'mf-iot-volume'              => array(
 				'How does the platform handle large volumes of IoT sensor data?',
-				'<p>Processing is elastic and works as a continuous stream, with queues that absorb collection peaks without losing a message. Instead of dumping raw data into the destination, the flows filter, aggregate and normalise it on the way — so only what has analytical value reaches the data platforms and the AI models, cutting storage cost and response time.</p>',
+				'<p>Processing is elastic and runs as a continuous stream, with queues that absorb collection spikes without losing messages. Instead of dumping raw data at the destination, flows filter, aggregate, and normalize it along the way — so only data with analytical use reaches data platforms and AI models, reducing storage cost and response time.</p>',
 			),
 
 			// Logística (3PL).
 			'lg-onboarding-cliente'      => array(
 				'How long does it take to onboard a new customer?',
-				'<p>The timeline depends on how many systems are in the flow, but the gain comes from reuse: the connectors for ERPs and WMS already exist and are reused from one contract to the next. In practice, what used to be an integration project from scratch becomes the configuration of a flow that is already proven — that is what underpins the 50% reduction in partner and system integration time mentioned on this page.</p>',
+				'<p>The timeline depends on how many systems are in the flow, but the gain comes from reuse: connectors for ERPs and WMS already exist and are reused from one contract to the next. In practice, what used to be a from-scratch integration project becomes the configuration of an already validated flow — which is what supports the 50% reduction in partner and system integration time cited on this page.</p>',
 			),
 			'lg-avaliar-plataforma-3pl'  => array(
-				'What should you look for in a platform for 3PL operators?',
-				'<p>Three points usually decide it: whether the platform reuses integrations across customers or forces you to start from scratch with every contract; whether it governs cloud systems and systems installed on the customer infrastructure in the same environment; and whether the commercial model follows seasonal peaks without requiring capacity contracted all year round. It is also worth looking at the audit trail, since the operator is accountable for third-party data.</p>',
+				'What should you look for in a platform for 3PL providers?',
+				'<p>Three points usually decide the choice: whether the platform reuses integrations across clients or forces a fresh start with each contract; whether it governs cloud systems and those installed on the client\'s infrastructure in the same environment; and whether the model handles seasonal peaks without requiring year-round contracted capacity. It is also worth checking the audit trail, since the operator is accountable for third-party data.</p>',
 			),
 			'lg-erp-on-premises'         => array(
-				'Does the platform connect to on-premises ERPs?',
-				'<p>Yes. The connection to ERPs and WMS installed on the customer network runs through an agent inside that infrastructure, which opens the communication outbound — with no inbound firewall ports exposed. Cloud and on-premises flows sit under the same governance and monitoring environment.</p>',
+				'Does the platform connect to on-premises ERP systems?',
+				'<p>Yes. Connections to ERPs and WMS installed on the client\'s network go through an agent inside the client\'s own infrastructure, which opens communication from the inside out — without exposing inbound firewall ports. Cloud and on-premises flows stay under the same governance and monitoring environment.</p>',
 			),
 			'lg-custo-alto-volume'       => array(
 				'How does pricing work for high-volume operations?',
-				'<p>Sizing is based on the volume processed and the number of active integrations, not the number of users. Because the flows filter and aggregate data on the way, the cost of large operations tends to grow less than proportionally to the number of orders and events, and seasonal peaks are absorbed by elastic processing.</p>',
+				'<p>Sizing is based on processed volume and the number of active integrations, not the number of users. Because flows filter and aggregate data along the way, the cost of large operations tends to grow less than proportionally to the number of orders and events, and seasonal peaks are absorbed by elastic processing.</p>',
 			),
 			'lg-multiplas-transportadoras' => array(
-				'Can several carriers be integrated without building one integration per carrier?',
-				'<p>Yes — it is one of the use cases on this page. Instead of a dedicated connection per carrier, the integration is centralised: pickup, tracking and delivery go through a common flow and each carrier is just another configuration. Adding a new one stops being a development project.</p>',
+				'Can you integrate multiple carriers without building a separate integration for each one?',
+				'<p>Yes — it is one of the use cases on this page. Instead of a dedicated connection per carrier, integration is centralized: pickup, tracking, and delivery run through a common flow, and each carrier joins as one more configuration. Adding a new one stops being a development project.</p>',
 			),
 
 			// Software (ISV).
 			'isv-tempo-primeira-integracao' => array(
 				'How long does it take to build a native integration with Salesforce or SAP?',
-				'<p>The first integration usually goes live in about five days. The gain comes from not starting from scratch: the connectors for Salesforce, SAP and other enterprise systems already exist, and the work is concentrated on mapping fields and business rules in a low-code environment. The next integrations are faster still, because they reuse the components built for the first one.</p>',
+				'<p>The first integration usually goes live in about five days. The advantage is that you don\'t start from scratch: the connectors for Salesforce, SAP, and other enterprise systems already exist, and the work focuses on mapping fields and business rules in a low-code environment. Later integrations are even faster, because they reuse the components built in the first one.</p>',
 			),
 			'isv-mudanca-api-parceiro'   => array(
-				'What happens when a partner API changes?',
-				'<p>The update happens in the integration layer, not inside your product. Because the connector is maintained on the platform and shared by every customer using it, the change is applied once and covers the whole base — instead of becoming a fix per customer. Centralised monitoring shows which flows were affected before it reaches the end user.</p>',
+				'What happens when a partner changes its API?',
+				'<p>The update happens in the integration layer, not inside your product. Because the connector is maintained on the platform and shared by all customers who use it, the change is applied once and covers the entire customer base — instead of becoming a fix per customer. Centralized monitoring shows which flows were affected before that reaches the end user.</p>',
 			),
 			'isv-isolamento-multi-tenant' => array(
 				'How does data isolation work in multi-tenant environments?',
-				'<p>Each customer operates with their own credentials and execution environment, and a flow only ever sees the data of the tenant it belongs to. Where the scenario requires it, execution happens inside the customer infrastructure, with no VPN or open ports — the sensitive data never leaves their perimeter, and the central dashboard receives only the execution records.</p>',
+				'<p>Each customer operates with its own credentials and runtime environment, and a flow can only see the data of the tenant it belongs to. When the scenario requires it, execution happens inside the customer\'s own infrastructure, with no VPN or open ports — sensitive data never leaves their perimeter, and the central dashboard receives only execution records.</p>',
 			),
 			'isv-custo-conectores-internos' => array(
-				'What does it really cost to maintain connectors built in house?',
-				'<p>The visible cost is building them; what weighs is maintaining them. Every in-house connector becomes proprietary code that has to keep up with API, authentication and volume changes, and that effort grows with your customer base. With reusable integrations, the product team stops maintaining individual connectors and the operation scales with platform usage.</p>',
+				'What is the true cost of maintaining in-house connectors?',
+				'<p>The visible cost is building it; the real burden is maintenance. Each in-house connector becomes proprietary code that has to keep up with API, authentication, and volume changes, and that effort grows with the customer base. With reusable integrations, the product team stops maintaining individual connectors and operations scale with platform usage.</p>',
 			),
 			'isv-cargas-elevadas'        => array(
-				'Does the platform support very high processing loads?',
-				'<p>Yes. Processing is elastic and uses queues that absorb peaks without losing a message, which means the same environment serves a small customer and an operation with millions of executions a month. The operational dashboard tracks volume, latency and failures per customer, and capacity follows usage with no need to rewrite the flows.</p>',
+				'Can the platform handle very high processing loads?',
+				'<p>Yes. Processing is elastic and uses queues that absorb spikes without losing messages, which makes it possible to serve anything from a small customer to operations with millions of executions per month in the same environment. The operations dashboard tracks volume, latency, and failures per customer, and capacity grows with usage without requiring flows to be rewritten.</p>',
 			),
 
 			// Varejo.
 			'vj-composable-commerce'     => array(
 				'Why is integration essential to a composable commerce strategy?',
-				'<p>Composable commerce swaps the single platform for hand-picked pieces — storefront, cart, search, payment, OMS — and that is exactly what shifts the weight onto the integration layer. Without it, every new piece becomes a point-to-point connection to all the others. With an integration layer in the middle, each system talks once to that layer, and swapping a component stops meaning rebuilding the whole architecture.</p>',
+				'<p>Composable commerce replaces the single platform with hand-picked pieces — storefront, cart, search, payment, OMS — and that is exactly what shifts the weight to the integration layer. Without it, each new piece becomes a point-to-point connection with all the others. With an integration layer in the middle, each system talks to that layer just once, and swapping a component no longer means rebuilding the entire architecture.</p>',
 			),
 			'vj-experiencia-cliente'     => array(
 				'How does integration improve the customer experience?',
-				'<p>Most of the friction shoppers feel comes from data that does not line up: stock that differs between store and site, an order the service team cannot see, a promotion that only works in one channel. When sales, service, stock and logistics share the same up-to-date information, the journey is consistent at every touchpoint — and the service team answers with the full history at hand.</p>',
+				'<p>Most of the friction consumers perceive comes from mismatched data: inventory that doesn\'t match between store and website, an order customer service can\'t see, a promotion that only works in one channel. When sales, customer service, inventory, and logistics share the same up-to-date information, the journey stays consistent at every touchpoint — and customer service can respond with the full history in hand.</p>',
 			),
 			'vj-cadeia-suprimentos'      => array(
-				'How can supply chain uncertainty be made less damaging?',
-				'<p>By shortening the gap between what happens in the chain and what the operation can see. With suppliers, ERP, WMS and carriers integrated, a stockout, a supply delay or a change of lead time shows up while there is still time to react — move stock between stores, call an alternative supplier or reschedule replenishment — instead of becoming a surprise at the month-end close.</p>',
+				'How can you reduce the impact of supply chain uncertainty?',
+				'<p>By shrinking the time between what happens in the supply chain and what operations can see. With suppliers, ERP, WMS, and carriers integrated, stockouts, supply delays, and deadline changes surface while there is still time to react — move inventory between stores, call on an alternative supplier, or reschedule replenishment — instead of becoming a surprise at month-end close.</p>',
 			),
 			'vj-ultima-milha'            => array(
-				'Does CLI Connect help with last-mile optimisation?',
-				'<p>Yes. The platform connects the order to logistics systems, carriers and routing engines, so the choice of fulfilment origin, carrier and route accounts for real stock, promised lead time and cost. Tracking comes back along the same path and feeds both the customer updates and the operational indicators, with no spreadsheet in between.</p>',
+				'Does CLI Connect help optimize last-mile delivery?',
+				'<p>Yes. The platform connects the order to logistics systems, carriers, and routing tools, so the delivery origin decision, carrier choice, and route all take real inventory, promised delivery time, and cost into account. Tracking comes back along the same path and feeds customer follow-up and operations metrics, with no spreadsheets in between.</p>',
 			),
 			// Seguros.
 			'sg-prazo-guidewire-duck-creek' => array(
 				'How long does it take to integrate Guidewire or Duck Creek?',
-				'<p>The timeline depends on how many processes go into the first wave, not on the size of the core. Because the connection is made through an integration layer on top of existing APIs, a well-scoped flow — issuing a policy or opening a claim, say — usually ships in weeks rather than months. The usual path is to start with a high-volume process, put it into production and keep widening from there.</p>',
+				'<p>The timeline depends on how many processes go in the first wave, not on the size of the core. Because the connection is made through an integration layer over existing APIs, a well-scoped flow — issuing a policy or opening a claim, for example — usually ships in weeks, not months. The usual path is to start with a high-volume process, put it in production, and keep expanding from there.</p>',
 			),
 			'sg-plataforma-vs-conectores' => array(
-				'What is the advantage of a platform over native connectors?',
-				'<p>Native connectors handle one pair of systems well, but every new endpoint becomes its own project, with its own monitoring and its own maintenance. A platform treats integration as a single layer: the same environment connects the insurance core, the CRM, the broker portals and cloud services, with centralised governance, versioning and audit trail. The gain shows up as the number of integrations grows.</p>',
+				'What are the advantages of using a platform instead of native connectors?',
+				'<p>Native connectors handle one pair of systems at a time well, but each new endpoint becomes a project of its own, with its own monitoring and maintenance. A platform treats integration as a single layer: the same environment connects the insurance core, the CRM, broker portals, and cloud services, with centralized governance, versioning, and audit trails. The benefit shows when the number of integrations grows.</p>',
 			),
 			'sg-criterios-escolha'       => array(
-				'What should insurers look at when choosing an integration platform?',
-				'<p>Four points usually decide it: whether the platform talks to the core systems of the market without bespoke development; whether it meets the regulatory requirements for handling confidential data; whether it logs every execution in an auditable way; and whether the internal team can build new flows without depending on a third party. The fifth point, less often mentioned, is the cost of keeping the integrations alive over the years.</p>',
+				'What should insurers consider when choosing an integration platform?',
+				'<p>Four points usually decide it: whether the platform talks to the market\'s core systems without custom development; whether it meets regulatory requirements for handling sensitive data; whether it records every execution in an auditable way; and whether the internal team can create new flows without depending on third parties. The fifth point, less often mentioned, is the cost of keeping integrations alive over the years.</p>',
 			),
 			'sg-modernizar-sem-trocar-core' => array(
-				'Can the operation be modernised without replacing the core system?',
-				'<p>Yes — that is precisely the point of this approach. The core stays the source of truth for policies and claims, and the integration layer exposes that data to the digital channels, the CRM and partners. In practice the insurer launches new products and experiences on the system it already has, without carrying the risk and the timeline of a full replacement.</p>',
+				'Can operations be modernized without replacing the core system?',
+				'<p>Yes — that is precisely the point of this approach. The core remains the source of truth for policies and claims, and the integration layer exposes that data to digital channels, the CRM, and partners. In practice, the insurer launches new products and experiences on top of the system it already has, without taking on the risk and timeline of a full replacement.</p>',
 			),
 			'sg-open-insurance'          => array(
-				'How does the platform meet Brazilian Open Insurance requirements?',
-				'<p>Open Insurance requires exposing and consuming data through standardised APIs, with customer consent and traceability for every exchange. The platform covers that design: it publishes APIs to the standards set by SUSEP, controls authentication and the scope of each consent, and keeps a record of every call. Regulatory compliance therefore rests on the same layer that already connects the internal systems.</p>',
+				'How does the platform meet Brazil’s Open Insurance requirements?',
+				'<p>Open Insurance requires exposing and consuming data through standardized APIs, with customer consent and traceability for every exchange. The platform covers this design: it publishes APIs following the standards set by SUSEP, controls authentication and the scope of each consent, and keeps a record of every call. That way, regulatory compliance rests on the same layer that already connects internal systems.</p>',
 			),
 
 			// Hotelaria e Turismo.
 			'ht-pms-legado'              => array(
-				'Can legacy PMS installed on site be integrated?',
-				'<p>Yes. Older PMS running on the property server are still the most common case in hospitality, and there is no need to replace them to integrate. The connection runs through an agent installed inside the hotel network, which talks to the system through whatever it already offers — database, file, web service or queue — and opens the communication outbound, with no inbound firewall ports exposed. The PMS stays as it is and starts feeding the other systems.</p>',
+				'Can legacy on-premises PMS systems be integrated?',
+				'<p>Yes. Legacy PMS systems running on the property\'s own server remain the most common case in hospitality, and they don\'t need to be replaced to integrate. The connection is made by an agent installed inside the hotel\'s own network, which talks to the system through whatever resource it already offers — database, file, web service, or queue — and opens communication from the inside out, without exposing inbound ports on the firewall. The PMS stays as it is and starts feeding the other systems.</p>',
 			),
 			'ht-pos-fidelidade'          => array(
-				'How can POS systems be integrated with the loyalty programme in real time?',
-				'<p>Every charge recorded at the POS — restaurant, bar, spa, minibar — becomes an event the platform sends straight to the loyalty programme, already matched to the guest profile through the active booking. The return path is automatic too: balance, tier and benefits flow back to the POS and the PMS, so the discount or the perk shows up during the same interaction, without the operator checking another system.</p>',
+				'How can POS systems be integrated with a loyalty program in real time?',
+				'<p>Every charge recorded at the POS — restaurant, bar, spa, minibar — becomes an event the platform sends to the loyalty program in real time, already linked to the guest\'s profile through the active reservation. The return path is automatic too: balance, tier, and benefits flow back to the POS and PMS, so the discount or complimentary item appears during the same service interaction, without the operator checking another system.</p>',
 			),
 			'ht-tempo-producao'          => array(
-				'How long does it take to put an integration into production?',
-				'<p>It depends far less on development time than on access to the systems. Flows using ready-made connectors and a documented API usually ship in weeks; what stretches the schedule is credential approval, certification with the PMS vendor and cleaning up records. Because the components are reusable, the first integration is the slowest and the ones after it build on what already exists.</p>',
+				'How long does it take to deploy an integration to production?',
+				'<p>It depends far less on development time than on access to the systems. Flows that use ready-made connectors and a documented API usually go live within weeks; what stretches the timeline is credential release, certification with the PMS vendor, and cleaning up records. Because the components are reusable, the first integration takes the longest and the following ones build on what was already created.</p>',
 			),
 			'ht-alta-demanda'            => array(
-				'Does the platform handle large booking volumes at peak times?',
-				'<p>Yes, and the peak is exactly what the architecture was designed for. Processing is elastic and queue-based, so a public holiday, high season or a flash promotion lengthens the queue without breaking the flow or losing a message. If a destination system slows down or goes offline, messages are held and reprocessed automatically when it returns, preserving the event order for each booking.</p>',
+				'Can the platform handle high reservation volumes during peak demand?',
+				'<p>Yes — and peak demand is exactly what the architecture was designed for. Processing is elastic and queue-based, so a holiday, high season, or flash sale grows the queue without bringing the flow down or losing messages. If a destination system slows down or becomes unavailable, messages are held and automatically reprocessed when it returns, preserving the order of events for each reservation.</p>',
 			),
 			'ht-franquias-padronizacao'  => array(
-				'How can integrations be standardised across franchises with different systems?',
-				'<p>The standardisation happens in the middle, not at the endpoints. You define a single format for booking, guest and charge, and each property only gets the piece that translates its own system into that format — the rest of the flow is the same across the group. A new property joins by reusing the model, and whoever runs the group sees every property through the same indicators, even with a different PMS in each one.</p>',
+				'How can integrations be standardized across franchises using different systems?',
+				'<p>Standardization happens in the middle of the journey, not at the endpoints. A single format is defined for reservation, guest, and consumption, and each property only adds the translation segment from its own system to that format — the rest of the flow is the same across the whole network. A new property joins by reusing the model, and whoever operates the network starts seeing all properties through the same metrics, even with different PMS systems in each one.</p>',
 			),
 
 			'vj-visao-360'               => array(
-				'What are the benefits of building a 360° customer view?',
-				'<p>Bringing purchases, service contacts, returns and marketing interactions into a single profile changes what the operation can do: recommendations based on real history, campaigns that do not push a product the customer already bought, service that does not ask for the same information twice, and a reliable read on repeat business and customer value over time.</p>',
+				'What are the benefits of building a 360-degree customer view?',
+				'<p>Bringing purchases, support interactions, returns, and marketing interactions together in a single profile changes what operations can do: recommendations based on real history, campaigns that don\'t repeat offers for products already purchased, customer service that doesn\'t ask for the same information twice, and a reliable read on repeat purchases and lifetime value.</p>',
 			),
 		);
 	}

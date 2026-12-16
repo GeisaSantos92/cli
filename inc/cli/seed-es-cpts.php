@@ -31,39 +31,39 @@ trait Cliconnect_Seed_Es_Cpts {
 		return array(
 			'copiloto-de-vendas-b2b'                            => array(
 				'Copiloto de Ventas B2B',
-				'Ayuda a los representantes recomendando productos, verificando inventario y aplicando las reglas de precio de las grandes cuentas.',
+				'Ayuda a los representantes de ventas a recomendar productos, verificar la disponibilidad de inventario y aplicar las reglas de precios para grandes cuentas.',
 			),
 			'conciliacao-fiscal-automatizada'                   => array(
 				'Conciliación Fiscal Automatizada',
-				'Captura las facturas de entrada, valida los impuestos retenidos y señala diferencias antes del cierre.',
+				'Recopila facturas fiscales de proveedores, valida las retenciones de impuestos e identifica discrepancias antes del cierre fiscal.',
 			),
 			'assistente-de-pos-venda-e-logistica'               => array(
 				'Asistente de Posventa y Logística',
-				'Rastrea entregas complejas, prevé retrasos y avisa proactivamente al cliente final sobre el estado del pedido.',
+				'Realiza el seguimiento de entregas complejas, anticipa posibles retrasos y notifica proactivamente al cliente final sobre el estado de su pedido.',
 			),
 			'analista-de-credito-e-compliance'                  => array(
 				'Analista de Crédito y Compliance',
-				'Evalúa el riesgo de nuevos clientes cruzando datos internos con burós de crédito para liberar pedidos.',
+				'Evalúa el riesgo crediticio de nuevos clientes mediante el cruce de datos internos con información de burós de crédito para autorizar pedidos.',
 			),
 			'triagem-de-suporte-nivel-1'                        => array(
-				'Triaje de Soporte Nivel 1',
-				'Seguimiento automatizado de pedidos, cotización dinámica de flete y comunicación de estado al cliente final.',
+				'Clasificación de soporte de nivel 1',
+				'Seguimiento automatizado de pedidos, cotización dinámica de envíos y comunicación del estado al cliente final.',
 			),
 			'automacao-da-sincronizacao-de-pedidos'             => array(
 				'Automatización de la sincronización de pedidos',
-				'Integra las ventas al instante entre el área comercial y la facturación para eliminar errores manuales.',
+				'Integra las ventas de forma instantánea entre el área comercial y facturación para eliminar errores manuales.',
 			),
 			'automacao-do-agendamento-de-consulta'              => array(
-				'Automatización de la programación de citas',
-				'Agenda citas con pacientes por WhatsApp y actualiza las agendas médicas en tiempo real.',
+				'Automatización de la programación de consultas',
+				'Programa automáticamente las citas con los pacientes vía WhatsApp y actualiza las agendas médicas en tiempo real.',
 			),
 			'sincronizacao-automatica-de-estoque'               => array(
-				'Sincronización automática de inventario',
-				'Sincroniza el saldo físico del almacén central con las tiendas en línea para evitar ventas sin producto.',
+				'Sincronización Automática de Inventario',
+				'Sincroniza las existencias físicas del almacén central con las tiendas en línea para evitar ventas de productos sin disponibilidad.',
 			),
 			'simulacao-dos-novos-impostos-da-reforma-tributaria' => array(
-				'Simulación de la Reforma Tributaria',
-				'Analiza el historial de facturación y simula el impacto fiscal de la transición al nuevo modelo de impuestos.',
+				'Simulación de los Nuevos Impuestos de la Reforma Tributaria',
+				'Analiza el historial de facturación y simula los impactos fiscales de la transición al nuevo régimen tributario.',
 			),
 		);
 	}
@@ -77,19 +77,19 @@ trait Cliconnect_Seed_Es_Cpts {
 		return array(
 			'informacoes-sempre-sincronizadas'           => array(
 				'Información siempre sincronizada',
-				'Evite diferencias entre sistemas y garantice que todas las áreas trabajen con los mismos datos.',
+				'Evite inconsistencias entre sistemas y garantice que todas las áreas trabajen con los mismos datos.',
 			),
 			'respostas-mais-rapidas-ao-negocio'          => array(
 				'Respuestas más rápidas para el negocio',
-				'Las actualizaciones ocurren automáticamente, sin colas, conciliaciones ni intervención de TI.',
+				'Las actualizaciones se realizan automáticamente, sin esperas, verificaciones ni intervención de TI.',
 			),
 			'mais-visibilidade-sobre-processos-criticos' => array(
-				'Más visibilidad sobre los procesos críticos',
-				'Monitoree procesos críticos en tiempo real e identifique de inmediato las situaciones que exigen atención.',
+				'Mayor visibilidad de los procesos críticos',
+				'Monitoree procesos críticos en tiempo real e identifique situaciones que requieren atención inmediata.',
 			),
 			'se-adapte-a-mudancas-regulatorias'          => array(
 				'Adáptese a los cambios regulatorios',
-				'Convierta los cambios normativos en acciones automáticas, reduciendo riesgos y acelerando la adaptación de la empresa.',
+				'Transforme los cambios normativos en acciones automáticas, reduciendo riesgos y acelerando la adaptación de la empresa.',
 			),
 		);
 	}

@@ -54,11 +54,11 @@ msgstr "Volver al inicio"
 
 #: archive-cli_case.php:48
 msgid "Conheça os resultados alcançados por nossos clientes"
-msgstr "Conozca los resultados que lograron nuestros clientes"
+msgstr "Conozca los resultados alcanzados por nuestros clientes"
 
 #: archive-cli_case.php:51
 msgid "Explore projetos que ajudaram empresas a ganhar eficiência, previsibilidade e capacidade de evolução."
-msgstr "Explore proyectos que ayudaron a las empresas a ganar eficiencia, previsibilidad y capacidad de evolución."
+msgstr "Explore proyectos que ayudaron a empresas a ganar eficiencia, previsibilidad y capacidad de evolución."
 
 #: archive-cli_case.php:173
 msgid "Case em andamento"
@@ -128,7 +128,7 @@ msgstr "Pie de página — Enlaces Legales (línea inferior)"
 
 #: header.php:28
 msgid "Pular para o conteúdo"
-msgstr "Ir al contenido"
+msgstr "Saltar al contenido"
 
 #: header.php:44
 msgid "Menu principal"
@@ -136,7 +136,7 @@ msgstr "Menú principal"
 
 #: header.php:73
 msgid "Abrir menu"
-msgstr "Abrir menú"
+msgstr "Abrir el menú"
 
 #: inc/blocks.php:103
 msgid "Seções do tema"
@@ -223,11 +223,11 @@ msgstr "Pegue aquí el fragmento completo de Google Analytics o Google Tag Manag
 #: inc/menu-walker.php:148
 #, php-format
 msgid "Abrir submenu de %s"
-msgstr "Abrir el submenú de %s"
+msgstr "Abrir submenú de %s"
 
 #: inc/pagination.php:75
 msgid "Navegação de páginas"
-msgstr "Paginación"
+msgstr "Navegación de páginas"
 
 #: inc/pagination.php:81
 msgid "Página anterior"
@@ -279,7 +279,7 @@ msgstr "Landing Page (canvas)"
 
 #. Template Name of the theme
 msgid "Trabalhe Conosco"
-msgstr "Trabaja con nosotros"
+msgstr "Trabaje con nosotros"
 
 #. translators: %s: termo buscado
 #: search.php:21
@@ -289,11 +289,11 @@ msgstr "Resultados para: %s"
 
 #: single-cli_case.php:121
 msgid "Tecnologias Utilizadas"
-msgstr "Tecnologías Utilizadas"
+msgstr "Tecnologías utilizadas"
 
 #: single-cli_case.php:150
 msgid "Tópicos do case"
-msgstr "Contenido del caso"
+msgstr "Temas del caso"
 
 #: single-cli_case.php:153
 #: single-cli_case.php:205
@@ -322,15 +322,15 @@ msgstr "El impacto"
 
 #: single-cli_case.php:310
 msgid "Confira outros cases de sucesso"
-msgstr "Vea otros casos de éxito"
+msgstr "Conozca otros casos de éxito"
 
 #: single-cli_case.php:336
 msgid "Ver case"
-msgstr "Ver el caso"
+msgstr "Ver caso"
 
 #: single-cli_case.php:345
 msgid "Confira nossos cases"
-msgstr "Vea nuestros casos de éxito"
+msgstr "Conozca nuestros casos de éxito"
 
 #: taxonomy-cli_categoria_solucao.php:122
 msgid "Nenhuma solução encontrada nesta categoria."
@@ -353,15 +353,15 @@ msgstr ""
 
 #: template-parts/blog/newsletter.php:19
 msgid "Se mantenha atualizado"
-msgstr "Manténgase al día"
+msgstr "Manténgase actualizado"
 
 #: template-parts/blog/newsletter.php:22
 msgid "Conteúdos, análises e boas práticas para apoiar decisões em tecnologia e operações da sua empresa"
-msgstr "Contenidos, análisis y buenas prácticas para apoyar las decisiones de tecnología y operaciones de su empresa"
+msgstr "Contenidos, análisis y buenas prácticas para respaldar la toma de decisiones sobre tecnología y operaciones de su empresa"
 
 #: template-parts/blog/newsletter.php:35
 msgid "Digite seu e-mail"
-msgstr "Escriba su correo electrónico"
+msgstr "Ingrese su correo electrónico"
 
 #: template-parts/blog/newsletter.php:37
 msgid "Seu e-mail"
@@ -407,7 +407,7 @@ msgstr "Clientes que confían en CLI Connect"
 
 #: template-parts/contato/formulario.php:68
 msgid "Entre em contato"
-msgstr "Contáctenos"
+msgstr "Entre en contacto"
 
 #: template-parts/contato/formulario.php:72
 msgid "E-mail"
@@ -637,7 +637,7 @@ msgstr "Compartir en LinkedIn"
 
 #: template-parts/single/compartilhar.php
 msgid "Compartilhar no WhatsApp"
-msgstr "Compartir en WhatsApp"
+msgstr "Compartir por WhatsApp"
 
 #: template-parts/single/compartilhar.php
 msgid "Compartilhar no X"
@@ -707,3 +707,16 @@ msgstr "Abrimos la conversación de WhatsApp en una nueva pestaña."
 #: template-parts/form-lead.php:71
 msgid "E-Mail Corporativo"
 msgstr "Correo Corporativo"
+
+#: taxonomy-cli_categoria_solucao.php:131
+msgid ""
+"Integre todos os sistemas da sua empresa e automatize seus fluxos de trabalho de ponta a ponta.\n"
+"Clique na ferramenta desejada abaixo para ver os detalhes, vantagens e casos de uso de cada integração."
+msgstr ""
+"Integre todos los sistemas de su empresa y automatice sus flujos de trabajo de principio a fin.\n"
+"Haga clic en la herramienta deseada a continuación para ver los detalles, las ventajas y los casos de uso de cada integración."
+
+#: taxonomy-cli_categoria_solucao.php:143
+#: taxonomy-cli_categoria_solucao.php:158
+msgid "Pesquisar por alguma tecnologia"
+msgstr "Buscar una tecnología"

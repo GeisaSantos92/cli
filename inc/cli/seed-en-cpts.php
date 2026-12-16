@@ -32,39 +32,39 @@ trait Cliconnect_Seed_En_Cpts {
 		return array(
 			'copiloto-de-vendas-b2b'                            => array(
 				'B2B Sales Copilot',
-				'Helps reps recommend products, check stock and apply the pricing rules of key accounts.',
+				'Assists sales representatives by recommending products, checking inventory availability, and applying pricing rules for key accounts.',
 			),
 			'conciliacao-fiscal-automatizada'                   => array(
 				'Automated Tax Reconciliation',
-				'Captures incoming invoices, validates withheld taxes and flags discrepancies before closing.',
+				'Captures incoming supplier invoices, validates tax withholdings, and identifies discrepancies before the tax closing process.',
 			),
 			'assistente-de-pos-venda-e-logistica'               => array(
 				'After-Sales and Logistics Assistant',
-				'Tracks complex deliveries, predicts delays and proactively tells the end customer where the order is.',
+				'Tracks complex deliveries, predicts potential delays, and proactively notifies end customers about their order status.',
 			),
 			'analista-de-credito-e-compliance'                  => array(
 				'Credit and Compliance Analyst',
-				'Assesses the risk of new customers by cross-checking internal data with credit bureaus to release orders.',
+				'Assesses the credit risk of new customers by cross-referencing internal data with credit bureau information to approve orders.',
 			),
 			'triagem-de-suporte-nivel-1'                        => array(
-				'Level 1 Support Triage',
-				'Automated order tracking, dynamic freight quoting and status updates for the end customer.',
+				'Tier 1 Support Triage',
+				'Automated order tracking, dynamic shipping quotes, and status updates for end customers.',
 			),
 			'automacao-da-sincronizacao-de-pedidos'             => array(
-				'Order Sync Automation',
-				'Passes sales instantly from the commercial front end to billing, removing manual errors.',
+				'Automated Order Synchronization',
+				'Instantly synchronize sales and billing to eliminate manual errors.',
 			),
 			'automacao-do-agendamento-de-consulta'              => array(
-				'Appointment Scheduling Automation',
-				'Books appointments with patients over WhatsApp, updating medical calendars in real time.',
+				'Automated Appointment Scheduling',
+				'Automatically schedule patient appointments via WhatsApp, updating medical calendars in real time.',
 			),
 			'sincronizacao-automatica-de-estoque'               => array(
-				'Automatic Inventory Sync',
-				'Keeps the central warehouse balance in sync with the online stores so nothing is sold out of stock.',
+				'Automated Inventory Synchronization',
+				'Synchronizes physical inventory levels at the central warehouse with online stores to prevent sales of out-of-stock products.',
 			),
 			'simulacao-dos-novos-impostos-da-reforma-tributaria' => array(
-				'Tax Reform Simulation',
-				'Analyses billing history and simulates the tax impact of moving to the new Brazilian tax model.',
+				'Simulation of New Taxes Under the Tax Reform',
+				'Analyzes historical billing data and simulates the tax implications of transitioning to the new tax system.',
 			),
 		);
 	}
@@ -77,20 +77,20 @@ trait Cliconnect_Seed_En_Cpts {
 	protected function eventos_en() {
 		return array(
 			'informacoes-sempre-sincronizadas'             => array(
-				'Information always in sync',
-				'Avoid discrepancies between systems and make sure every area works from the same data.',
+				'Always-synchronized information',
+				'Prevent discrepancies between systems and ensure every department works with the same data.',
 			),
 			'respostas-mais-rapidas-ao-negocio'            => array(
-				'Faster responses for the business',
-				'Updates happen automatically, with no queues, reconciliation or IT involvement.',
+				'Faster responses to business needs',
+				'Updates happen automatically, without queues, manual checks, or IT intervention.',
 			),
 			'mais-visibilidade-sobre-processos-criticos'   => array(
-				'More visibility over critical processes',
-				'Monitor critical processes in real time and spot situations that need attention straight away.',
+				'Greater visibility into critical processes',
+				'Monitor critical processes in real time and immediately identify situations requiring attention.',
 			),
 			'se-adapte-a-mudancas-regulatorias'            => array(
-				'Adapt to regulatory change',
-				'Turn regulatory changes into automatic actions, cutting risk and speeding up how fast the company adapts.',
+				'Adapt to regulatory changes',
+				'Turn regulatory changes into automated actions, reducing risks and accelerating your company\'s adaptation.',
 			),
 		);
 	}
@@ -101,7 +101,7 @@ trait Cliconnect_Seed_En_Cpts {
 	 * @return array<string,array<string,mixed>>
 	 */
 	protected function cases_en() {
-		$resumo_padrao = 'Rolling out CLI Connect made it possible to integrate systems, automate events and gain visibility over the whole operation.';
+		$resumo_padrao = 'Implementing CLI Connect made it possible to integrate systems, automate events, and increase visibility across the entire operation.';
 
 		return array(
 			'panasonic'           => array(
